@@ -1,8 +1,8 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
-  "publish_at": "2026-11-29T14:00:00+01:00",
+  "publish_at": "2026-11-29T14:19:03+01:00",
   "title": "Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts",
   "description": "Real Madrid 1-2 Alavés (LaLiga, jornada 14, sábado 28-11-2026, Santiago Bernabéu). Toni Martínez (22') y Ángel Pérez (60', tras un pase filtrado de Mariano) marcaron para el Alavés; Mbappé recortó (69'). Quique Sánchez Flores: \"disciplina y tapar los espacios\"; \"No les dimos espacios\". Mourinho: \"Muy fácil tener balón, muy difícil tener progresión y llegada al área\"; \"no estábamos ocupando área\"; el Alavés buscaba \"jugar directo para sus jugadores ofensivos\". Se acabó la racha de diez victorias seguidas del Madrid.\n\nLa idea (nuestra): tener el balón no es atacar; atacar es pisar el área.\n\nAntes de los 90 (propuesta de entrenador): 7 contra 7 con porteros en medio campo; el gol solo vale si en el pase final hay dos atacantes dentro del área; si roba la defensa, como mucho tres pases y a portería.\n\n¿Tu equipo tiene el balón o pisa el área? Te leo en comentarios.\n\n#tactica #futbol #laliga #realmadrid #alaves",
   "tags": [
@@ -30,5 +30,8 @@
     "https://www.excelsior.com.mx/deportes/vaya-broma-veintiseis-anos-despues-alaves-vuelve-derrotar-real-madrid-bernabeu",
     "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-laliga-ND25156658"
   ],
-  "music": "music/mixkit/443-mixkit.mp3"
+  "music": "music/mixkit/443-mixkit.mp3",
+  "video_id": "xTOHOmaxPIQ",
+  "uploaded_at": "2026-11-29T12:08:14+00:00",
+  "error": null
 }
