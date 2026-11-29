@@ -1,4 +1,4 @@
-"""Estilo 'cine' (v3.10, con modo pizarra y cota de distancia entre líneas): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
+"""Estilo 'cine' (v3.11, con modo pizarra, cota entre líneas y pizarra de ocupar el área): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
 titular que cambia en cada bloque, subtítulos que entran palabra a palabra y efectos de sonido.
 Inspirado en lo que funciona en los canales grandes de táctica (planos cambiantes, historia real con nombres,
 gancho provocador), no en una plantilla fija."""
@@ -934,6 +934,80 @@ def drillboard_press(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propue
     if .45 < ph < .75:
         cx, cy = P(.84, .62); r = (16 + 40 * (ph - .45) / .3) * SS
         d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(*YEL, int(230 * kp * (1 - (ph - .45) / .3))), width=int(4 * SS))
+    fr_ = font(40, "Black")
+    for j, txt in enumerate(rows):
+        a = ease((u - .6 - j * .55) / .35) * k
+        if a <= .02: continue
+        yy = (y + 480 + j * 66) * SS; x = 110 * SS
+        d.ellipse((x, yy - 9 * SS, x + 18 * SS, yy + 9 * SS), fill=(*YEL, int(255 * a)))
+        x += 40 * SS; on = False
+        for w in txt.split():
+            st = w.startswith("*"); en = w.rstrip(".,:;").endswith("*"); on = on or st
+            pw = w.replace("*", "") + " "
+            d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
+            if en: on = False
+
+# ------------------------------------------------------------------ mejora visual (v3.11, 29-11-2026: "ocupar el área")
+def drillboard_area(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de entrenador", y=520):
+    """'Antes de los 90' para tareas de OCUPAR EL ÁREA: mini campo con el área de la portería rival marcada. El que
+    ataca (colA) mueve el balón por fuera; dos atacantes pisan el área (el área se ilumina y aparece '2 DENTRO'),
+    pase final a uno de ellos y remate. Debajo, las reglas caen una a una (como drillboard)."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3)); u = t - t0
+    d.rectangle((0, 0, W2, H2), fill=(*BG, int(232 * k)))
+    d.text((90 * SS, (y - 260) * SS), kicker, font=font(30, "Bold"), fill=(*YEL, int(255 * k)), anchor="lm")
+    d.text((90 * SS, (y - 205) * SS), title, font=font(58, "Black"), fill=(*WHT, int(255 * k)), anchor="lm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f)
+    d.rounded_rectangle((90 * SS, (y - 160) * SS, 90 * SS + cw + 40 * SS, (y - 122) * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((110 * SS, (y - 141) * SS), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="lm")
+    X0, X1, Y0, Y1 = 110 * SS, 910 * SS, (y - 90) * SS, (y + 410) * SS
+    def P(px, py): return X0 + (X1 - X0) * px, Y0 + (Y1 - Y0) * py
+    kp = ease((u - .1) / .4) * k
+    d.rounded_rectangle((X0, Y0, X1, Y1), radius=14 * SS, fill=(26, 40, 34, int(250 * kp)), outline=(*WHT, int(200 * kp)), width=int(3 * SS))
+    ph = min(1.0, max(0.0, (u - .6) / 2.8))                            # 0..1: circula, pisan el área, pase final, remate
+    inn = ease(min(1, max(0, ph - .32) / .3))                         # los dos entran al área
+    AX0, AY0, AY1 = .80, .22, .78                                     # área (en fracciones del mini campo)
+    if inn > .05:
+        lay = Image.new("RGBA", b.size, (0, 0, 0, 0))
+        ImageDraw.Draw(lay).rectangle((P(AX0, AY0)[0], P(AX0, AY0)[1], X1 - 3 * SS, P(AX0, AY1)[1]), fill=(*YEL, int(56 * kp * inn)))
+        b.alpha_composite(lay); d = ImageDraw.Draw(b, "RGBA")
+    ac = (*YEL, int((150 + 100 * inn) * kp))
+    d.rectangle((P(AX0, AY0), P(1, AY1)), outline=ac, width=int(4 * SS))
+    if inn > .05:
+        d.text((P(.90, 0)[0], Y0 + 34 * SS), "2 DENTRO", font=font(30, "Black"), fill=(*YEL, int(255 * kp * inn)), anchor="mm")
+    gh = (Y1 - Y0) * .26
+    for gx in (X0, X1):
+        d.rectangle((gx - 10 * SS, (Y0 + Y1) / 2 - gh / 2, gx + 10 * SS, (Y0 + Y1) / 2 + gh / 2), fill=(*WHT, int(230 * kp)))
+    A = [(.30, .22), (.48, .12), (.30, .78), (.56, .88), (.62, .50), (.66, .30)]
+    IN = {4: (.88, .58), 5: (.87, .38)}
+    A = [lerp2(p, IN[i], inn) if i in IN else p for i, p in enumerate(A)]
+    D = [(.88, .40), (.88, .62), (.74, .50), (.70, .24), (.72, .78), (.60, .44)]
+    seq = [A[1], A[0], A[2], A[3]]; nseg = len(seq) - 1                # circula por fuera
+    cph = min(1.0, ph / .55); s_ = min(nseg - 1e-6, cph * nseg); i = int(s_); fr = s_ - i
+    fin = ease(min(1, max(0, ph - .62) / .16)); shot = ease(min(1, max(0, ph - .82) / .18))
+    for (x, y_), col in (((.04, .5), colA), ((.96, .5), colD)):
+        cx, cy = P(x, y_); d.ellipse((cx - 16 * SS, cy - 16 * SS, cx + 16 * SS, cy + 16 * SS), fill=(*col, int(255 * kp)), outline=(*WHT, int(255 * kp)), width=int(3 * SS))
+    for a_, b_ in zip(seq[:i + 1], seq[1:i + 2]):
+        e = 1.0 if (a_, b_) != (seq[i], seq[i + 1]) else fr
+        pa, pb = P(*a_), P(*b_); pm = (pa[0] + (pb[0] - pa[0]) * e, pa[1] + (pb[1] - pa[1]) * e)
+        d.line((pa, pm), fill=(*YEL, int(150 * kp)), width=int(4 * SS))
+    if fin > 0:                                                       # pase final, al que está dentro
+        pa, pb = P(*A[3]), P(*A[4]); pm = (pa[0] + (pb[0] - pa[0]) * fin, pa[1] + (pb[1] - pa[1]) * fin)
+        d.line((pa, pm), fill=(*YEL, int(240 * kp)), width=int(6 * SS))
+    for x, y_ in D:
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*colD, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+    for j, (x, y_) in enumerate(A):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*colA, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+        if j in IN and inn > .5:
+            r = 30 * SS; d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(*YEL, int(230 * kp * inn)), width=int(4 * SS))
+    if fin <= 0:
+        pa, pb = P(*seq[i]), P(*seq[i + 1]); bx, by = pa[0] + (pb[0] - pa[0]) * fr, pa[1] + (pb[1] - pa[1]) * fr
+        if cph >= 1: bx, by = P(*A[3])
+    elif shot <= 0:
+        pa, pb = P(*A[3]), P(*A[4]); bx, by = pa[0] + (pb[0] - pa[0]) * fin, pa[1] + (pb[1] - pa[1]) * fin
+    else:
+        pa, pb = P(*A[4]), P(.995, .52); bx, by = pa[0] + (pb[0] - pa[0]) * shot, pa[1] + (pb[1] - pa[1]) * shot
+    d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
     fr_ = font(40, "Black")
     for j, txt in enumerate(rows):
         a = ease((u - .6 - j * .55) / .35) * k

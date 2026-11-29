@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "publish_at": "2026-11-28T14:00:00+01:00",
@@ -26,5 +26,6 @@
     "https://lagrada.org/laliga-26-27-jornada-14-resultados-clasificacion-cronica-resumen-partidos-espanyol-getafe-viernes/",
     "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-laliga-EC25140884"
   ],
-  "music": "music/mixkit/135-mixkit.mp3"
+  "music": "music/mixkit/135-mixkit.mp3",
+  "note": "Sin voz al día siguiente: la actualidad caducó (29-11-2026)."
 }
