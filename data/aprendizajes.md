@@ -25,3 +25,16 @@ Cada semana: un experimento, su resultado y qué se mantiene. Comparar siempre a
 **Experimento semana 23–29 nov (un solo cambio): acortar y adelantar el pago.** Cine ≤ 42 s y que **en los 2 primeros segundos se vea ya la jugada/el dato clave en movimiento**, no un título sobre campo vacío. Medir avg view duration y % visto a 24 h del Pochettino (lun 23) frente al Clásico (6 s / 13 %). Si sube la retención, se mantiene; si no, se prueba volver al formato plano corto para la actualidad.
 
 **Pendiente (Miguel):** el duplicado del Leeds-Chelsea (`uVJAsmVbcl8`) sigue programado en YouTube para hoy 23 a las 19:30; el token no puede borrarlo. Conviene borrarlo o ponerlo en privado en YouTube Studio para no publicar dos veces el mismo tema.
+
+## Semana 23–29 nov · resultado y nuevo experimento
+**Qué se probó:** (1) cine ≤ 42 s con la jugada en movimiento en los 2 primeros segundos (lun 23–vie 27, sin voz); (2) desde el 27, **formato pizarra con la voz de Miguel** (una idea, plano limpio, tarea al final).
+
+**Resultado a 24 h, contra nuestra propia media (219 vistas a 24 h, media de los 17 vídeos anteriores):**
+- Cine corto sin voz: Pochettino 98, Brentford 95, Mourinho-PSV 91, Lille 221, Bournemouth 67 → **media 114 (la mitad de la nuestra)**. La retención sí mejoró frente al Clásico (13 % visto): 26–38 % visto, 11–15 s de media. Acortar arregló algo la retención, pero no trajo vistas.
+- Pizarra con voz, Madrid 1-2 Alavés (dom 29): **948 vistas en 19 h**, el mejor arranque del canal (4,3 veces nuestra media; el anterior récord, Salida de tres, 816) y 13 likes. Analytics (% visto, subs) aún no ha llegado.
+- El sábado (Racing) se perdió: no llegó la voz y la actualidad caducó. El cuello de botella ahora es la grabación, no la producción.
+- Lectura: **voz + una idea + nombre grande de LaLiga** es lo que mejor ha funcionado nunca. Se mantiene el formato.
+
+**Experimento semana 30 nov–6 dic (un solo cambio): gancho con dato y nombre en la primera frase.** Además de la pregunta, el primer segundo lleva un dato que choque con el nombre propio («18 goles en Liga… y era extremo»), no solo la pregunta. Medir «Lo vieron / Lo pasaron» y vistas a 24 h frente al Madrid-Alavés (948 en 19 h) y frente a nuestra media.
+
+**Pendiente (Miguel):** el dato «Lo vieron / Lo pasaron» del Madrid-Alavés en YouTube Studio.

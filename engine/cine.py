@@ -1,4 +1,4 @@
-"""Estilo 'cine' (v3.11, con modo pizarra, cota entre líneas y pizarra de ocupar el área): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
+"""Estilo 'cine' (v3.12, con modo pizarra, cota entre líneas, pizarras de tarea y marca que arrastra): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
 titular que cambia en cada bloque, subtítulos que entran palabra a palabra y efectos de sonido.
 Inspirado en lo que funciona en los canales grandes de táctica (planos cambiantes, historia real con nombres,
 gancho provocador), no en una plantilla fija."""
@@ -1008,6 +1008,87 @@ def drillboard_area(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propues
     else:
         pa, pb = P(*A[4]), P(.995, .52); bx, by = pa[0] + (pb[0] - pa[0]) * shot, pa[1] + (pb[1] - pa[1]) * shot
     d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
+    fr_ = font(40, "Black")
+    for j, txt in enumerate(rows):
+        a = ease((u - .6 - j * .55) / .35) * k
+        if a <= .02: continue
+        yy = (y + 480 + j * 66) * SS; x = 110 * SS
+        d.ellipse((x, yy - 9 * SS, x + 18 * SS, yy + 9 * SS), fill=(*YEL, int(255 * a)))
+        x += 40 * SS; on = False
+        for w in txt.split():
+            st = w.startswith("*"); en = w.rstrip(".,:;").endswith("*"); on = on or st
+            pw = w.replace("*", "") + " "
+            d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
+            if en: on = False
+
+# ------------------------------------------------------------------ mejora visual (v3.12, semana 30 nov–6 dic: "el nueve que arrastra")
+def tether(b, cam, p, q, col=(255, 204, 0), a=1.0, w=5):
+    """marca: línea discontinua fina entre un defensor (p) y el atacante que lo arrastra (q), con un punto en cada
+    extremo. Se ve de un vistazo quién sigue a quién sin poner flechas encima de los jugadores."""
+    if a <= .02: return
+    d = ImageDraw.Draw(b, "RGBA"); P0, Q0 = cam.P(*p)[:2], cam.P(*q)[:2]
+    L = max(1.0, math.hypot(Q0[0] - P0[0], Q0[1] - P0[1])); n = max(2, int(L / (26 * SS)))
+    for i in range(0, n, 2):
+        u0, u1 = i / n, min(1.0, (i + 1) / n)
+        d.line(((P0[0] + (Q0[0] - P0[0]) * u0, P0[1] + (Q0[1] - P0[1]) * u0), (P0[0] + (Q0[0] - P0[0]) * u1, P0[1] + (Q0[1] - P0[1]) * u1)),
+               fill=(*col, int(235 * a)), width=int(w * SS))
+    for x, y in (P0, Q0):
+        d.ellipse((x - 7 * SS, y - 7 * SS, x + 7 * SS, y + 7 * SS), fill=(*col, int(255 * a)))
+
+def drillboard_drag(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de entrenador", y=520):
+    """'Antes de los 90' para tareas de ARRASTRAR AL CENTRAL: mini campo (último tercio, ataque hacia la derecha) 4 contra 3
+    + portero. El nueve se desmarca antes del pase y su central le sigue (marca discontinua); se abre el hueco
+    (se ilumina) y el de segunda línea llega, recibe y remata ('x2'). Debajo, las reglas caen una a una."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3)); u = t - t0
+    d.rectangle((0, 0, W2, H2), fill=(*BG, int(232 * k)))
+    d.text((90 * SS, (y - 260) * SS), kicker, font=font(30, "Bold"), fill=(*YEL, int(255 * k)), anchor="lm")
+    d.text((90 * SS, (y - 205) * SS), title, font=font(58, "Black"), fill=(*WHT, int(255 * k)), anchor="lm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f)
+    d.rounded_rectangle((90 * SS, (y - 160) * SS, 90 * SS + cw + 40 * SS, (y - 122) * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((110 * SS, (y - 141) * SS), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="lm")
+    X0, X1, Y0, Y1 = 110 * SS, 910 * SS, (y - 90) * SS, (y + 410) * SS
+    def P(px, py): return X0 + (X1 - X0) * px, Y0 + (Y1 - Y0) * py
+    kp = ease((u - .1) / .4) * k
+    d.rounded_rectangle((X0, Y0, X1, Y1), radius=14 * SS, fill=(26, 40, 34, int(250 * kp)), outline=(*WHT, int(200 * kp)), width=int(3 * SS))
+    d.rectangle((P(.80, .22), P(1, .78)), outline=(*WHT, int(140 * kp)), width=int(3 * SS))
+    gh = (Y1 - Y0) * .26
+    d.rectangle((X1 - 10 * SS, (Y0 + Y1) / 2 - gh / 2, X1 + 10 * SS, (Y0 + Y1) / 2 + gh / 2), fill=(*WHT, int(230 * kp)))
+    ph = min(1.0, max(0.0, (u - .6) / 2.8))                           # 0..1: arrastra, hueco, llega, pase, remate
+    dr = ease(min(1, ph / .35)); gap_ = ease(min(1, max(0, ph - .3) / .2))
+    ar = ease(min(1, max(0, ph - .45) / .25)); ps = ease(min(1, max(0, ph - .65) / .15)); sh_ = ease(min(1, max(0, ph - .82) / .18))
+    N9 = lerp2((.74, .50), (.62, .22), dr); C1 = lerp2((.84, .50), (.70, .24), dr)       # el nueve sale, su central le sigue
+    HOLE = (.78, .52)
+    MID = lerp2((.40, .55), HOLE, ar); PAS = (.46, .30); WG = (.62, .86)
+    C2, C3 = (.84, .72), (.70, .62)
+    if gap_ > .05:
+        lay = Image.new("RGBA", b.size, (0, 0, 0, 0)); cx, cy = P(*HOLE); r = 70 * SS
+        ImageDraw.Draw(lay).ellipse((cx - r, cy - r, cx + r, cy + r), fill=(*YEL, int(60 * kp * gap_)))
+        b.alpha_composite(lay); d = ImageDraw.Draw(b, "RGBA")
+        hx, hy = P(.90, .34); d.text((hx, hy), "HUECO", font=font(30, "Black"), fill=(*YEL, int(255 * kp * gap_)), anchor="mm")
+    if dr > .05:                                                       # marca: el central sigue al nueve
+        pa, pb = P(*C1), P(*N9); L = math.hypot(pb[0] - pa[0], pb[1] - pa[1]); n = max(2, int(L / (22 * SS)))
+        for i in range(0, n, 2):
+            u0, u1 = i / n, (i + 1) / n
+            d.line(((pa[0] + (pb[0] - pa[0]) * u0, pa[1] + (pb[1] - pa[1]) * u0), (pa[0] + (pb[0] - pa[0]) * u1, pa[1] + (pb[1] - pa[1]) * u1)),
+                   fill=(*YEL, int(230 * kp * dr)), width=int(4 * SS))
+    if ps > 0:                                                         # pase al que llega
+        pa, pb = P(*PAS), P(*HOLE); pm = (pa[0] + (pb[0] - pa[0]) * ps, pa[1] + (pb[1] - pa[1]) * ps)
+        d.line((pa, pm), fill=(*YEL, int(240 * kp)), width=int(6 * SS))
+    cx, cy = P(.96, .5); d.ellipse((cx - 16 * SS, cy - 16 * SS, cx + 16 * SS, cy + 16 * SS), fill=(*colD, int(255 * kp)), outline=(*WHT, int(255 * kp)), width=int(3 * SS))
+    for x, y_ in (C1, C2, C3):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*colD, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+    for j, (x, y_) in enumerate((N9, MID, PAS, WG)):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*colA, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+        if j == 0: d.text((cx, cy), "9", font=font(24, "Black"), fill=(*WHT, int(255 * kp)), anchor="mm")
+        if j == 1 and ar > .5:
+            r = 30 * SS; d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(*YEL, int(230 * kp * ar)), width=int(4 * SS))
+    if ps <= 0: bx, by = P(*PAS)
+    elif sh_ <= 0: pa, pb = P(*PAS), P(*HOLE); bx, by = pa[0] + (pb[0] - pa[0]) * ps, pa[1] + (pb[1] - pa[1]) * ps
+    else: pa, pb = P(*HOLE), P(.995, .48); bx, by = pa[0] + (pb[0] - pa[0]) * sh_, pa[1] + (pb[1] - pa[1]) * sh_
+    d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
+    if sh_ > .3:
+        d.text((P(.90, 1)[0], Y1 - 34 * SS), "GOL x2", font=font(30, "Black"), fill=(*YEL, int(255 * kp * sh_)), anchor="mm")
     fr_ = font(40, "Black")
     for j, txt in enumerate(rows):
         a = ease((u - .6 - j * .55) / .35) * k
