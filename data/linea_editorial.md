@@ -14,3 +14,4 @@
 - [30-11-2026] Miguel trabaja de día: graba la voz **por la noche**. El guion sale por la mañana y el vídeo se publica esa misma noche (22:00 por defecto, o ≥ 75 min después de que llegue la voz).
 - [01-12-2026] Vídeos de historia: «mira este tipo de historias, la imagen, los relatos, la forma de construir» (vídeo 3D de Harrison Okene, 402 mil likes). Empezar en el peor momento, protagonista con nombre y cara, lugares reales en 3D, rótulos de dato, subtítulos de 2–3 palabras, más lento. Motor `engine3d/`.
 - [01-12-2026] Voz clonada: de las pruebas, «el C (Qwen3-TTS) sobre todo» suena a él; también el B (Chatterbox). La de XTTS no tenía buena entonación.
+- [01-12-2026] «El vídeo y la voz quedó muy bien» (historia de Toni en 3D, voz Qwen3-TTS). Usar varias formas de vídeo y de voz para no hacer siempre el mismo plano: ser más creativos (pizarra, historia en 3D, voz propia o clonada, según el tema).
