@@ -11,7 +11,9 @@ Miguel (01-12): «la entonación de la voz no es del todo correcta». Hasta hoy:
 - A · XTTS-v2 actual (frase a frase) — `build/voz-ab/A-actual-XTTS.m4a`
 - B · Chatterbox Multilingual (Resemble, **MIT, uso comercial sí**, CPU) — exaggeration 0.55, cfg 0.4
 - C · Qwen3-TTS 1.7B Base (Alibaba, **Apache 2.0, uso comercial sí**, CPU lento) — clonación con texto de referencia
-Se generan en GitHub Actions (rama `tts-tmp`, CPU). Pendiente: que Miguel elija de oído.
+Se generan en GitHub Actions (rama `tts-tmp`, CPU). **Miguel (01-12): «El B y el C son los que más suenan a mí. El C sobre todo».** → Qwen3-TTS 1.7B Base es la voz clonada por defecto; Chatterbox, la alternativa.
+
+Receta (rama `tts-tmp`, `tmp_tts/qwen_full.py`): por párrafos, referencia limpia de 9 s con su texto, cada párrafo se comprueba con faster-whisper y se repite si no casa (hasta 4 tomas); pausas de 0,4–0,55 s entre párrafos; después `atempo=0.93` para que respire. Los tiempos por palabra salen de whisper (`words.json`).
 
 ## Candidatos investigados (fuentes: cekura.ai 20-11-2026, yaps.ai 10-10-2026, cartesia.ai, neosophie.com, paper ZONOS2 arXiv 2606.24320)
 - ZONOS2 8B (Zyphra, Apache 2.0): mejor dato de español abierto (WER 3,25 con Quality Mode, similitud 79). Necesita GPU.
