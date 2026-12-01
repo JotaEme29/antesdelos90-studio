@@ -1371,3 +1371,42 @@ def caption_chunks(b, t, words, keys=(), y=1300, size=78, maxw=3):
     for p, key in parts:
         d.text((x, yy), p, font=f, fill=(*(YEL if key else WHT), int(255 * k)), anchor="lm", stroke_width=int(7 * SS), stroke_fill=(0, 0, 0, int(255 * k)))
         x += d.textlength(p, font=f) + sp
+
+# ------------------------------------------------------------------ rótulos de relato (v3.15, vídeos de historia en 3D)
+def badge(b, t, t0, t1, big, small=None, x=70, y=300):
+    """rótulo de dato arriba a la izquierda (como «30 M · bajo el mar»): número/palabra grande en amarillo con caja
+    oscura y una línea pequeña debajo. Entra con un golpe."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = back(min(1, (t - t0) / .25)) if t - t0 < .25 else 1.0; a = 1 - ease((t - t1 + .2) / .2); A = int(255 * a)
+    f = font(76 * (.85 + .15 * k), "Black"); tw = d.textlength(big, font=f); h = 104 * SS
+    X, Y = x * SS, y * SS
+    d.rounded_rectangle((X, Y - h / 2, X + tw + 44 * SS, Y + h / 2), radius=16 * SS, fill=(14, 16, 20, int(225 * a)), outline=(*YEL, A), width=int(4 * SS))
+    d.text((X + 22 * SS, Y), big, font=f, fill=(*YEL, A), anchor="lm")
+    if small:
+        fs = font(30, "Black"); d.text((X + 6 * SS, Y + h / 2 + 30 * SS), small.upper(), font=fs, fill=(*WHT, A), anchor="lm", stroke_width=int(4 * SS), stroke_fill=(0, 0, 0, A))
+
+def toptitle(b, t, t0, t1, white, red=None, x=70, y=300):
+    """título de suspense arriba a la izquierda, en dos tonos («EL AIRE SE / ACABA»): blanco y la clave en rojo."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); a = ease((t - t0) / .2) * (1 - ease((t - t1 + .2) / .2)); A = int(255 * a)
+    f = font(64, "Black"); X, Y = x * SS, y * SS
+    d.text((X, Y), white, font=f, fill=(*WHT, A), anchor="lm", stroke_width=int(6 * SS), stroke_fill=(0, 0, 0, A))
+    if red: d.text((X, Y + 74 * SS), red, font=f, fill=(240, 56, 56, A), anchor="lm", stroke_width=int(6 * SS), stroke_fill=(0, 0, 0, A))
+
+def namecard(b, t, t0, t1, name, sub, x=70, y=1080):
+    """tarjeta de personaje (NOMBRE · edad, oficio), caja oscura con filo amarillo."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); u = ease((t - t0) / .3); a = u * (1 - ease((t - t1 + .25) / .25)); A = int(255 * a)
+    fn, fs = font(54, "Black"), font(30, "Bold"); w = max(d.textlength(name, font=fn), d.textlength(sub, font=fs)) + 60 * SS
+    X, Y = x * SS - (1 - u) * 40 * SS, y * SS
+    d.rounded_rectangle((X, Y - 62 * SS, X + w, Y + 62 * SS), radius=14 * SS, fill=(14, 16, 20, int(225 * a)))
+    d.rectangle((X, Y - 62 * SS, X + 10 * SS, Y + 62 * SS), fill=(*YEL, A))
+    d.text((X + 34 * SS, Y - 18 * SS), name, font=fn, fill=(*WHT, A), anchor="lm")
+    d.text((X + 34 * SS, Y + 34 * SS), sub, font=fs, fill=(*YEL, A), anchor="lm")
+
+def blackcard(b, t, t0, t1, txt):
+    """fundido a negro con un texto centrado («CINCO DÍAS ANTES»), para los saltos en el tiempo."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); a = ease((t - t0) / .25) * (1 - ease((t - t1 + .35) / .35))
+    d.rectangle((0, 0, W2, H2), fill=(0, 0, 0, int(255 * a)))
+    d.text((W2 / 2, H2 / 2), txt, font=font(78, "Black"), fill=(*WHT, int(255 * a)), anchor="mm")

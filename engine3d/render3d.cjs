@@ -1,0 +1,34 @@
+// Renderiza una historia 3D (story.js) a fotogramas JPG con Chromium sin cabeza (WebGL por SwiftShader).
+// node engine3d/render3d.cjs <story.js> <timings.json> <out_dir> [--times 1,2.5,...] [--range i0 i1] [--w 1080 --h 1920 --fps 30]
+// timings.json: {"T": {...tiempos de la voz...}, "TOTAL": s}. Los fotogramas salen como out_dir/f00000.jpg (o t<seg>.jpg con --times).
+const { chromium } = require('playwright'); const path = require('path'); const fs = require('fs');
+const a = process.argv.slice(2); const story = a[0], timings = a[1], out = a[2];
+const opt = k => { const i = a.indexOf('--' + k); return i >= 0 ? a[i + 1] : null; };
+const Wd = +(opt('w') || 1080), Hd = +(opt('h') || 1920), FPS = +(opt('fps') || 30);
+(async () => {
+  fs.mkdirSync(out, { recursive: true });
+  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  const p = await b.newPage({ viewport: { width: Wd, height: Hd } });
+  p.on('console', m => { const s = m.text(); if (!/GPU stall|deprecated|GL Driver/.test(s)) console.log('page:', s); });
+  p.on('pageerror', e => { console.error('ERROR en la historia:', e.message); process.exit(1); });
+  await p.setContent('<html><body style="margin:0;background:#000"></body></html>');
+  await p.addScriptTag({ path: path.join(__dirname, 'node_modules/three/build/three.min.js') });
+  await p.addScriptTag({ path: path.join(__dirname, 'world.js') });
+  await p.addScriptTag({ path: path.resolve(story) });
+  const tj = JSON.parse(fs.readFileSync(timings, 'utf8'));
+  await p.evaluate(([T, w, h]) => window.setupStory(T, w, h), [tj.T, Wd, Hd]);
+  const cv = p.locator('canvas');
+  const shot = async (t, file) => { await p.evaluate(t => window.renderAt(t), t); await cv.screenshot({ path: file, type: 'jpeg', quality: 92 }); };
+  const times = opt('times');
+  if (times) { for (const t of times.split(',').map(Number)) await shot(t, path.join(out, `t${t.toFixed(2)}.jpg`)); }
+  else {
+    const n = Math.round(tj.TOTAL * FPS); const r0 = +(opt('range') ? a[a.indexOf('--range') + 1] : 0); const r1 = opt('range') ? +a[a.indexOf('--range') + 2] : n;
+    const t0 = Date.now();
+    for (let i = r0; i < Math.min(r1, n); i++) {
+      const f = path.join(out, `f${String(i).padStart(5, '0')}.jpg`);
+      if (!fs.existsSync(f)) await shot(i / FPS, f);
+      if (i % 150 === 0) console.log('3d', i, '/', n, Math.round((Date.now() - t0) / 1000) + 's');
+    }
+  }
+  await b.close();
+})();
