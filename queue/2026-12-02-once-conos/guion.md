@@ -1,44 +1,15 @@
-# ¿Tus jugadores le ganan a once conos? (guion para grabar · ~35 s)
+# ¿Entrenas para ganar a conos o al rival? (v3 · voz clonada · 59 s)
 
-Cuéntalo como una historia, con ironía en la primera mitad y serio a partir de «Saben el gesto». Pausa corta en cada punto. 109 palabras.
-
-Veinticinco a cero.
-
-Y el rival eran once conos.
-
-Lunes, regate al cono.
-
-Martes, de cono a cono.
-
-Miércoles, pase a la espalda del cono.
-
-Sábado, jornada uno: once conos.
-
-No presionan. No protestan.
-
-Y el portero ni se tira.
-
-Descanso, diez a cero. Final, veinticinco.
-
-Rueda de prensa: gran semana de trabajo.
-
-Siguiente sábado: once chavales de tu nivel.
-
-Aprietan. Te tapan el pase.
-
-Descanso: cero a cinco.
-
-Saben el gesto.
-
-Pero no saben decidir con alguien encima.
-
-El cono nunca les hizo pensar.
-
-Así lo entrenamos: dos contra uno a portería.
-
-Si el defensor te cierra, pasa. Si no, encara.
-
-La semana que viene, ¿conos o rival?
+Veinticinco a cero contra once conos.
+Es el partido que ganan cada semana muchísimos equipos de base. Porque hoy todavía se entrena así.
+Lunes, regate al cono. Martes, de cono a cono. Miércoles, pase a la espalda del cono.
+El cono no presiona, no protesta. Y de portero, ni se tira.
+Veinticinco a cero. Gran semana de trabajo.
+Pero el sábado el rival no es un cono. Son once chavales de tu nivel.
+Aprietan, te tapan el pase. Descanso: cero a cinco.
+Tus jugadores saben el gesto. Pero nunca decidieron con alguien encima. El cono nunca les hizo pensar.
+Así lo entrenamos: dos contra uno a portería. Si el defensor te cierra, pasa. Si no, encara.
+¿Tu equipo entrena para ganar a los conos, o al rival del sábado?
 
 ---
-Notas: historia ilustrativa (idea de Miguel); los marcadores son parte del relato, no datos reales. Montaje por capítulos (LUNES · MARTES · MIÉRCOLES · JORNADA 1 vs CONOS C.F. · rueda de prensa · JORNADA 2 · ¿QUÉ HA PASADO? · tarea): cada frase tiene su imagen.
+Historia ilustrativa (idea de Miguel). «Muchísimos equipos de base todavía entrenan así» es opinión de entrenador, no un dato.

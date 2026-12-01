@@ -1342,3 +1342,32 @@ def chapter(b, t, t0, t1, big, small=None, y=300, col=(255, 204, 0)):
     if small:
         fs = font(38, "Black"); d.text((W2 / 2 + 3 * SS, y * SS + h / 2 + 44 * SS), small, font=fs, fill=(0, 0, 0, int(180 * a)), anchor="mm")
         d.text((W2 / 2, y * SS + h / 2 + 40 * SS), small, font=fs, fill=(*col, A), anchor="mm")
+
+def caption_chunks(b, t, words, keys=(), y=1300, size=78, maxw=3):
+    """subtítulo estilo relato (como los vídeos de historias que funcionan en TikTok): 2–3 palabras cada vez, en
+    MAYÚSCULAS, gruesas, con contorno; la palabra clave en amarillo. words = [(t0, t1, palabra)] (tiempos de la voz).
+    Corta en la puntuación para que cada trozo tenga sentido."""
+    if not words: return
+    chunks, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) >= maxw or w[2][-1:] in ".,:;?!":
+            chunks.append(cur); cur = []
+    if cur: chunks.append(cur)
+    cc = None
+    for i, c in enumerate(chunks):
+        t0 = c[0][0]; t1 = chunks[i + 1][0][0] if i + 1 < len(chunks) else c[-1][1] + .4
+        if c[-1][2][-1:] in ".?!": t1 = min(t1, c[-1][1] + .6)
+        if t0 <= t < t1: cc = (t0, c)
+    if not cc: return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - cc[0]) / .08); pop = 1.0 + .06 * (1 - ease((t - cc[0]) / .15))
+    f = font(size * pop, "Black"); sp = d.textlength(" ", font=f)
+    from render_spec import norm
+    ks = {norm(x) for x in keys}
+    parts = [(w[2].upper().strip(".,:;!¡"), norm(w[2]) in ks) for w in cc[1]]
+    tw = sum(d.textlength(p, font=f) for p, _ in parts) + sp * (len(parts) - 1)
+    if tw > 940 * SS: f = font(size * pop * 940 * SS / tw, "Black"); sp = d.textlength(" ", font=f); tw = 940 * SS
+    x = W2 / 2 - tw / 2; yy = y * SS
+    for p, key in parts:
+        d.text((x, yy), p, font=f, fill=(*(YEL if key else WHT), int(255 * k)), anchor="lm", stroke_width=int(7 * SS), stroke_fill=(0, 0, 0, int(255 * k)))
+        x += d.textlength(p, font=f) + sp
