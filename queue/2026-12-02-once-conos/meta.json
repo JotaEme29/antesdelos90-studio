@@ -20,5 +20,5 @@
   ],
   "music": "music/mixkit/184-mixkit.mp3",
   "error": null,
-  "notes": "TikTok: Miguel lo sube hoy 01-12 con el vídeo final renderizado aquí con su voz. YouTube: mañana 02-12 a las 14:00 (lejos del Barça-Atleti de las 21:30 y del vídeo de Fermín)."
+  "notes": "Voz clonada de Miguel (XTTS-v2, referencia: su grabación del 01-12), a petición suya («más lento y con voz»). TikTok: Miguel lo sube hoy 01-12 con build/2026-12-02-once-conos-final.mp4. YouTube: 02-12 a las 14:00."
 }

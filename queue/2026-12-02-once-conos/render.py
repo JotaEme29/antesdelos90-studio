@@ -75,10 +75,10 @@ BLUES = {"b6": (-20, 58), "b7": (-2, 52), "b8": (12, 54), "b9": (24, 62), "b11":
 # capítulo JORNADA 1: el 10 regatea conos como en el entrenamiento hasta la portería
 def b10_j1(t): return track([(T_SAB + .3, (-1, 52)), (T_SAB + 1.4, (-1, 60)), (T_SAB + 2.0, (-3, 68)), (T_SAB + 2.6, (1, 79)), (T_GK - .1, (2, 90))], t)
 # capítulo JORNADA 2: mismo plano, los conos son chavales que aprietan
-R_PRESS = {"c1": (0, 100), "c2": (-18, 82), "c3": (-6, 80), "c4": (6, 82), "c5": (18, 80), "c6": (-12, 70), "c7": (-5, 62),
-           "c8": (6, 68), "c9": (16, 72), "c10": (-4, 59), "c11": (0.5, 58)}
+R_PRESS = {"c1": (0, 100), "c2": (-18, 82), "c3": (-6, 80), "c4": (6, 82), "c5": (18, 80), "c6": (-12, 70), "c7": (-5, 70),
+           "c8": (6, 68), "c9": (16, 72), "c10": (-4, 67), "c11": (0.5, 66.5)}
 def r_j2(n, t): return track([(T_SIG + .2, CONES[n]), (T_APR, CONES[n]), (T_APR + 1.4, R_PRESS[n])], t)
-def b10_j2(t): return track([(T_SIG + .2, (-1, 50)), (T_APR, (-1, 56)), (T_APR + 1.2, (-2, 57))], t)
+def b10_j2(t): return track([(T_SIG + .2, (-1, 58)), (T_APR, (-1, 64)), (T_APR + 1.2, (-2, 65))], t)
 
 # capítulo SEMANA
 SLALOM = [(0, 44 + 4 * i) for i in range(5)]
@@ -161,7 +161,7 @@ def scene(t, r=None):
         x, z = b10_j2(t); man(x, z, BLU, BLU_S, spd(b10_j2, t), t * 13, skin=1, s=1.3, hi=ease((t - T_APR) / .3) if t >= T_APR else 0.0)
         if t < T_APR + 1.3: ball(x + .6, z + .9)
         else:
-            u = ease((t - T_APR - 1.3) / .8); ball(*lerp2((-2.5, 58.5), (14, 66), u))
+            u = ease((t - T_APR - 1.3) / .8); ball(*lerp2((-2.5, 66.5), (14, 72), u))
     else:                                                                # POR QUÉ: primer plano
         x, z = pq_b(t); man(x, z, BLU, BLU_S, .5 if t < T_PERO else 0.0, t * 9, skin=1, hi=ease((t - T_PERO - 1.0) / .3) if T_PERO + 1.0 <= t < T_PEN else 0.0)
         ball(x + .6, z + .9)
