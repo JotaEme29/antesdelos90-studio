@@ -2,17 +2,23 @@ name: tts-tmp
 on: { push: { branches: [tts-tmp] } }
 permissions: { contents: write }
 jobs:
-  tts:
+  ab:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
+    strategy: { fail-fast: false, matrix: { eng: [xtts, chatterbox, qwen] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - uses: actions/cache@v4
-        with: { path: ~/.local/share/tts, key: xtts-v2 }
-      - run: pip install -q "torch==2.8.*" "torchaudio==2.8.*" --index-url https://download.pytorch.org/whl/cpu && pip install -q coqui-tts soundfile six "transformers>=4.43,<4.50" "torch==2.8.*" "torchaudio==2.8.*" --extra-index-url https://download.pytorch.org/whl/cpu && (pip uninstall -y -q torchcodec || true) && pip list 2>/dev/null | grep -iE "^torch|coqui|transformers" && python tmp_tts/tts.py
+      - run: sudo apt-get install -y -qq sox libsox-dev >/dev/null || true
+      - if: matrix.eng == 'xtts'
+        run: pip install -q "torch==2.8.*" "torchaudio==2.8.*" --index-url https://download.pytorch.org/whl/cpu && pip install -q coqui-tts soundfile six "transformers>=4.43,<4.50" "torch==2.8.*" "torchaudio==2.8.*" --extra-index-url https://download.pytorch.org/whl/cpu && (pip uninstall -y -q torchcodec || true)
+      - if: matrix.eng == 'chatterbox'
+        run: pip install -q chatterbox-tts soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+      - if: matrix.eng == 'qwen'
+        run: pip install -q qwen-tts soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: python tmp_tts/ab.py ${{ matrix.eng }}
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh release view tmp-tts >/dev/null 2>&1 || gh release create tmp-tts --title "tmp tts" --notes "pruebas de voz" --target tts-tmp
-          gh release upload tmp-tts out/voz_clonada.wav out/marks.json --clobber
+          gh release upload tmp-tts out/ab_${{ matrix.eng }}.wav --clobber
