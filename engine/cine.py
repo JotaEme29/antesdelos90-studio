@@ -1,4 +1,4 @@
-"""Estilo 'cine' (v3.13, con modo pizarra, cota entre líneas, pizarras de tarea, marca que arrastra y llegada desde atrás): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
+"""Estilo 'cine' (v3.14, con modo pizarra, cota entre líneas, pizarras de tarea, marca que arrastra, llegada desde atrás y modo realista): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
 titular que cambia en cada bloque, subtítulos que entran palabra a palabra y efectos de sonido.
 Inspirado en lo que funciona en los canales grandes de táctica (planos cambiantes, historia real con nombres,
 gancho provocador), no en una plantilla fija."""
@@ -1158,6 +1158,164 @@ def drillboard_arrive(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propu
     d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
     if go > .6:
         d.text((P(.64, .70)), "LLEGA", font=font(38, "Black"), fill=(*YEL, int(255 * kp * min(1, (go - .6) / .3))), anchor="mm")
+    fr_ = font(40, "Black")
+    for j, txt in enumerate(rows):
+        a = ease((u - .6 - j * .55) / .35) * k
+        if a <= .02: continue
+        yy = (y + 480 + j * 66) * SS; x = 110 * SS
+        d.ellipse((x, yy - 9 * SS, x + 18 * SS, yy + 9 * SS), fill=(*YEL, int(255 * a)))
+        x += 40 * SS; on = False
+        for w in txt.split():
+            st = w.startswith("*"); en = w.rstrip(".,:;").endswith("*"); on = on or st
+            pw = w.replace("*", "") + " "
+            d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
+            if en: on = False
+
+# ------------------------------------------------------------------ modo realista (v3.14, semana 30 nov–6 dic)
+# Césped de verdad, conos naranjas en 3D, jugadores con cuerpo (piernas que corren, pantalón, camiseta, cabeza),
+# marcador de estadio. Para historias de entrenamiento/partido donde el realismo cuenta más que la pizarra.
+GRASS_A, GRASS_B, GRASS_OUT = (46, 112, 58), (52, 124, 64), (34, 86, 46)
+def pitch_grass(b, cam):
+    d = ImageDraw.Draw(b, "RGBA"); hx = PW / 2; L = (238, 242, 238, 235)
+    def poly(pts, fill): d.polygon([cam.P(x, z)[:2] for x, z in pts], fill=fill)
+    def pl(pts, w=3.0): d.line([cam.P(x, z)[:2] for x, z in pts], fill=L, width=int(w * SS), joint="curve")
+    poly([(-hx - 8, -8), (hx + 8, -8), (hx + 8, PL + 8), (-hx - 8, PL + 8)], (*GRASS_OUT, 255))
+    for i in range(16):
+        z0, z1 = PL * i / 16, PL * (i + 1) / 16
+        poly([(-hx, z0), (hx, z0), (hx, z1), (-hx, z1)], (*(GRASS_A if i % 2 else GRASS_B), 255))
+    pl([(-hx, 0), (hx, 0), (hx, PL), (-hx, PL), (-hx, 0)]); pl([(-hx, PL / 2), (hx, PL / 2)])
+    pl(arc(0, PL / 2, 9.15, 0, 360, 72))
+    for zs, sg in ((0, 1), (PL, -1)):
+        pl([(-20.15, zs), (-20.15, zs + sg * 16.5), (20.15, zs + sg * 16.5), (20.15, zs)])
+        pl([(-9.15, zs), (-9.15, zs + sg * 5.5), (9.15, zs + sg * 5.5), (9.15, zs)])
+        pl(arc(0, zs + sg * 11, 9.15, 37, 143, 24) if sg > 0 else arc(0, zs + sg * 11, 9.15, 217, 323, 24))
+        dz = -sg * 2.0                                                   # red: fondo y laterales
+        for x in [i * .9 - 3.66 for i in range(9)]:
+            d.line([cam.P(x, zs, 2.44)[:2], cam.P(x, zs + dz, 1.6)[:2], cam.P(x, zs + dz, 0)[:2]], fill=(230, 236, 240, 90), width=int(1.4 * SS))
+        for y in (.6, 1.2, 1.8):
+            d.line([cam.P(-3.66, zs + dz, y * .66)[:2], cam.P(3.66, zs + dz, y * .66)[:2]], fill=(230, 236, 240, 80), width=int(1.4 * SS))
+        g = [cam.P(x, zs, y)[:2] for x, y in ((-3.66, 0), (-3.66, 2.44), (3.66, 2.44), (3.66, 0))]
+        d.line(g, fill=(250, 252, 255, 255), width=int(4.5 * SS), joint="curve")
+
+ORANGE = (255, 122, 26)
+def cone(b, cam, x, z, a=1.0, s=1.0, hi=0.0):
+    """cono de entrenamiento en 3D: sombra, cuerpo naranja con lado en sombra, franja blanca y base cuadrada."""
+    if a <= .02 or s <= .02: return
+    d = ImageDraw.Draw(b, "RGBA"); gx, gy, sc = cam.P(x, z); _, ty, _ = cam.P(x, z, 1.5 * s)
+    r = max(.62 * s * sc * SS, 5 * SS); h = max(gy - ty, 12 * SS * s)
+    d.ellipse((gx - r * 1.9, gy - r * .5, gx + r * 1.9, gy + r * .5), fill=(0, 0, 0, int(110 * a)))
+    d.polygon([(gx - r * 1.35, gy), (gx + r * 1.35, gy), (gx + r * 1.15, gy - r * .42), (gx - r * 1.15, gy - r * .42)], fill=(214, 92, 12, int(255 * a)))
+    top = (gx, gy - h)
+    d.polygon([(gx - r, gy - r * .3), top, (gx + r, gy - r * .3)], fill=(*ORANGE, int(255 * a)))
+    d.polygon([(gx + r * .15, gy - r * .3), top, (gx + r, gy - r * .3)], fill=(222, 96, 14, int(255 * a)))
+    f0, f1 = .42, .58                                                    # franja blanca
+    def side(f, sgn): return (gx + sgn * r * (1 - f), gy - r * .3 - (h - r * .3) * f)
+    d.polygon([side(f0, -1), side(f1, -1), side(f1, 1), side(f0, 1)], fill=(245, 245, 240, int(240 * a)))
+    if hi > .02:
+        rr = r * 3.2; d.ellipse((gx - rr, gy - rr * .42, gx + rr, gy + rr * .42), outline=(*YEL, int(230 * a * hi)), width=int(4 * SS))
+
+SKIN = [(236, 196, 160), (198, 146, 104), (150, 100, 66), (224, 178, 138)]
+def athlete(b, cam, x, z, shirt, shorts=(20, 24, 32), a=1.0, run=0.0, phase=0.0, skin=0, hi=0.0, name=None, gk=False, face=0.0, s=1.0):
+    """jugador con cuerpo: sombra, piernas (zancada según 'run' 0..1 y 'phase'), medias, pantalón, camiseta con
+    brazos, cuello y cabeza con pelo. Exagerado ~1,4 para que se lea en el móvil. 'face' (-1..1) inclina la zancada."""
+    if a <= .02: return
+    d = ImageDraw.Draw(b, "RGBA"); gx, gy, sc = cam.P(x, z)
+    K = 1.45 * s; Y = lambda y: cam.P(x, z, y * K)[1]
+    if not (Y(1.78) < Y(1.55) < Y(1.02) < Y(.78) < gy): return       # detrás o pegado a la cámara
+    u = max(sc * SS * s, 2.2 * SS); A = int(255 * a)
+    d.ellipse((gx - u * 1.5, gy - u * .45, gx + u * 1.5, gy + u * .45), fill=(0, 0, 0, int(120 * a)))
+    if hi > .02:
+        rr = u * 3.0; d.ellipse((gx - rr, gy - rr * .42, gx + rr, gy + rr * .42), outline=(*YEL, int(235 * a * min(1, hi * 3))), width=int(4 * SS))
+    hip = Y(.92); st = math.sin(phase) * run
+    sk = SKIN[skin % len(SKIN)]
+    for sgn in (-1, 1):                                                  # piernas
+        fx = gx + (sgn * .22 + st * sgn * .55 + face * .2) * u * 1.0; fy = gy - abs(st) * u * .25 * (sgn > 0)
+        kx = (gx + sgn * .2 * u + fx) / 2 + st * sgn * .25 * u; ky = (hip + fy) / 2
+        d.line([(gx + sgn * .28 * u, hip), (kx, ky)], fill=(*sk, A), width=int(max(2.2 * SS, u * .42)))
+        d.line([(kx, ky), (fx, fy - u * .1)], fill=(*shirt, A) if gk else (238, 238, 238, A), width=int(max(2.4 * SS, u * .46)))
+        d.ellipse((fx - u * .32, fy - u * .22, fx + u * .38, fy + u * .08), fill=(18, 18, 20, A))
+    sy0, sy1 = Y(1.02), Y(.78)                                           # pantalón
+    d.rounded_rectangle((gx - u * .62, sy0, gx + u * .62, sy1), radius=u * .2, fill=(*shorts, A))
+    ty0 = Y(1.55)                                                        # camiseta
+    d.rounded_rectangle((gx - u * .72, ty0, gx + u * .72, sy0 + u * .15), radius=u * .3, fill=(*shirt, A))
+    d.rounded_rectangle((gx + u * .1, ty0, gx + u * .72, sy0 + u * .15), radius=u * .3, fill=(*[int(c * .82) for c in shirt], A))
+    for sgn in (-1, 1):                                                  # brazos
+        ax = gx + sgn * u * .78; ex = ax + sgn * u * .25 - st * sgn * u * .35
+        d.line([(ax, ty0 + u * .2), (ex, Y(1.12))], fill=(*sk, A), width=int(max(2 * SS, u * .34)))
+        d.line([(ax, ty0 + u * .15), (ax + sgn * u * .1, ty0 + u * .55)], fill=(*shirt, A), width=int(max(2.4 * SS, u * .44)))
+    hy = Y(1.78); hr = max(u * .5, 4.5 * SS)                             # cabeza y pelo
+    d.ellipse((gx - hr * .45, hy, gx + hr * .45, ty0 + u * .1), fill=(*sk, A))
+    d.ellipse((gx - hr, hy - hr, gx + hr, hy + hr), fill=(*sk, A))
+    d.chord((gx - hr, hy - hr * 1.05, gx + hr, hy + hr * .6), 180, 360, fill=(36, 26, 20, A))
+    if name:
+        f = font(30, "Bold"); ty = hy - hr - 26 * SS; tw = d.textlength(name, font=f)
+        d.rounded_rectangle((gx - tw / 2 - 10 * SS, ty - 19 * SS, gx + tw / 2 + 10 * SS, ty + 17 * SS), radius=10 * SS, fill=(0, 0, 0, int(170 * a)))
+        d.text((gx, ty), name, font=f, fill=(*WHT, A), anchor="mm")
+
+def bigscore(b, t, t0, t1, home, away, sh, sa, label, colH, colA, y=480, flip=None):
+    """marcador de estadio centrado: dos bloques con el color de cada equipo, el resultado grande y la etiqueta
+    (DESCANSO / FINAL) debajo. 'flip' = (t, sh2, sa2, label2): a esa hora el número rueda al nuevo resultado."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .3) * (1 - ease((t - t1 + .3) / .3)); A = int(255 * k)
+    if flip and t >= flip[0]:
+        u = ease((t - flip[0]) / .35); sh, sa, label = flip[1], flip[2], flip[3]
+    else: u = 1.0
+    cx, yy = W2 / 2, y * SS; w, h = 400 * SS, 86 * SS
+    d.rounded_rectangle((cx - w, yy - h / 2, cx + w, yy + h / 2), radius=16 * SS, fill=(10, 12, 16, int(240 * k)))
+    d.rounded_rectangle((cx - w, yy - h / 2, cx - w + 22 * SS, yy + h / 2), radius=8 * SS, fill=(*colH, A))
+    d.rounded_rectangle((cx + w - 22 * SS, yy - h / 2, cx + w, yy + h / 2), radius=8 * SS, fill=(*colA, A))
+    f = font(36, "Black"); fs = font(64, "Black")
+    d.text((cx - w + 46 * SS, yy), home, font=f, fill=(*WHT, A), anchor="lm")
+    d.text((cx + w - 46 * SS, yy), away, font=f, fill=(*WHT, A), anchor="rm")
+    d.rounded_rectangle((cx - 110 * SS, yy - h / 2 + 8 * SS, cx + 110 * SS, yy + h / 2 - 8 * SS), radius=10 * SS, fill=(*YEL, A))
+    d.text((cx, yy + (1 - u) * 20 * SS), f"{sh} - {sa}", font=fs, fill=(*NAVY, int(A * u)), anchor="mm")
+    fl = font(28, "Black"); lw = d.textlength(label, font=fl)
+    d.rounded_rectangle((cx - lw / 2 - 18 * SS, yy + h / 2 + 8 * SS, cx + lw / 2 + 18 * SS, yy + h / 2 + 50 * SS), radius=10 * SS, fill=(240, 50, 56, A) if "FINAL" not in label else (*WHT, A))
+    d.text((cx, yy + h / 2 + 29 * SS), label, font=fl, fill=(*WHT, A) if "FINAL" not in label else (*NAVY, A), anchor="mm")
+
+def drillboard_2v1(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de entrenador", y=520):
+    """'Antes de los 90' para tareas de DECIDIR CON OPOSICIÓN: arriba, una fila de conos tachada ('SIN CONOS');
+    en el mini campo, 2 contra 1 hacia portería: el que conduce encara, el defensor le cierra ('TE CIERRA') y él
+    decide: pase al compañero y remate ('DECIDE'). Debajo, las reglas caen una a una (como drillboard)."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3)); u = t - t0
+    d.rectangle((0, 0, W2, H2), fill=(*BG, int(232 * k)))
+    d.text((90 * SS, (y - 260) * SS), kicker, font=font(30, "Bold"), fill=(*YEL, int(255 * k)), anchor="lm")
+    d.text((90 * SS, (y - 205) * SS), title, font=font(58, "Black"), fill=(*WHT, int(255 * k)), anchor="lm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f)
+    d.rounded_rectangle((90 * SS, (y - 160) * SS, 90 * SS + cw + 40 * SS, (y - 122) * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((110 * SS, (y - 141) * SS), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="lm")
+    X0, X1, Y0, Y1 = 110 * SS, 910 * SS, (y - 90) * SS, (y + 410) * SS
+    def P(px, py): return X0 + (X1 - X0) * px, Y0 + (Y1 - Y0) * py
+    kp = ease((u - .1) / .4) * k
+    d.rounded_rectangle((X0, Y0, X1, Y1), radius=14 * SS, fill=(*GRASS_B, int(250 * kp)), outline=(*WHT, int(200 * kp)), width=int(3 * SS))
+    d.rectangle((P(.80, .22), P(1, .78)), outline=(*WHT, int(150 * kp)), width=int(3 * SS))
+    gh = (Y1 - Y0) * .26
+    d.rectangle((X1 - 10 * SS, (Y0 + Y1) / 2 - gh / 2, X1 + 10 * SS, (Y0 + Y1) / 2 + gh / 2), fill=(*WHT, int(230 * kp)))
+    for j in range(4):                                                    # conos tachados (arriba a la izquierda)
+        cx, cy = P(.08 + j * .07, .12); s = 16 * SS
+        d.polygon([(cx - s * .7, cy + s * .6), (cx, cy - s), (cx + s * .7, cy + s * .6)], fill=(*ORANGE, int(170 * kp)))
+    xa = ease((u - .5) / .3) * kp
+    if xa > .02:
+        d.line((P(.04, .03), P(.32, .21)), fill=(240, 50, 56, int(255 * xa)), width=int(6 * SS))
+        d.text((P(.18, .29)), "SIN CONOS", font=font(30, "Black"), fill=(*WHT, int(255 * xa)), anchor="mm")
+    ph = min(1.0, max(0.0, (u - .8) / 2.6))
+    cv = ease(min(1, ph / .4)); cl = ease(min(1, max(0, ph - .25) / .25)); ps = ease(min(1, max(0, ph - .55) / .15)); sh_ = ease(min(1, max(0, ph - .78) / .2))
+    A1 = lerp2((.30, .55), (.60, .55), cv); A2 = lerp2((.32, .82), (.68, .80), cv); D1 = lerp2((.80, .50), (.66, .54), cl)
+    cx, cy = P(.97, .5); d.ellipse((cx - 16 * SS, cy - 16 * SS, cx + 16 * SS, cy + 16 * SS), fill=(*colD, int(255 * kp)), outline=(*WHT, int(255 * kp)), width=int(3 * SS))
+    if cl > .3:
+        d.line((P(*D1), P(*A1)), fill=(*YEL, int(230 * kp * cl)), width=int(4 * SS))
+        d.text((P(.66, .36)), "TE CIERRA", font=font(32, "Black"), fill=(*YEL, int(255 * kp * cl)), anchor="mm")
+    if ps > 0:
+        pa, pb = P(*A1), P(*A2); d.line((pa, (pa[0] + (pb[0] - pa[0]) * ps, pa[1] + (pb[1] - pa[1]) * ps)), fill=(*YEL, int(240 * kp)), width=int(6 * SS))
+    for (x, y_), col in ((D1, colD), (A1, colA), (A2, colA)):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*col, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+    if ps <= 0: bx, by = P(A1[0] + .03, A1[1])
+    elif sh_ <= 0: pa, pb = P(*A1), P(*A2); bx, by = pa[0] + (pb[0] - pa[0]) * ps, pa[1] + (pb[1] - pa[1]) * ps
+    else: pa, pb = P(*A2), P(.995, .58); bx, by = pa[0] + (pb[0] - pa[0]) * sh_, pa[1] + (pb[1] - pa[1]) * sh_
+    d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
+    if ps > .5:
+        d.text((P(.50, .90)), "DECIDE", font=font(34, "Black"), fill=(*YEL, int(255 * kp * min(1, (ps - .5) * 2))), anchor="mm")
     fr_ = font(40, "Black")
     for j, txt in enumerate(rows):
         a = ease((u - .6 - j * .55) / .35) * k
