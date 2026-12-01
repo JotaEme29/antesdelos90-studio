@@ -1,4 +1,4 @@
-"""Estilo 'cine' (v3.12, con modo pizarra, cota entre líneas, pizarras de tarea y marca que arrastra): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
+"""Estilo 'cine' (v3.13, con modo pizarra, cota entre líneas, pizarras de tarea, marca que arrastra y llegada desde atrás): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
 titular que cambia en cada bloque, subtítulos que entran palabra a palabra y efectos de sonido.
 Inspirado en lo que funciona en los canales grandes de táctica (planos cambiantes, historia real con nombres,
 gancho provocador), no en una plantilla fija."""
@@ -1089,6 +1089,75 @@ def drillboard_drag(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propues
     d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
     if sh_ > .3:
         d.text((P(.90, 1)[0], Y1 - 34 * SS), "GOL x2", font=font(30, "Black"), fill=(*YEL, int(255 * kp * sh_)), anchor="mm")
+    fr_ = font(40, "Black")
+    for j, txt in enumerate(rows):
+        a = ease((u - .6 - j * .55) / .35) * k
+        if a <= .02: continue
+        yy = (y + 480 + j * 66) * SS; x = 110 * SS
+        d.ellipse((x, yy - 9 * SS, x + 18 * SS, yy + 9 * SS), fill=(*YEL, int(255 * a)))
+        x += 40 * SS; on = False
+        for w in txt.split():
+            st = w.startswith("*"); en = w.rstrip(".,:;").endswith("*"); on = on or st
+            pw = w.replace("*", "") + " "
+            d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
+            if en: on = False
+
+# ------------------------------------------------------------------ mejora visual (v3.13, semana 30 nov–6 dic)
+def drillboard_arrive(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de entrenador", y=520):
+    """'Antes de los 90' para tareas de LLEGAR DESDE ATRÁS: mini campo (último tercio, ataque hacia la derecha) 3 contra 2
+    + portero. El medio espera FUERA del área (borde marcado en discontinuo, 'ESPERA'); el nueve fija a su central
+    (marca discontinua); el extremo conduce y, solo cuando sale el pase, el medio arranca (estela), llega sin marca y
+    remata de primeras ('LLEGA'). Debajo, las reglas caen una a una (como drillboard)."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3)); u = t - t0
+    d.rectangle((0, 0, W2, H2), fill=(*BG, int(232 * k)))
+    d.text((90 * SS, (y - 260) * SS), kicker, font=font(30, "Bold"), fill=(*YEL, int(255 * k)), anchor="lm")
+    d.text((90 * SS, (y - 205) * SS), title, font=font(58, "Black"), fill=(*WHT, int(255 * k)), anchor="lm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f)
+    d.rounded_rectangle((90 * SS, (y - 160) * SS, 90 * SS + cw + 40 * SS, (y - 122) * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((110 * SS, (y - 141) * SS), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="lm")
+    X0, X1, Y0, Y1 = 110 * SS, 910 * SS, (y - 90) * SS, (y + 410) * SS
+    def P(px, py): return X0 + (X1 - X0) * px, Y0 + (Y1 - Y0) * py
+    kp = ease((u - .1) / .4) * k
+    d.rounded_rectangle((X0, Y0, X1, Y1), radius=14 * SS, fill=(26, 40, 34, int(250 * kp)), outline=(*WHT, int(200 * kp)), width=int(3 * SS))
+    d.rectangle((P(.78, .18), P(1, .82)), outline=(*WHT, int(140 * kp)), width=int(3 * SS))
+    gh = (Y1 - Y0) * .26
+    d.rectangle((X1 - 10 * SS, (Y0 + Y1) / 2 - gh / 2, X1 + 10 * SS, (Y0 + Y1) / 2 + gh / 2), fill=(*WHT, int(230 * kp)))
+    ph = min(1.0, max(0.0, (u - .6) / 2.8))                           # 0..1: conduce, pase, llega, remate
+    cv = ease(min(1, ph / .35)); go = ease(min(1, max(0, ph - .38) / .32)); ps = ease(min(1, max(0, ph - .45) / .25))
+    sh_ = ease(min(1, max(0, ph - .78) / .2))
+    wait = 1 - ease(min(1, max(0, ph - .35) / .1))
+    xa = P(.78, 0)[0]                                                  # borde del área: el medio espera fuera
+    for yy in range(int(P(0, .18)[1]), int(P(0, .82)[1]), int(30 * SS)):
+        d.line((xa, yy, xa, min(P(0, .82)[1], yy + 15 * SS)), fill=(*YEL, int(200 * kp)), width=int(4 * SS))
+    d.text((P(.66, .10)), "ESPERA FUERA", font=font(34, "Black"), fill=(*YEL, int(255 * kp * wait)), anchor="mm")
+    WG = lerp2((.56, .86), (.74, .88), cv); N9 = (.88, .32); C1 = (.92, .36); C2 = lerp2((.86, .72), (.84, .80), cv)
+    ARR = (.83, .58); MID = lerp2((.58, .46), ARR, go)
+    pa, pb = P(*C1), P(*N9)                                           # el nueve fija a su central
+    d.line((pa, pb), fill=(*YEL, int(200 * kp)), width=int(4 * SS))
+    if go > .02:                                                      # estela del que llega
+        a0 = P(.58, .46); a1 = P(*MID)
+        for i in range(0, 12, 2):
+            u0, u1 = i / 12, (i + 1) / 12
+            d.line(((a0[0] + (a1[0] - a0[0]) * u0, a0[1] + (a1[1] - a0[1]) * u0), (a0[0] + (a1[0] - a0[0]) * u1, a0[1] + (a1[1] - a0[1]) * u1)),
+                   fill=(*WHT, int(160 * kp)), width=int(4 * SS))
+    if ps > 0:                                                         # pase atrás al punto de llegada
+        a0, a1 = P(*WG), P(*ARR); pm = (a0[0] + (a1[0] - a0[0]) * ps, a0[1] + (a1[1] - a0[1]) * ps)
+        d.line((a0, pm), fill=(*YEL, int(240 * kp)), width=int(6 * SS))
+    cx, cy = P(.97, .5); d.ellipse((cx - 16 * SS, cy - 16 * SS, cx + 16 * SS, cy + 16 * SS), fill=(*colD, int(255 * kp)), outline=(*WHT, int(255 * kp)), width=int(3 * SS))
+    for x, y_ in (C1, C2):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*colD, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+    for j, (x, y_) in enumerate((N9, WG, MID)):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*colA, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+        if j == 0: d.text((cx, cy), "9", font=font(24, "Black"), fill=(*WHT, int(255 * kp)), anchor="mm")
+        if j == 2 and go > .5:
+            r = 30 * SS; d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(*YEL, int(230 * kp * go)), width=int(4 * SS))
+    if ps <= 0: bx, by = P(WG[0] + .02, WG[1] - .02)
+    elif sh_ <= 0: a0, a1 = P(*WG), P(*ARR); bx, by = a0[0] + (a1[0] - a0[0]) * ps, a0[1] + (a1[1] - a0[1]) * ps
+    else: a0, a1 = P(*ARR), P(.995, .56); bx, by = a0[0] + (a1[0] - a0[0]) * sh_, a0[1] + (a1[1] - a0[1]) * sh_
+    d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
+    if go > .6:
+        d.text((P(.64, .70)), "LLEGA", font=font(38, "Black"), fill=(*YEL, int(255 * kp * min(1, (go - .6) / .3))), anchor="mm")
     fr_ = font(40, "Black")
     for j, txt in enumerate(rows):
         a = ease((u - .6 - j * .55) / .35) * k
