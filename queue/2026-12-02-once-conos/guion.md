@@ -1,34 +1,44 @@
 # ¿Tus jugadores le ganan a once conos? (guion para grabar · ~35 s)
 
-Léelo tranquilo, con pausas en los puntos. El tono de «Buen trabajo, míster» con algo de ironía. 104 palabras.
+Cuéntalo como una historia, con ironía en la primera mitad y serio a partir de «Saben el gesto». Pausa corta en cada punto. 109 palabras.
 
-¿Tus jugadores le ganan a once conos?
+Veinticinco a cero.
 
-Toda la semana, conos.
+Y el rival eran once conos.
 
-Regatear conos, correr de cono a cono, pasar a la espalda del cono.
+Lunes, regate al cono.
 
-Llega el sábado: once conos.
+Martes, de cono a cono.
 
-Al descanso, diez a cero.
+Miércoles, pase a la espalda del cono.
 
-Final, veinticinco a cero.
+Sábado, jornada uno: once conos.
 
-Buen trabajo, míster.
+No presionan. No protestan.
 
-Siguiente partido: un rival de tu nivel.
+Y el portero ni se tira.
 
-Al descanso, cero a cinco.
+Descanso, diez a cero. Final, veinticinco.
 
-El cono no presiona ni te corta el pase.
+Rueda de prensa: gran semana de trabajo.
 
-Repiten el gesto. Con una marca encima no deciden.
+Siguiente sábado: once chavales de tu nivel.
 
-Así lo entrenamos: el mismo regate, contra un defensor que quiere el balón.
+Aprietan. Te tapan el pase.
 
-Dos contra uno a portería: si te cierra, pasa; si no, encara.
+Descanso: cero a cinco.
+
+Saben el gesto.
+
+Pero no saben decidir con alguien encima.
+
+El cono nunca les hizo pensar.
+
+Así lo entrenamos: dos contra uno a portería.
+
+Si el defensor te cierra, pasa. Si no, encara.
 
 La semana que viene, ¿conos o rival?
 
 ---
-Notas: historia ilustrativa (idea de Miguel); los marcadores son parte del relato, no datos reales. Sin datos externos que verificar.
+Notas: historia ilustrativa (idea de Miguel); los marcadores son parte del relato, no datos reales. Montaje por capítulos (LUNES · MARTES · MIÉRCOLES · JORNADA 1 vs CONOS C.F. · rueda de prensa · JORNADA 2 · ¿QUÉ HA PASADO? · tarea): cada frase tiene su imagen.

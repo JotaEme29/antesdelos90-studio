@@ -1328,3 +1328,17 @@ def drillboard_2v1(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuest
             pw = w.replace("*", "") + " "
             d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
             if en: on = False
+
+def chapter(b, t, t0, t1, big, small=None, y=300, col=(255, 204, 0)):
+    """capítulo de la historia (LUNES / JORNADA 1 · vs CONOS C.F.): una sola etiqueta grande arriba, en el centro,
+    que entra con un golpe y se queda mientras dura el capítulo. Es lo único fijo arriba: dice dónde estamos."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = back(min(1, (t - t0) / .28)) if t - t0 < .28 else 1.0
+    a = 1 - ease((t - t1 + .2) / .2); A = int(255 * a)
+    f = font(60 * (.9 + .1 * k), "Black"); tw = d.textlength(big, font=f); h = 92 * SS
+    d.rounded_rectangle((W2 / 2 - tw / 2 - 34 * SS, y * SS - h / 2, W2 / 2 + tw / 2 + 34 * SS, y * SS + h / 2), radius=18 * SS, fill=(10, 12, 16, int(225 * a)))
+    d.rectangle((W2 / 2 - tw / 2 - 34 * SS, y * SS + h / 2 - 8 * SS, W2 / 2 + tw / 2 + 34 * SS, y * SS + h / 2), fill=(*col, A))
+    d.text((W2 / 2, y * SS), big, font=f, fill=(*WHT, A), anchor="mm")
+    if small:
+        fs = font(38, "Black"); d.text((W2 / 2 + 3 * SS, y * SS + h / 2 + 44 * SS), small, font=fs, fill=(0, 0, 0, int(180 * a)), anchor="mm")
+        d.text((W2 / 2, y * SS + h / 2 + 40 * SS), small, font=fs, fill=(*col, A), anchor="mm")
