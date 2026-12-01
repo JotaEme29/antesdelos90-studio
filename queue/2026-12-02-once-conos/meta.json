@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "publish_at": "2026-12-02T14:00:00+01:00",
@@ -20,5 +20,7 @@
   ],
   "music": "music/mixkit/184-mixkit.mp3",
   "error": null,
-  "notes": "Voz clonada de Miguel (XTTS-v2, referencia: su grabación del 01-12), a petición suya («más lento y con voz»). TikTok: Miguel lo sube hoy 01-12 con build/2026-12-02-once-conos-final.mp4. YouTube: 02-12 a las 14:00."
+  "notes": "Voz clonada de Miguel (XTTS-v2, referencia: su grabación del 01-12), a petición suya («más lento y con voz»). TikTok: Miguel lo sube hoy 01-12 con build/2026-12-02-once-conos-final.mp4. YouTube: 02-12 a las 14:00.",
+  "video_id": "7tLgwUsnE0g",
+  "uploaded_at": "2026-12-01T16:30:24+00:00"
 }
