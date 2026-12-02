@@ -1,10 +1,10 @@
 {
-  "status": "failed",
-  "format": "cine",
-  "voice": true,
-  "publish_at": "2026-12-02T14:00:00+01:00",
-  "title": "25-0… y el rival eran once conos. Luego llegó un rival de verdad #shorts",
-  "description": "Lunes, regate al cono. Martes, de cono a cono. Miércoles, pase a la espalda del cono.\n\nSábado, jornada 1 contra once conos: no presionan, no protestan y el portero ni se tira. 10-0 al descanso, 25-0 al final. En rueda de prensa: \"gran semana de trabajo\".\n\nSiguiente sábado, once chavales de tu nivel: aprietan, te tapan el pase. 0-5 al descanso.\n\nSaben el gesto, pero no saben decidir con alguien encima. El cono nunca les hizo pensar.\n\nAntes de los 90 (propuesta de entrenador): 2 contra 1 a portería, con un defensor que quiere el balón. Si te cierra, pasa; si no, encara.\n\nLa semana que viene, ¿conos o rival? Te leo en comentarios.\n\n(Historia ilustrativa, no un partido real.)\n\n#futbolbase #entrenador #futbol #entrenamiento",
+  "status": "approved",
+  "format": "file",
+  "voice": false,
+  "publish_at": "2026-12-02T19:30:00+01:00",
+  "title": "Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts",
+  "description": "Toni, entrenador de infantiles. Lunes, regate al cono. Martes, de cono a cono. Miércoles, pase a la espalda del cono. Jueves, partidillo contra 11 conos: 25-0. Gran semana de trabajo.\n\nPero el sábado el rival no es un cono. Aprietan, te tapan el pase… y su equipo no sabe qué hacer. Saben el gesto, pero nunca decidieron con alguien encima. El cono nunca les hizo pensar.\n\nAntes de los 90 (propuesta de entrenador): 2 contra 1 a portería. Si el defensor te cierra, pasa. Si no, encara.\n\n¿Y tu equipo? ¿Entrena para ganar a los conos o al rival del sábado? Te leo en comentarios.\n\n(Historia ilustrativa: Toni es un personaje inventado. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #futbol #entrenamiento",
   "tags": [
     "fútbol base",
     "entrenador de fútbol",
@@ -19,8 +19,5 @@
     "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia ilustrativa: los marcadores (25-0, 0-5) son parte del relato, no datos de partidos reales."
   ],
   "music": "music/mixkit/184-mixkit.mp3",
-  "error": "no encontrado",
-  "notes": "Voz clonada de Miguel (XTTS-v2, referencia: su grabación del 01-12), a petición suya («más lento y con voz»). TikTok: Miguel lo sube hoy 01-12 con build/2026-12-02-once-conos-final.mp4. YouTube: 02-12 a las 14:00.",
-  "video_id": "7tLgwUsnE0g",
-  "uploaded_at": "2026-12-01T16:30:24+00:00"
+  "notes": "v5 (historia de Toni en 3D, voz Qwen3-TTS) renderizada en local; se sube como archivo (format file). La versión antigua (7tLgwUsnE0g) la borró Miguel."
 }
