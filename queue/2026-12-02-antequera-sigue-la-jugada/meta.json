@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "publish_at": "2026-12-02T22:00:00+01:00",
@@ -28,5 +28,7 @@
   ],
   "music": "music/mixkit/738-mixkit.mp3",
   "error": null,
-  "notes": "Por la mañana sale a las 14:00 el de los once conos; este, a las 22:00 (8 h de separación). La pizarra es una recreación de la idea, no de la jugada exacta."
+  "notes": "Por la mañana sale a las 14:00 el de los once conos; este, a las 22:00 (8 h de separación). La pizarra es una recreación de la idea, no de la jugada exacta.",
+  "video_id": "-WuyzmcZ7DU",
+  "uploaded_at": "2026-12-02T15:59:01+00:00"
 }
