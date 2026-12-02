@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "file",
   "voice": false,
   "publish_at": "2026-12-02T19:30:00+01:00",
@@ -19,5 +19,8 @@
     "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia ilustrativa: los marcadores (25-0, 0-5) son parte del relato, no datos de partidos reales."
   ],
   "music": "music/mixkit/184-mixkit.mp3",
-  "notes": "v5 (historia de Toni en 3D, voz Qwen3-TTS) renderizada en local; se sube como archivo (format file). La versión antigua (7tLgwUsnE0g) la borró Miguel."
+  "notes": "v5 (historia de Toni en 3D, voz Qwen3-TTS) renderizada en local; se sube como archivo (format file). La versión antigua (7tLgwUsnE0g) la borró Miguel.",
+  "video_id": "SLGxPCJorxY",
+  "uploaded_at": "2026-12-02T14:28:34+00:00",
+  "error": null
 }
