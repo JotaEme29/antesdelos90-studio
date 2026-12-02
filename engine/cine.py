@@ -1472,3 +1472,57 @@ def drillboard_rebound(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Prop
             pw = w.replace("*", "") + " "
             d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
             if en: on = False
+
+def drillboard_clear(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de entrenador", y=520):
+    """'Antes de los 90' para tareas de DESPEJAR BIEN (y castigar el mal despeje): mini área, ataque hacia la derecha.
+    Franja central marcada en rojo («CENTRO = punto ataque») y las dos bandas en amarillo («BANDA = punto defensa»).
+    Tiro → el portero rechaza → el defensa llega y despeja a banda. Debajo, las reglas caen una a una."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3)); u = t - t0
+    d.rectangle((0, 0, W2, H2), fill=(*BG, int(232 * k)))
+    d.text((90 * SS, (y - 260) * SS), kicker, font=font(30, "Bold"), fill=(*YEL, int(255 * k)), anchor="lm")
+    d.text((90 * SS, (y - 205) * SS), title, font=font(58, "Black"), fill=(*WHT, int(255 * k)), anchor="lm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f)
+    d.rounded_rectangle((90 * SS, (y - 160) * SS, 90 * SS + cw + 40 * SS, (y - 122) * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((110 * SS, (y - 141) * SS), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="lm")
+    X0, X1, Y0, Y1 = 110 * SS, 910 * SS, (y - 90) * SS, (y + 410) * SS
+    def P(px, py): return X0 + (X1 - X0) * px, Y0 + (Y1 - Y0) * py
+    kp = ease((u - .1) / .4) * k
+    d.rounded_rectangle((X0, Y0, X1, Y1), radius=14 * SS, fill=(26, 40, 34, int(250 * kp)), outline=(*WHT, int(200 * kp)), width=int(3 * SS))
+    lay = Image.new("RGBA", b.size, (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    g.rectangle((P(.55, .33), P(.99, .67)), fill=(240, 56, 56, int(70 * kp)))                     # centro: punto ataque
+    g.rectangle((P(.55, .01), P(.99, .2)), fill=(*YEL, int(55 * kp))); g.rectangle((P(.55, .8), P(.99, .99)), fill=(*YEL, int(55 * kp)))
+    b.alpha_composite(lay); d = ImageDraw.Draw(b, "RGBA")
+    d.text(P(.66, .44), "CENTRO", font=font(26, "Black"), fill=(255, 120, 120, int(255 * kp)), anchor="mm")
+    d.text(P(.66, .56), "punto ataque", font=font(22, "Black"), fill=(255, 120, 120, int(255 * kp)), anchor="mm")
+    d.text(P(.77, .1), "BANDA = PUNTO DEFENSA", font=font(24, "Black"), fill=(*YEL, int(255 * kp)), anchor="mm")
+    d.rectangle((P(.80, .25), P(1, .75)), outline=(*WHT, int(150 * kp)), width=int(3 * SS))
+    gh = (Y1 - Y0) * .26
+    d.rectangle((X1 - 10 * SS, (Y0 + Y1) / 2 - gh / 2, X1 + 10 * SS, (Y0 + Y1) / 2 + gh / 2), fill=(*WHT, int(230 * kp)))
+    ph = min(1.0, max(0.0, (u - .6) / 2.8))
+    sh_ = ease(min(1, ph / .25)); pr = ease(min(1, max(0, ph - .25) / .2)); ar = ease(min(1, max(0, ph - .4) / .25)); cl = ease(min(1, max(0, ph - .68) / .3))
+    A1, A2 = (.42, .45), lerp2((.55, .72), (.82, .62), ar); GK = (.96, .5); D1 = lerp2((.86, .30), (.86, .5), ar); D2 = (.80, .70)
+    SAVE, LOOSE, OUT = (.94, .5), (.86, .52), (.75, .03)
+    if sh_ <= 0: bx, by = P(A1[0] + .03, A1[1])
+    elif pr <= 0: pa, pb = P(A1[0] + .03, A1[1]), P(*SAVE); bx, by = pa[0] + (pb[0] - pa[0]) * sh_, pa[1] + (pb[1] - pa[1]) * sh_
+    elif cl <= 0: pa, pb = P(*SAVE), P(*LOOSE); bx, by = pa[0] + (pb[0] - pa[0]) * pr, pa[1] + (pb[1] - pa[1]) * pr
+    else: pa, pb = P(*LOOSE), P(*OUT); bx, by = pa[0] + (pb[0] - pa[0]) * cl, pa[1] + (pb[1] - pa[1]) * cl
+    if cl > 0:
+        pa = P(*LOOSE); d.line((pa, (bx, by)), fill=(*YEL, int(240 * kp)), width=int(6 * SS))
+    cx, cy = P(*GK); d.ellipse((cx - 16 * SS, cy - 16 * SS, cx + 16 * SS, cy + 16 * SS), fill=(*colD, int(255 * kp)), outline=(*WHT, int(255 * kp)), width=int(3 * SS))
+    for (x, y_), col in ((D1, colD), (D2, colD), (A1, colA), (A2, colA)):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*col, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+    d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
+    if cl > .6: d.text(P(.60, .92), "FUERA Y A BANDA", font=font(32, "Black"), fill=(*YEL, int(255 * kp * min(1, (cl - .6) * 3))), anchor="mm")
+    fr_ = font(40, "Black")
+    for j, txt in enumerate(rows):
+        a = ease((u - .6 - j * .55) / .35) * k
+        if a <= .02: continue
+        yy = (y + 480 + j * 66) * SS; x = 110 * SS
+        d.ellipse((x, yy - 9 * SS, x + 18 * SS, yy + 9 * SS), fill=(*YEL, int(255 * a)))
+        x += 40 * SS; on = False
+        for w in txt.split():
+            st = w.startswith("*"); en = w.rstrip(".,:;").endswith("*"); on = on or st
+            pw = w.replace("*", "") + " "
+            d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
+            if en: on = False
