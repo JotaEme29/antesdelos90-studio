@@ -1,0 +1,32 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "publish_at": "2026-12-02T22:00:00+01:00",
+  "title": "De 1.ª Federación y tumbó al Levante: el gol lo marcó el que no tiró #shorts",
+  "description": "Copa del Rey, segunda ronda (martes 1-12-2026, El Maulí): Antequera 2-0 Levante. El Antequera, de Primera Federación, elimina a un equipo de Primera.\n\n1-0 (49'): Luismi se planta ante el portero y tira; un defensa la saca mal bajo palos y Adrià Gené la empuja. El 2-0 fue de Destiny (72').\n\nLa idea (nuestra): el que tira no acaba la jugada. Los defensas miran el balón; el que sigue la jugada mira dónde cae el rechace.\n\nAntes de los 90 (propuesta de entrenador): 2 contra 1 + portero, con un defensa que sale desde atrás. Tira uno y el otro tiene que pisar el área pequeña. Gol de rechace, vale doble.\n\n¿En tu equipo, quién sigue la jugada? Te leo en comentarios.\n\n#tactica #futbol #copadelrey #antequera #levante",
+  "tags": [
+    "táctica fútbol",
+    "Antequera CF",
+    "Levante UD",
+    "Copa del Rey",
+    "Antequera Levante",
+    "Adrià Gené",
+    "atacar el rechace",
+    "seguir la jugada",
+    "entrenamiento fútbol base",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.infobae.com/america/agencias/2026/12/01/2-0-el-antequera-fulmina-al-levante-y-hace-historia-en-la-copa-del-rey/",
+    "https://www.andaluciainformacion.es/malaga/malaga-deportes/2-antequera-fulmina-levante-hace-historia-copa-rey/202612012129063554859.html",
+    "https://www.elespanol.com/malaga/deporte/20261201/antequera-da-campanazo-carga-levante-ud-copa-rey/1003744480024_0.html",
+    "https://www.elgoldigital.com/futbol/copa-del-rey/antequera-levante-2-0-copa-del-rey-gene-destiny",
+    "https://sintesis.mx/2026/12/01/el-antequera-fulmina-al-levante/",
+    "https://www.eldesmarque.com/futbol/copa-del-rey/20261201/directo-partidos-segunda-ronda-copa-rey-hoy-martes_19_020866483.html",
+    "https://www.espn.co.cr/futbol/resultados/_/fecha/20261201"
+  ],
+  "music": "music/mixkit/738-mixkit.mp3",
+  "error": null,
+  "notes": "Por la mañana sale a las 14:00 el de los once conos; este, a las 22:00 (8 h de separación). La pizarra es una recreación de la idea, no de la jugada exacta."
+}

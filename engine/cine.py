@@ -1,4 +1,4 @@
-"""Estilo 'cine' (v3.14, con modo pizarra, cota entre líneas, pizarras de tarea, marca que arrastra, llegada desde atrás y modo realista): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
+"""Estilo 'cine' (v3.15, con modo pizarra, pizarra del rechace, cota entre líneas, pizarras de tarea, marca que arrastra, llegada desde atrás y modo realista): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
 titular que cambia en cada bloque, subtítulos que entran palabra a palabra y efectos de sonido.
 Inspirado en lo que funciona en los canales grandes de táctica (planos cambiantes, historia real con nombres,
 gancho provocador), no en una plantilla fija."""
@@ -1410,3 +1410,65 @@ def blackcard(b, t, t0, t1, txt):
     d = ImageDraw.Draw(b, "RGBA"); a = ease((t - t0) / .25) * (1 - ease((t - t1 + .35) / .35))
     d.rectangle((0, 0, W2, H2), fill=(0, 0, 0, int(255 * a)))
     d.text((W2 / 2, H2 / 2), txt, font=font(78, "Black"), fill=(*WHT, int(255 * a)), anchor="mm")
+
+
+# ------------------------------------------------------------------ mejora visual (v3.15, semana 30 nov–6 dic)
+def drillboard_rebound(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de entrenador", y=520):
+    """'Antes de los 90' para tareas de SEGUIR LA JUGADA (atacar el rechace): mini campo (ataque hacia la derecha)
+    2 contra 1 + portero. El que conduce tira ('TIRA'), el portero rechaza y el balón queda suelto ('RECHACE', círculo);
+    el compañero, que no se ha parado, llega al área pequeña (estela, 'SIGUE') y la empuja, mientras el defensa
+    persigue desde atrás y llega tarde. Debajo, las reglas caen una a una (como drillboard). Una acción cada vez."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3)); u = t - t0
+    d.rectangle((0, 0, W2, H2), fill=(*BG, int(232 * k)))
+    d.text((90 * SS, (y - 260) * SS), kicker, font=font(30, "Bold"), fill=(*YEL, int(255 * k)), anchor="lm")
+    d.text((90 * SS, (y - 205) * SS), title, font=font(58, "Black"), fill=(*WHT, int(255 * k)), anchor="lm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f)
+    d.rounded_rectangle((90 * SS, (y - 160) * SS, 90 * SS + cw + 40 * SS, (y - 122) * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((110 * SS, (y - 141) * SS), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="lm")
+    X0, X1, Y0, Y1 = 110 * SS, 910 * SS, (y - 90) * SS, (y + 410) * SS
+    def P(px, py): return X0 + (X1 - X0) * px, Y0 + (Y1 - Y0) * py
+    def L(p, q, e): return (p[0] + (q[0] - p[0]) * e, p[1] + (q[1] - p[1]) * e)
+    kp = ease((u - .1) / .4) * k
+    d.rounded_rectangle((X0, Y0, X1, Y1), radius=14 * SS, fill=(26, 40, 34, int(250 * kp)), outline=(*WHT, int(200 * kp)), width=int(3 * SS))
+    d.rectangle((P(.78, .18), P(1, .82)), outline=(*WHT, int(140 * kp)), width=int(3 * SS))
+    d.rectangle((P(.92, .34), P(1, .66)), fill=(*YEL, int(40 * kp)), outline=(*YEL, int(200 * kp)), width=int(3 * SS))   # área pequeña
+    gh = (Y1 - Y0) * .26
+    d.rectangle((X1 - 10 * SS, (Y0 + Y1) / 2 - gh / 2, X1 + 10 * SS, (Y0 + Y1) / 2 + gh / 2), fill=(*WHT, int(230 * kp)))
+    ph = min(1.0, max(0.0, (u - .6) / 3.0))                            # 0..1: conduce, tira, rechace, llega y empuja
+    cv = ease(min(1, ph / .30)); sh_ = ease(min(1, max(0, ph - .30) / .12)); rb = ease(min(1, max(0, ph - .42) / .14))
+    go = ease(min(1, max(0, ph - .25) / .50)); pu = ease(min(1, max(0, ph - .80) / .15))
+    GK = (.965, .5); A1 = lerp2((.30, .42), (.70, .40), cv); RB = (.90, .66)
+    A2 = lerp2((.30, .78), RB, go); D1 = lerp2((.12, .62), (.76, .70), go * .92)
+    if go > .02:                                                       # estela del que sigue la jugada
+        a0, a1 = P(.30, .78), P(*A2)
+        for i in range(0, 12, 2):
+            d.line((L(a0, a1, i / 12), L(a0, a1, (i + 1) / 12)), fill=(*WHT, int(160 * kp)), width=int(4 * SS))
+    if rb > .2:                                                        # dónde cae el rechace
+        cx, cy = P(*RB); r = 34 * SS
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(*YEL, int(230 * kp * rb)), width=int(4 * SS))
+        d.text((cx - 70 * SS, cy + 70 * SS), "RECHACE", font=font(32, "Black"), fill=(*YEL, int(255 * kp * rb * (1 - pu))), anchor="mm")
+    cx, cy = P(*GK); d.ellipse((cx - 18 * SS, cy - 18 * SS, cx + 18 * SS, cy + 18 * SS), fill=(*colD, int(255 * kp)), outline=(*WHT, int(255 * kp)), width=int(3 * SS))
+    for (x, y_), col in ((D1, colD), (A1, colA), (A2, colA)):
+        cx, cy = P(x, y_); d.ellipse((cx - 20 * SS, cy - 20 * SS, cx + 20 * SS, cy + 20 * SS), fill=(*col, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(3 * SS))
+    if sh_ <= 0: bx, by = P(A1[0] + .03, A1[1])
+    elif rb <= 0: bx, by = L(P(.73, .40), P(.95, .50), sh_)
+    elif pu <= 0: bx, by = L(P(.95, .50), P(*RB), rb)
+    else: bx, by = L(P(*RB), P(.995, .56), pu)
+    d.ellipse((bx - 11 * SS, by - 11 * SS, bx + 11 * SS, by + 11 * SS), fill=(*WHT, int(255 * kp)), outline=(*NAVY, int(255 * kp)), width=int(2 * SS))
+    if .02 < cv and rb < .5:
+        d.text((P(.62, .22)), "TIRA", font=font(36, "Black"), fill=(*WHT, int(255 * kp * cv * (1 - rb * 2))), anchor="mm")
+    if go > .5:
+        d.text((P(.62, .90)), "SIGUE", font=font(38, "Black"), fill=(*YEL, int(255 * kp * min(1, (go - .5) / .3))), anchor="mm")
+    fr_ = font(40, "Black")
+    for j, txt in enumerate(rows):
+        a = ease((u - .6 - j * .55) / .35) * k
+        if a <= .02: continue
+        yy = (y + 480 + j * 66) * SS; x = 110 * SS
+        d.ellipse((x, yy - 9 * SS, x + 18 * SS, yy + 9 * SS), fill=(*YEL, int(255 * a)))
+        x += 40 * SS; on = False
+        for w in txt.split():
+            st = w.startswith("*"); en = w.rstrip(".,:;").endswith("*"); on = on or st
+            pw = w.replace("*", "") + " "
+            d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
+            if en: on = False
