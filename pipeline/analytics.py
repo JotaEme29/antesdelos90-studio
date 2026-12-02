@@ -31,7 +31,6 @@ def main():
         pls.append({"id": pl["id"], "title": pl["snippet"]["title"], "description": pl["snippet"].get("description", ""), "privacy": pl["status"]["privacyStatus"],
                     "videos": [{"pos": i["snippet"]["position"], "id": i["snippet"]["resourceId"].get("videoId"), "title": i["snippet"]["title"]} for i in its]})
     out["playlists"] = pls
-    json.dump(out, open(os.path.join(DATA, "metrics.json"), "w"), ensure_ascii=False, indent=2)
     # histórico de vistas para comparar vídeos a la misma edad (no es justo comparar uno de 13 h con otro de 3 días)
     hp = os.path.join(DATA, "history.csv"); new = not os.path.isfile(hp); ts = now()
     with open(hp, "a") as f:
@@ -52,5 +51,66 @@ def main():
     for v in sorted(out["videos"], key=lambda v: -(v.get("live_views") or v.get("views") or 0)):
         L.append(f"| [{v['title']}](https://youtu.be/{v['id']}) | {age(v['id'])} | {v.get('live_views', v.get('views', 0))} | {at24(v['id'])} | {v.get('live_likes', v.get('likes', 0))} | {v.get('live_comments', v.get('comments', 0))} | "
                  f"{v.get('estimatedMinutesWatched', 0)} | {v.get('averageViewDuration', 0)} | {round(v.get('averageViewPercentage', 0) or 0, 1)} | {v.get('subscribersGained', 0)} |")
+    try: L += deep(ya, yt, pub, out, ts, pubat)          # análisis fino (si una consulta falla, el informe básico sigue)
+    except Exception as e: L += ["", f"_Análisis fino no disponible: {str(e)[:200]}_"]
+    json.dump(out, open(os.path.join(DATA, "metrics.json"), "w"), ensure_ascii=False, indent=2)
     open(os.path.join(DATA, "report.md"), "w").write("\n".join(L) + "\n"); print("\n".join(L))
+
+def _q(ya, **kw):
+    r = ya.reports().query(ids="channel==MINE", **kw).execute(); cols = [h["name"] for h in r["columnHeaders"]]
+    return [dict(zip(cols, row)) for row in r.get("rows", [])]
+
+def _secs(iso):                                       # PT1M5S → 65
+    import re; m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or ""); return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
+
+def deep(ya, yt, pub, out, ts, pubat):
+    """Lo que de verdad dice si un Short funciona: cuántos se quedan en vez de pasarlo (vistas comprometidas / vistas),
+    cómo cae la retención segundo a segundo y dónde, de dónde vienen las vistas y cuántos suscriptores trae cada 1000 vistas."""
+    start = min(m.get("published_at", ts.isoformat())[:10] for _, m in pub); end = ts.date().isoformat()
+    ids = [m["video_id"] for _, m in pub]; dur = {}
+    for k in range(0, len(ids), 50):
+        for v in yt.videos().list(part="contentDetails", id=",".join(ids[k:k + 50])).execute().get("items", []): dur[v["id"]] = _secs(v["contentDetails"]["duration"])
+    eng = {}
+    try:
+        for r in _q(ya, startDate=start, endDate=end, metrics="views,engagedViews", dimensions="video", filters="video==" + ",".join(ids), maxResults=200):
+            eng[r["video"]] = r
+    except Exception as e: print("engagedViews no disponible:", e)
+    rows = []
+    for v in out["videos"]:
+        i = v["id"]; d = dur.get(i, 0); r = {"id": i, "title": v["title"], "dur": d, "views": v.get("views") or 0, "subs": v.get("subscribersGained") or 0}
+        e = eng.get(i)
+        if e and e.get("views"): r["stay"] = round(100 * e["engagedViews"] / e["views"], 1)
+        try:
+            cur = _q(ya, startDate=start, endDate=end, metrics="audienceWatchRatio,relativeRetentionPerformance", dimensions="elapsedVideoTimeRatio", filters=f"video=={i}")
+            if cur:
+                pts = [(c["elapsedVideoTimeRatio"], c["audienceWatchRatio"]) for c in cur]
+                at = lambda x: min(pts, key=lambda p: abs(p[0] - x))[1]
+                r["r3"] = round(100 * at(3 / d if d else .1), 0); r["r50"] = round(100 * at(.5), 0); r["r100"] = round(100 * at(.98), 0)
+                drops = [(pts[k][1] - pts[k + 1][1], pts[k + 1][0]) for k in range(1, len(pts) - 1)]
+                if drops: r["drop_s"] = round(max(drops)[1] * d, 1)
+                r["rel"] = round(sum(c.get("relativeRetentionPerformance", 0) for c in cur) / len(cur), 2)
+                v["retention"] = pts
+        except Exception as ex: print("retención", i, ex)
+        try:
+            src = _q(ya, startDate=start, endDate=end, metrics="views", dimensions="insightTrafficSourceType", filters=f"video=={i}")
+            tot = sum(c["views"] for c in src) or 1; r["feed"] = round(100 * sum(c["views"] for c in src if c["insightTrafficSourceType"] == "SHORTS") / tot)
+            v["sources"] = {c["insightTrafficSourceType"]: c["views"] for c in src}
+        except Exception as ex: print("fuentes", i, ex)
+        r["spk"] = round(1000 * r["subs"] / r["views"], 1) if r["views"] else 0
+        v.update({k: r[k] for k in ("stay", "r3", "r50", "r100", "drop_s", "rel", "feed", "spk", "dur") if k in r}); rows.append(r)
+    f = lambda x: "–" if x is None else x
+    L = ["", "## Análisis fino (YouTube Analytics)", "",
+         "- **Se quedan**: vistas comprometidas / vistas. En Shorts es lo más parecido a «Lo vieron / Lo pasaron»: cuántos no lo pasan al instante.",
+         "- **Ret. 3 s / 50 % / final**: % de espectadores que siguen en el segundo 3, a la mitad y al final (puede pasar del 100 % si lo vuelven a ver).",
+         "- **Mayor caída**: segundo donde más gente se va. **vs. similares**: retención frente a vídeos de YouTube de la misma duración (1 = igual, >1 mejor).",
+         "- **Feed**: % de vistas que vienen del feed de Shorts. **Subs/1000**: suscriptores por cada 1000 vistas.", "",
+         "| Vídeo | Dur. | Vistas | Se quedan | Ret. 3 s | Ret. 50 % | Ret. final | Mayor caída | vs. similares | Feed | Subs/1000 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in sorted(rows, key=lambda r: -(r.get("stay") or 0)):
+        L.append(f"| [{r['title'][:60]}](https://youtu.be/{r['id']}) | {r['dur']} s | {r['views']} | {f(r.get('stay'))} % | {f(r.get('r3'))} % | {f(r.get('r50'))} % | {f(r.get('r100'))} % | "
+                 f"{f(r.get('drop_s'))} s | {f(r.get('rel'))} | {f(r.get('feed'))} % | {r['spk']} |")
+    st = [r for r in rows if r.get("stay")]
+    if st:
+        avg = lambda xs: round(sum(xs) / len(xs), 1)
+        L += ["", f"Media de «se quedan»: {avg([r['stay'] for r in st])} % · media de retención a 3 s: {avg([r['r3'] for r in rows if r.get('r3') is not None] or [0])} % · subs/1000 medio: {avg([r['spk'] for r in rows])}"]
+    return L
 if __name__ == "__main__": main()
