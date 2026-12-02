@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "publish_at": "2026-12-01T22:00:00+01:00",
@@ -34,5 +34,6 @@
   "error": null,
   "notes": "Riesgo: el Barça recurrió para que Fermín cumpla ante el Celta. Si Apelación lo estima antes de publicar, pasar a draft.",
   "video_id": "B2OMgiwlOUo",
-  "uploaded_at": "2026-12-01T11:35:11+00:00"
+  "uploaded_at": "2026-12-01T11:35:11+00:00",
+  "published_at": "2026-12-02T03:29:52+00:00"
 }
