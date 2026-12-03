@@ -1,4 +1,4 @@
-"""Estilo 'cine' (v3.15, con modo pizarra, pizarra del rechace, cota entre líneas, pizarras de tarea, marca que arrastra, llegada desde atrás y modo realista): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
+"""Estilo 'cine' (v3.16, con modo pizarra, tarea jugada sobre el propio campo, pizarra del rechace, cota entre líneas, pizarras de tarea, marca que arrastra, llegada desde atrás y modo realista): cámara 3D que se mueve entre planos, campo oscuro, jugadores en 3D con nombre,
 titular que cambia en cada bloque, subtítulos que entran palabra a palabra y efectos de sonido.
 Inspirado en lo que funciona en los canales grandes de táctica (planos cambiantes, historia real con nombres,
 gancho provocador), no en una plantilla fija."""
@@ -1526,3 +1526,38 @@ def drillboard_clear(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propue
             pw = w.replace("*", "") + " "
             d.text((x, yy), pw, font=fr_, fill=(*(YEL if on else WHT), int(255 * a)), anchor="lm"); x += d.textlength(pw, font=fr_)
             if en: on = False
+
+
+# ------------------------------------------------------------------ mejora visual (v3.16, semana 30 nov–6 dic): la TAREA SE JUEGA EN EL CAMPO
+# Miguel (02-12): «las explicaciones de cómo se entrena tienen que estar mejor desarrolladas, en lo visual mientras se explica».
+# En vez de una pizarra fija con reglas, la cámara se queda en el mismo campo, se marca el espacio con conos y los jugadores
+# de la tarea se mueven paso a paso, sincronizados con cada frase (V.at). Arriba, una cabecera fina «Antes de los 90».
+def minigoal(b, cam, x, z, a=1.0, w=2.0, h=1.0):
+    """miniportería en 3D (2 x 1 m) de cara al campo, centrada en (x, z)."""
+    if a <= .02: return
+    d = ImageDraw.Draw(b, "RGBA")
+    g = [cam.P(px, z, py)[:2] for px, py in ((x - w / 2, 0), (x - w / 2, h), (x + w / 2, h), (x + w / 2, 0))]
+    d.line(g, fill=(230, 236, 242, int(235 * a)), width=int(3 * SS), joint="curve")
+
+def drill_area(b, cam, x0, x1, z0, z1, a=1.0, every=None):
+    """espacio de la tarea: fondo algo más claro y conos en las esquinas (y cada 'every' metros por los lados)."""
+    if a <= .02: return
+    zone(b, cam, [(x0, z0), (x1, z0), (x1, z1), (x0, z1)], (255, 255, 255), a * .55, fill=18)
+    pts = [(x0, z0), (x1, z0), (x1, z1), (x0, z1)]
+    if every:
+        n = max(1, int(round((z1 - z0) / every)))
+        pts += [(x, z0 + (z1 - z0) * i / n) for x in (x0, x1) for i in range(1, n)]
+    for x, z in sorted(pts, key=lambda p: -cam.P(*p)[2]): cone(b, cam, x, z, a, .9)
+
+def drill_header(b, t, t0, t1, kicker, title, chip="Propuesta de entrenador", top=250):
+    """cabecera de la tarea (sustituye a la pregunta fija mientras se ve la tarea): kicker, título y chip amarillo."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); k = ease((t - t0) / .35) * (1 - ease((t - t1 + .3) / .3))
+    if k <= .02: return
+    d.text((W2 / 2, (top - 10) * SS), kicker, font=font(28, "Bold"), fill=(*YEL, int(230 * k)), anchor="mm")
+    f = font(58, "Black"); yy = (top + 50) * SS
+    d.text((W2 / 2 + 3 * SS, yy + 4 * SS), title, font=f, fill=(0, 0, 0, int(170 * k)), anchor="mm")
+    d.text((W2 / 2, yy), title, font=f, fill=(*WHT, int(255 * k)), anchor="mm")
+    f = font(24, "Bold"); cw = d.textlength(chip, font=f); cy = (top + 118) * SS
+    d.rounded_rectangle((W2 / 2 - cw / 2 - 20 * SS, cy - 19 * SS, W2 / 2 + cw / 2 + 20 * SS, cy + 19 * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
+    d.text((W2 / 2, cy), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="mm")

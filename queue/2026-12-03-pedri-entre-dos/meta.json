@@ -1,0 +1,34 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "publish_at": "2026-12-03T22:00:00+01:00",
+  "title": "Un pase entre dos y el Atleti, roto: así llegó el 2-0 de Pedri, Olmo y Lamine #shorts",
+  "description": "LaLiga: Barça 2-1 Atlético (miércoles 2-12-2026, Camp Nou).\n\n2-0 (50'): Pedri filtra entre dos defensas para Dani Olmo, que abre a Lamine Yamal en la derecha: recorte y disparo al palo largo.\n\nLa idea (nuestra): un pase entre dos rivales los deja atrás a los dos. Pero ese hueco hay que provocarlo: que alguien salte.\n\nAntes de los 90 (propuesta de entrenador): medio campo, 4 contra 4 + portero y dos miniporterías en la línea de medio campo. El pivote conduce y no pasa hasta que un defensa salta a por él; entonces, pase entre líneas al mediapunta, que recibe perfilado y abre al extremo. Gol tras pase entre líneas, doble. Si roban, atacan las miniporterías.\n\n¿Tú filtras entre líneas o la juegas por fuera? Te leo en comentarios.\n\n#tactica #futbol #laliga #barça #pedri",
+  "tags": [
+    "táctica fútbol",
+    "FC Barcelona",
+    "Atlético de Madrid",
+    "Barça Atleti",
+    "Pedri",
+    "Dani Olmo",
+    "Lamine Yamal",
+    "pase entre líneas",
+    "entrenamiento fútbol base",
+    "antesdelos90",
+    "romper líneas"
+  ],
+  "sources": [
+    "https://www.infobae.com/america/agencias/2026/12/02/cronica-del-fc-barcelona-atletico-de-madrid-2-1/",
+    "https://www.infobae.com/espana/agencias/2026/12/02/2-1-lamine-yamal-asesta-otro-golpe-a-laliga-antes-de-marcharse-lesionado/",
+    "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/02/con-yamal-y-raphinha-inspirados-barcelona-vencio-al-atletico-y-prolonga-ventaja-como-lider-de-laliga.shtml",
+    "https://africa.espn.com/football/report/_/gameId/401882700",
+    "https://elmercurio.com.ec/deportes/2026/12/02/fcbarcelona-derrota-atletico-madrid/",
+    "https://www.diarioenpositivo.com/deporte/lamine-pedri-encumbran-barca-relegan-atletico/20261203093003099510.html",
+    "https://theobjective.com/deportes/futbol/laliga/2026-12-02/lamine-pedri-barca-atletico/",
+    "https://www.atlantico.net/deportes/barca-refuerza-liderato_1_20261203-4518480.html"
+  ],
+  "music": "music/mixkit/281-mixkit.mp3",
+  "error": null,
+  "notes": "La pizarra es una recreación de la idea, no de la jugada exacta. La tarea se juega en el propio campo (motor v3.16)."
+}
