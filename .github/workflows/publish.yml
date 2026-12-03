@@ -12,7 +12,7 @@ permissions: { contents: write }
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,6 +21,17 @@ jobs:
       - run: pip install -r requirements.txt
       - uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: whisper-small-v1 }
+      - name: ¿Hay historias en 3D por renderizar?
+        id: q3d
+        run: |
+          n=0; for f in queue/*/story3d.js; do d=$(dirname "$f"); [ -f "$d/video.mp4" ] && continue
+            grep -Eq '"status": *"(approved|awaiting_voice)"' "$d/meta.json" && n=1; done; echo "need=$n" >> "$GITHUB_OUTPUT"
+      - if: steps.q3d.outputs.need == '1'
+        uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - if: steps.q3d.outputs.need == '1'
+        name: Motor 3D (three.js + Chromium)
+        run: cd engine3d && npm ci && npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Validar cola
         run: python pipeline/validate.py
       - name: Renderizar y subir lo aprobado
