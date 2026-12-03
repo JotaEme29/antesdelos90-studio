@@ -1,0 +1,50 @@
+[
+ {
+  "p": "¿En qué nivel está tu entrenador?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿En qué nivel está tu entrenador?"
+ },
+ {
+  "p": "Nivel uno: el padre que se quedó con el equipo. ¡Todos a por el balón!",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " Nivel 1 el padre que se quedó con el equipo, todos a por el balón."
+ },
+ {
+  "p": "Nivel dos: el de los conos. Una hora de vueltas… y ni un balón.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Nivel, dos el de los conos, una hora de vueltas y ni un balón."
+ },
+ {
+  "p": "Nivel tres: el de la pizarra. Un cuatro, tres, tres… a niños de ocho años.",
+  "score": 0.714,
+  "ok_dur": true,
+  "oido": " Nivel 3, el de la pizarra. Un 4-3-3 a niños de 8 años."
+ },
+ {
+  "p": "Nivel cuatro: el que grita desde la banda. Toda la segunda parte. Nadie le oye.",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " Nivel 4 el que grita desde la banda, toda la segunda parte nadie le oye."
+ },
+ {
+  "p": "Nivel cinco: Toni. Balón, rival y una decisión en cada tarea.",
+  "score": 0.818,
+  "ok_dur": true,
+  "oido": " Nivel 5 Tony, Balón, Rival y una decisión en cada tarea."
+ },
+ {
+  "p": "El sábado ni grita: sus jugadores ya saben qué hacer. Porque el partido se gana antes de los noventa.",
+  "score": 0.947,
+  "ok_dur": true,
+  "oido": " El sábado ni grita. Sus jugadores ya saben qué hacer, porque el partido se gana antes  de los 90."
+ },
+ {
+  "p": "¿Y el tuyo, en qué nivel está?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " y el tuyo en qué nivel está."
+ }
+]
