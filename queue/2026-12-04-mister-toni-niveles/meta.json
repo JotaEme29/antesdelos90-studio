@@ -1,14 +1,27 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
   "publish_at": "2026-12-04T14:00:00+01:00",
   "title": "¿En qué nivel está tu entrenador? Del 1 al 5 #shorts",
   "description": "Cada nivel de entrenador de fútbol base:\n\nNivel 1: el padre que se quedó con el equipo. ¡Todos a por el balón!\nNivel 2: el de los conos. Una hora de vueltas… y ni un balón.\nNivel 3: el de la pizarra. Un 4-3-3 a niños de 8 años.\nNivel 4: el que grita desde la banda. Toda la segunda parte. Nadie le oye.\nNivel 5: Toni. Balón, rival y una decisión en cada tarea. El sábado ni grita: sus jugadores ya saben qué hacer.\n\nPorque el partido se gana antes de los 90.\n\n¿Y el tuyo, en qué nivel está? Te leo en comentarios.\n\n(Toni es un personaje inventado. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #futbol #entrenamiento",
-  "tags": ["fútbol base", "entrenador de fútbol", "niveles de entrenador", "Míster Toni", "tareas de entrenamiento", "toma de decisiones", "humor fútbol", "antesdelos90"],
-  "sources": ["Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Pieza de humor sin datos: Toni y los demás entrenadores son personajes inventados."],
+  "tags": [
+    "fútbol base",
+    "entrenador de fútbol",
+    "niveles de entrenador",
+    "Míster Toni",
+    "tareas de entrenamiento",
+    "toma de decisiones",
+    "humor fútbol",
+    "antesdelos90"
+  ],
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Pieza de humor sin datos: Toni y los demás entrenadores son personajes inventados."
+  ],
   "music": "music/mixkit/148-mixkit.mp3",
   "error": null,
-  "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS generada por el workflow «Voz clonada»). Formato POV por niveles, referencia de Miguel del 03-12 (MUNDO POV). El 3D se renderiza en publish.yml."
+  "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS generada por el workflow «Voz clonada»). Formato POV por niveles, referencia de Miguel del 03-12 (MUNDO POV). El 3D se renderiza en publish.yml.",
+  "video_id": "j92uq28VmE8",
+  "uploaded_at": "2026-12-03T15:27:57+00:00"
 }
