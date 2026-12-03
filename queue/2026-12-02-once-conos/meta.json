@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "file",
   "voice": false,
   "publish_at": "2026-12-02T19:30:00+01:00",
@@ -22,5 +22,6 @@
   "notes": "v5 (historia de Toni en 3D, voz Qwen3-TTS) renderizada en local; se sube como archivo (format file). La versión antigua (7tLgwUsnE0g) la borró Miguel.",
   "video_id": "SLGxPCJorxY",
   "uploaded_at": "2026-12-02T14:28:34+00:00",
-  "error": null
+  "error": null,
+  "published_at": "2026-12-03T08:11:27+00:00"
 }

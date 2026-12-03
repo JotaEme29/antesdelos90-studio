@@ -1,30 +1,32 @@
-# Informe @antesdelos90 · 2026-12-02
+# Informe @antesdelos90 · 2026-12-03
 
-Suscriptores: 16 · Vistas totales: 6850 · Vídeos: 20
+Suscriptores: 16 · Vistas totales: 7838 · Vídeos: 22
 
 Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va 1-3 días por detrás.
 
 | Vídeo | Publicado hace | Vistas | Vistas a 24 h | Likes | Coment. | Min vistos | Dur. media (s) | % visto | Subs |
 |---|---|---|---|---|---|---|---|---|---|
-| [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 73 h | 1007 | 948 | 14 | 0 | 174 | 19 | 50.8 | 4 |
-| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 427 h | 887 | 359 | 19 | 0 | 325 | 42 | 55.9 | 4 |
-| [Salida de tres: por qué el pivote baja entre centrales #shorts](https://youtu.be/dCSiaVOFfxU) | 361 h | 861 | 816 | 8 | 0 | 141 | 26 | 81.9 | 3 |
-| [Así ganó Mourinho el Clásico: le quitó el centro al Barça #shorts](https://youtu.be/63ZIgH9HvjY) | 259 h | 687 | 355 | 9 | 0 | 69 | 16 | 35.7 | 1 |
-| [Así ganó Inglaterra a la campeona del mundo: presión arriba y al hombre #shorts](https://youtu.be/9-lijHew1Pc) | 235 h | 529 | 468 | 7 | 0 | 72 | 17 | 33.0 | 0 |
-| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 409 h | 494 | 431 | 5 | 0 | 57 | 18 | 55.8 | 2 |
-| [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 145 h | 484 | 221 | 1 | 0 | 48 | 13 | 31.4 | 0 |
-| [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 433 h | 452 | 204 | 5 | 0 | 51 | 15 | 48.1 | 0 |
-| [2 goles al Atleti y no estará: ¿quién llega por Fermín? #shorts](https://youtu.be/B2OMgiwlOUo) | 17 h | 434 | 434 | 8 | 0 | 0 | 0 | 0 | 0 |
-| [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 193 h | 256 | 95 | 3 | 0 | 14 | 11 | 25.7 | 1 |
-| [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 403 h | 248 | 228 | 6 | 0 | 96 | 43 | 59.0 | 0 |
-| [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #shorts](https://youtu.be/ZaPReVzu5mQ) | 234 h | 160 | 130 | 1 | 0 | 11 | 15 | 31.7 | 0 |
-| [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así llegó el 5-1 al PSV #shorts](https://youtu.be/7IStO4_j-qg) | 169 h | 160 | 91 | 0 | 0 | 12 | 15 | 37.6 | 0 |
-| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 379 h | 125 | 26 | 8 | 0 | 61 | 60 | 75.4 | 2 |
-| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bournemouth al Celta #shorts](https://youtu.be/dPXHfPS7LiA) | 121 h | 123 | 67 | 0 | 0 | 9 | 15 | 36.5 | 0 |
-| [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 307 h | 118 | 76 | 4 | 0 | 35 | 38 | 70.3 | 0 |
-| [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 217 h | 100 | 98 | 1 | 0 | 6 | 15 | 29.2 | 0 |
-| [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 289 h | 93 | 32 | 3 | 0 | 23 | 29 | 93.5 | 0 |
-| [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 331 h | 45 | 23 | 1 | 0 | 61 | 190 | 596.3 | 1 |
+| [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 90 h | 1008 | 948 | 14 | 0 | 176 | 19 | 51.0 | 4 |
+| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 445 h | 896 | 359 | 19 | 0 | 327 | 42 | 55.8 | 4 |
+| [Salida de tres: por qué el pivote baja entre centrales #shorts](https://youtu.be/dCSiaVOFfxU) | 379 h | 861 | 816 | 8 | 0 | 141 | 26 | 81.9 | 3 |
+| [2 goles al Atleti y no estará: ¿quién llega por Fermín? #shorts](https://youtu.be/B2OMgiwlOUo) | 35 h | 801 | 434 | 11 | 0 | 0 | 0 | 0 | 0 |
+| [Así ganó Mourinho el Clásico: le quitó el centro al Barça #shorts](https://youtu.be/63ZIgH9HvjY) | 277 h | 687 | 355 | 9 | 0 | 69 | 16 | 35.7 | 1 |
+| [Así ganó Inglaterra a la campeona del mundo: presión arriba y al hombre #shorts](https://youtu.be/9-lijHew1Pc) | 253 h | 529 | 468 | 7 | 0 | 72 | 17 | 33.0 | 0 |
+| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 427 h | 495 | 431 | 5 | 0 | 57 | 18 | 55.8 | 2 |
+| [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 163 h | 484 | 221 | 1 | 0 | 48 | 13 | 31.4 | 0 |
+| [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 451 h | 452 | 204 | 5 | 0 | 51 | 15 | 48.1 | 0 |
+| [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 13 h | 411 | – | 5 | 0 | 0 | 0 | 0 | 0 |
+| [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 211 h | 256 | 95 | 3 | 0 | 14 | 11 | 25.7 | 1 |
+| [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 421 h | 248 | 228 | 6 | 0 | 96 | 43 | 59.0 | 0 |
+| [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #shorts](https://youtu.be/ZaPReVzu5mQ) | 252 h | 160 | 130 | 1 | 0 | 11 | 15 | 31.7 | 0 |
+| [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así llegó el 5-1 al PSV #shorts](https://youtu.be/7IStO4_j-qg) | 187 h | 160 | 91 | 0 | 0 | 12 | 15 | 37.6 | 0 |
+| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 397 h | 135 | 26 | 8 | 0 | 66 | 59 | 74.2 | 2 |
+| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bournemouth al Celta #shorts](https://youtu.be/dPXHfPS7LiA) | 139 h | 123 | 67 | 0 | 0 | 9 | 15 | 36.7 | 0 |
+| [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 325 h | 119 | 76 | 4 | 0 | 35 | 38 | 70.3 | 0 |
+| [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 235 h | 100 | 98 | 1 | 0 | 6 | 15 | 29.2 | 0 |
+| [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 307 h | 93 | 32 | 3 | 0 | 23 | 29 | 93.5 | 0 |
+| [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 349 h | 46 | 23 | 1 | 0 | 61 | 190 | 596.3 | 1 |
+| [De 1.ª Federación y tumbó al Levante: así se castiga un mal despeje #shorts](https://youtu.be/-WuyzmcZ7DU) | 11 h | 32 | – | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Análisis fino (YouTube Analytics)
 
@@ -36,23 +38,25 @@ Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va
 | Vídeo | Dur. | Vistas | Se quedan | Ret. 3 s | Ret. 50 % | Ret. final | Mayor caída | vs. similares | Feed | Subs/1000 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 73 s | 247 | 52.6 % | 113.0 % | 62.0 % | 18.0 % | 10.9 s | 0.51 | 88 % | 0.0 |
-| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 76 s | 866 | 51.3 % | 105.0 % | 57.0 % | 15.0 % | 6.1 s | 0.48 | 65 % | 4.6 |
+| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 76 s | 875 | 51.2 % | 106.0 % | 57.0 % | 15.0 % | 6.1 s | 0.48 | 65 % | 4.6 |
 | [3-5-2: el carrilero, extremo con balón y defensa sin él #sho](https://youtu.be/SUXY9nJuRtM) | 32 s | 91 | 49.5 % | 144.0 % | 89.0 % | 53.0 % | 2.6 s | 0.61 | 25 % | 0.0 |
-| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 80 s | 112 | 48.2 % | 107.0 % | 80.0 % | 24.0 % | 75.2 s | 0.6 | 3 % | 17.9 |
-| [Más balón y perdió con el Alavés: el área sin ocupar del Mad](https://youtu.be/xTOHOmaxPIQ) | 38 s | 950 | 45.8 % | 113.0 % | 48.0 % | 10.0 % | 5.3 s | 0.47 | 98 % | 4.2 |
+| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 80 s | 121 | 48.8 % | 108.0 % | 78.0 % | 24.0 % | 74.4 s | 0.6 | 2 % | 16.5 |
+| [Más balón y perdió con el Alavés: el área sin ocupar del Mad](https://youtu.be/xTOHOmaxPIQ) | 38 s | 969 | 45.4 % | 113.0 % | 48.0 % | 10.0 % | 5.7 s | 0.47 | 98 % | 4.1 |
 | [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 55 s | 118 | 43.2 % | 120.0 % | 69.0 % | 25.0 % | 5.0 s | 0.58 | 64 % | 0.0 |
 | [Basculación en el 4-4-2: todo el bloque hacia el balón #shor](https://youtu.be/9kxm4cxKrcs) | 32 s | 45 | 42.2 % | 663.0 % | 616.0 % | 563.0 % | 4.8 s | 0.54 | 47 % | 22.2 |
-| [Así ganó Inglaterra a la campeona del mundo: presión arriba ](https://youtu.be/9-lijHew1Pc) | 52 s | 527 | 40.0 % | 103.0 % | 22.0 % | 6.0 % | 5.2 s | 0.24 | 93 % | 0.0 |
+| [Así ganó Inglaterra a la campeona del mundo: presión arriba ](https://youtu.be/9-lijHew1Pc) | 52 s | 528 | 40.0 % | 103.0 % | 22.0 % | 6.0 % | 5.2 s | 0.24 | 93 % | 0.0 |
 | [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 32 s | 452 | 38.7 % | 111.0 % | 34.0 % | 9.0 % | 4.8 s | 0.41 | 89 % | 0.0 |
 | [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille ](https://youtu.be/2ijI4px7I0c) | 42 s | 484 | 36.6 % | 103.0 % | 19.0 % | 4.0 % | 4.6 s | 0.29 | 96 % | 0.0 |
 | [Salida de tres: por qué el pivote baja entre centrales #shor](https://youtu.be/dCSiaVOFfxU) | 32 s | 861 | 32.9 % | 134.0 % | 80.0 % | 18.0 % | 31.0 s | 0.55 | 90 % | 3.5 |
-| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 34 s | 493 | 32.3 % | 109.0 % | 50.0 % | 11.0 % | 6.5 s | 0.39 | 89 % | 4.1 |
+| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 34 s | 494 | 32.4 % | 109.0 % | 50.0 % | 11.0 % | 6.5 s | 0.39 | 88 % | 4.0 |
 | [Así ganó Mourinho el Clásico: le quitó el centro al Barça #s](https://youtu.be/63ZIgH9HvjY) | 46 s | 687 | 30.4 % | 106.0 % | 28.0 % | 8.0 % | 6.0 s | 0.4 | 97 % | 1.5 |
 | [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así lle](https://youtu.be/7IStO4_j-qg) | 42 s | 160 | 23.8 % | 100 % | 26.0 % | 5.0 % | 15.5 s | 0.12 | 92 % | 0.0 |
+| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bourn](https://youtu.be/dPXHfPS7LiA) | 43 s | 123 | 22.8 % | 104.0 % | 25.0 % | 4.0 % | 4.7 s | 0.23 | 69 % | 0.0 |
 | [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #sho](https://youtu.be/ZaPReVzu5mQ) | 50 s | 160 | 22.5 % | 106.0 % | 20.0 % | 11.0 % | 9.0 s | 0.42 | 91 % | 0.0 |
-| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bourn](https://youtu.be/dPXHfPS7LiA) | 43 s | 123 | 22.0 % | 104.0 % | 26.0 % | 4.0 % | 4.7 s | 0.24 | 70 % | 0.0 |
 | [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Ev](https://youtu.be/PMSVjeUY2pw) | 43 s | 256 | 21.5 % | 104.0 % | 11.0 % | 4.0 % | 4.7 s | 0.25 | 97 % | 3.9 |
 | [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United ](https://youtu.be/mK7ab2vekLo) | 52 s | 100 | 15.0 % | 100 % | 7.0 % | 7.0 % | 21.3 s | 0.06 | 97 % | 0.0 |
 | [2 goles al Atleti y no estará: ¿quién llega por Fermín? #sho](https://youtu.be/B2OMgiwlOUo) | 36 s | 0 | – % | – % | – % | – % | – s | – | 0 % | 0 |
+| [De 1.ª Federación y tumbó al Levante: así se castiga un mal ](https://youtu.be/-WuyzmcZ7DU) | 41 s | 0 | – % | – % | – % | – % | – s | – | 0 % | 0 |
+| [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 68 s | 0 | – % | – % | – % | – % | – s | – | 0 % | 0 |
 
-Media de «se quedan»: 36.0 % · media de retención a 3 s: 141.4 % · subs/1000 medio: 3.3
+Media de «se quedan»: 36.1 % · media de retención a 3 s: 141.5 % · subs/1000 medio: 2.9
