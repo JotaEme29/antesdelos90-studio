@@ -1,0 +1,33 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "publish_at": "2026-12-05T22:00:00+01:00",
+  "title": "Simeone: tener un Lamine, «no va a suceder». ¿Cómo se gana sin un crack? #shorts",
+  "description": "Simeone, tras el Barça 2-1 Atlético: «Tener a un Ronaldo, un Messi, un Lamine Yamal o un Mbappé es algo que no va a suceder» (EFE). Este sábado, antes del Atleti-Betis, se defendió de las críticas por esas palabras.\n\nLa idea (nuestra): si no tienes a quien gana el uno contra uno, el uno contra uno lo fabrican dos. El extremo recibe abierto y fija a su defensor; su lateral dobla por fuera. El defensor tiene que elegir: si salta al extremo, el lateral queda libre; si sigue al lateral, el extremo tiene campo. (Pizarra: idea, no jugada real.)\n\nAntes de los 90 (propuesta de entrenador): pasillo de banda de 30 x 15. Lateral con balón y extremo contra un defensor; a los 3 segundos entra otro. Regla: el extremo no encara; fija y elige: suelta o conduce. Punto si el centro llega al delantero. El entrenador corrige: ¿has fijado antes de decidir?\n\n¿Prefieres un Lamine o un equipo que lo fabrique? Te leo en comentarios.\n\n#tactica #futbol #laliga #atleti #simeone",
+  "tags": [
+    "táctica fútbol",
+    "Simeone",
+    "Atlético de Madrid",
+    "Atleti",
+    "Lamine Yamal",
+    "2 contra 1",
+    "fijar y soltar",
+    "lateral doblando",
+    "entrenamiento fútbol base",
+    "antesdelos90",
+    "tarea integrada"
+  ],
+  "sources": [
+    "https://www.infobae.com/espana/agencias/2026/12/02/simeone-parece-que-estamos-cerca-pero-estamos-mas-lejos-de-lo-que-pensamos/",
+    "https://www.emol.com/noticias/Deportes/2026/12/03/1219024/diego-simeone-atletico-madrid-barcelona.html",
+    "https://www.beinsports.com/es-us/football/la-liga/articles/simeone-advierte-que-el-atl%C3%A9tico-est%C3%A1-m%C3%A1s-distante-del-barcelona-de-lo-que-sugiere-la-tabla-2026-12-03",
+    "https://www.infobae.com/espana/agencias/2026/12/05/simeone-se-busca-distorsionar-para-que-la-gente-jugadores-y-club-no-piensen-bien-de-mi/",
+    "https://www.estoesatleti.es/noticias/simeone-habla-claro-gente-sabe-que-di-atletico/20261205124907043836.html",
+    "https://unitel.bo/noticias/agencias/simeone-se-busca-distorsionar-para-que-la-gente-jugadores-y-club-no-piensen-bien-de-mi-NG25326946",
+    "https://www.infobae.com/america/agencias/2026/12/05/simeone-la-gente-sabe-todo-lo-que-le-doy-al-atletico-y-lo-que-le-voy-a-seguir-dando/"
+  ],
+  "music": "music/mixkit/443-mixkit.mp3",
+  "error": null,
+  "notes": "Formato «¿Por qué…?». La pizarra es una idea (no se nombra a ningún jugador ni se recrea una jugada real). La tarea se juega en el propio campo (motor v3.16). Experimento de la semana: gancho con nombre y dato (la cita de Simeone)."
+}

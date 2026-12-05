@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "publish_at": "2026-12-03T22:00:00+01:00",
@@ -30,5 +30,5 @@
   ],
   "music": "music/mixkit/281-mixkit.mp3",
   "error": null,
-  "notes": "La pizarra es una recreación de la idea, no de la jugada exacta. La tarea se juega en el propio campo (motor v3.16)."
+  "notes": "La pizarra es una recreación de la idea, no de la jugada exacta. La tarea se juega en el propio campo (motor v3.16). · 05-12: pasa a draft, no llegó la voz y la actualidad caducó."
 }
