@@ -1,0 +1,36 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "series": "explicado",
+  "series_n": 1,
+  "publish_at": "2026-12-07T22:00:00+01:00",
+  "title": "La trampa del fuera de juego del Barça de Flick · Explicado n.º 1 #shorts",
+  "description": "Explicado por un entrenador n.º 1: la defensa adelantada (la trampa del fuera de juego) del Barça de Flick.\n\nEn el Real Madrid 0-4 Barça de octubre de 2024, Mbappé cayó ocho veces en fuera de juego. No es mala suerte: el Barça de Flick defiende lejos de su portería, a veces en medio campo.\n\nLa clave: mirar al que va a pasar. Pasador presionado, balón tapado: la línea sube. Pasador con tiempo, balón descubierto: la línea corre atrás. (Pizarra: recreación de la idea, no de una jugada concreta.)\n\nAntes de los 90 (propuesta de entrenador): medio campo, cuatro defensas y un mediocampista contra tres atacantes y un pasador, que empieza en el centro. El mediocampista sale a presionarle. Si llega, «arriba» y suben los cuatro a la vez; si no llega, corren atrás de perfil. Punto por cada fuera de juego; gol encajado, doble. Corrección: ¿quién ha dado la orden?\n\n¿Tú defenderías tan arriba o esperarías atrás? Te leo en comentarios.\n\n#tactica #futbol #fueradejuego #barcelona #entrenador",
+  "tags": [
+    "fuera de juego",
+    "defensa adelantada",
+    "trampa del fuera de juego",
+    "Barça de Flick",
+    "Hansi Flick",
+    "Mbappé",
+    "táctica fútbol",
+    "explicado por un entrenador",
+    "entrenamiento fútbol",
+    "antesdelos90",
+    "línea defensiva"
+  ],
+  "sources": [
+    "https://www.cbssports.com/soccer/news/real-madrid-vs-barcelona-takeaways-lamine-yamal-shows-up-in-el-clasico-but-where-was-kylian-mbappe",
+    "https://ca.sports.yahoo.com/news/kylian-mbapp-makes-laliga-history-221900287.html",
+    "https://www.clarosports.com/futbol/laliga/la-linea-defensiva-del-barcelona-una-maquina-bien-entrenada-para-forzar-la-posicion-adelantada/",
+    "https://es.ara.cat/deportes/fc-barcelona/locura-flick-desespera-rivales-barca_1_5169980.html",
+    "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-la-especialidad-del-barca-de-flick-fuera-de-juego-y-arriesgarse-contra-el-real-madrid/23FCpXIE",
+    "https://es.ara.cat/deportes/fc-barcelona/hansi-flick-quiere-tapar-hemorragia_1_5551553.html",
+    "https://okdiario.com/deportes/psg-conquisto-montjuic-estrategia-que-rayo-desnudo-barca-adios-trampa-flick-15513174/amp",
+    "https://es.ara.cat/deportes/fc-barcelona/enfadarse-hansi-flick_129_5925142.html"
+  ],
+  "music": "music/mixkit/682-mixkit.mp3",
+  "error": null,
+  "notes": "Serie Explicado n.º 1 (estrategia del 05-12). Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado (jueves 10), no pasa a draft."
+}

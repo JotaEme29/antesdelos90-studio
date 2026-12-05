@@ -38,3 +38,8 @@ Cada semana: un experimento, su resultado y qué se mantiene. Comparar siempre a
 **Experimento semana 30 nov–6 dic (un solo cambio): gancho con dato y nombre en la primera frase.** Además de la pregunta, el primer segundo lleva un dato que choque con el nombre propio («18 goles en Liga… y era extremo»), no solo la pregunta. Medir «Lo vieron / Lo pasaron» y vistas a 24 h frente al Madrid-Alavés (948 en 19 h) y frente a nuestra media.
 
 **Pendiente (Miguel):** el dato «Lo vieron / Lo pasaron» del Madrid-Alavés en YouTube Studio.
+
+## 05-12 · Análisis de audiencia y nueva estrategia (aprobada por Miguel)
+- Audiencia (YouTube Analytics, 12 nov–5 dic): 82 % hombres, 68 % de 25–44 años; España 27 %, Latinoamérica 69 % (México 20 %, Argentina 17 %). 87 % feed de Shorts, 9 % búsqueda (sistemas), 0,5 % suscriptores. Un vídeo vive 72 h.
+- Por tipo: sistemas sin fecha 3,5 subs/1000 y 17 % búsqueda (12 de 18 suscriptores); actualidad sin voz 0,8 subs/1000 y 27 % se quedan; pizarra con voz y nombre grande ~950 vistas; equipos pequeños < 200; Toni ~1.000 vistas y 55 % se quedan.
+- **Plan 7 dic–3 ene (un solo cambio de fondo: parrilla fija de tres series).** Medir cada lunes por serie: vistas a 72 h, «se quedan», subs/1000, % búsqueda. Objetivo 50 suscriptores el 03-01.
