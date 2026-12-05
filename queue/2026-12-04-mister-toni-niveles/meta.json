@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -23,5 +23,6 @@
   "error": null,
   "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS generada por el workflow «Voz clonada»). Formato POV por niveles, referencia de Miguel del 03-12 (MUNDO POV). El 3D se renderiza en publish.yml.",
   "video_id": "j92uq28VmE8",
-  "uploaded_at": "2026-12-03T15:27:57+00:00"
+  "uploaded_at": "2026-12-03T15:27:57+00:00",
+  "published_at": "2026-12-05T08:23:34+00:00"
 }
