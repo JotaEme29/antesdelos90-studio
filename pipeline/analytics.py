@@ -55,6 +55,9 @@ def main():
     except Exception as e: L += ["", f"_Análisis fino no disponible: {str(e)[:200]}_"]
     json.dump(out, open(os.path.join(DATA, "metrics.json"), "w"), ensure_ascii=False, indent=2)
     open(os.path.join(DATA, "report.md"), "w").write("\n".join(L) + "\n"); print("\n".join(L))
+    try:                                              # audiencia: edad, países, fuentes, búsquedas (data/audiencia.json)
+        import audience; audience.main(ya)
+    except Exception as e: print("audiencia no disponible:", e)
 
 def _q(ya, **kw):
     r = ya.reports().query(ids="channel==MINE", **kw).execute(); cols = [h["name"] for h in r["columnHeaders"]]
