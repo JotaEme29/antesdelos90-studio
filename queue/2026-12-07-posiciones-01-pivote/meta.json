@@ -1,0 +1,31 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 1,
+  "publish_at": "2026-12-07T14:00:00+01:00",
+  "title": "Qué hace el pivote (el 5): Busquets · Las posiciones explicadas n.º 1 #shorts",
+  "description": "Las posiciones, explicadas por un entrenador n.º 1: el pivote (el 5). Una guía para entrenadores, jugadores y padres.\n\nBusquets jugó más de 700 partidos con el Barça. El pivote juega delante de los centrales, en el centro. Con balón, siempre ofrece un pase y mira antes de recibir. Sin balón, tapa el centro para que el rival no entre. Si eres padre, no cuentes sus goles: cuenta cuántas veces la pide. (Pizarra: recreación de la idea, no de una jugada concreta.)\n\nAntes de los 90 (propuesta de entrenador): rondo de cuatro contra dos con un pivote dentro. El balón no cambia de lado sin pasar por él. Si recibe mirando a su portería, no vale. Corrección: ¿has mirado antes de que llegue el balón?\n\n¿Tu equipo tiene un 5 o lo tienes que inventar? Te leo en comentarios.\n\n(Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #pivote #busquets #futbolbase",
+  "tags": [
+    "pivote",
+    "mediocentro defensivo",
+    "el 5",
+    "Busquets",
+    "posiciones del fútbol",
+    "posiciones explicadas",
+    "fútbol base",
+    "rondo",
+    "entrenamiento fútbol",
+    "guía para padres",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.fcbarcelona.es/es/noticias/3015828/sergio-busquets-700-partidos-con-el-barca",
+    "https://www.eltiempo.com/deportes/futbol-internacional/sergio-busquets-llego-a-su-partido-700-con-el-barcelona-733483"
+  ],
+  "music": "music/mixkit/135-mixkit.mp3",
+  "error": null,
+  "notes": "Serie «Las posiciones, explicadas» n.º 1 (06-12, Miguel: guía para entrenadores, jugadores y padres; pieza sin fecha pedida para TikTok hoy). Voz clonada automática. En YouTube, lunes 7 a las 14:00 (separado del Explicado de las 22:00). Capítulo que luego irá al vídeo largo «Todas las posiciones» del 19-12."
+}
