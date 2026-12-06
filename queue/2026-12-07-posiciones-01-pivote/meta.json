@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -27,5 +27,5 @@
   ],
   "music": "music/mixkit/135-mixkit.mp3",
   "error": null,
-  "notes": "Serie «Las posiciones, explicadas» n.º 1 (06-12, Miguel: guía para entrenadores, jugadores y padres; pieza sin fecha pedida para TikTok hoy). Voz clonada automática. En YouTube, lunes 7 a las 14:00 (separado del Explicado de las 22:00). Capítulo que luego irá al vídeo largo «Todas las posiciones» del 19-12."
+  "notes": "Serie «Las posiciones, explicadas» n.º 1 (06-12, Miguel: guía para entrenadores, jugadores y padres; pieza sin fecha pedida para TikTok hoy). Voz clonada automática. En YouTube, lunes 7 a las 14:00 (separado del Explicado de las 22:00). Capítulo que luego irá al vídeo largo «Todas las posiciones» del 19-12. 06-12 noche: Miguel, «es demasiado simple»; en pausa hasta rehacerlo como guía completa del pivote."
 }
