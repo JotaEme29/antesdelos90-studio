@@ -1,0 +1,42 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 1,
+  "publish_at": "2026-12-07T14:00:00+01:00",
+  "title": "El pivote, explicado entero: tipos, ataque, defensa · Las posiciones n.º 1 #shorts",
+  "description": "Las posiciones, explicadas por un entrenador n.º 1: guía completa del pivote (el 5), para entrenadores, jugadores y padres.\n\nQué es: el mediocentro que juega delante de los centrales, por el centro; el eje del equipo.\nTres tipos: posicional (Busquets), organizador o regista (Pirlo) y defensivo (Casemiro). Con dos, doble pivote.\nEn ataque, cuatro referencias: el balón (siempre en línea de pase con el que lo tiene), los delanteros rivales (a su espalda, fuera de su sombra), sus centrales (si les aprietan, baja a su altura y se abren: la salida lavolpiana) y el lado contrario (mira antes de recibir para girar y cambiar el juego).\nEn defensa, tres tareas: proteger el centro, vigilar (detrás del balón para frenar la contra) y cubrir (ocupa el hueco del central o del lateral).\nQué necesita: mirar mucho, pase corto y largo, control orientado, leer el juego, hablar y calma bajo presión.\n\nAntes de los 90 (propuesta de entrenador): rondo de cuatro contra dos con el pivote dentro (el balón no cambia de lado sin pasar por él) y salida desde el portero, dos centrales y el pivote contra dos delanteros: si aprietan a los centrales, el pivote baja entre ellos y salen tres contra dos en la primera línea; punto si llegan al medio campo con el balón. Corrección: ¿has mirado antes de recibir?\n\nSi eres padre, no cuentes sus goles: cuenta cuántas veces se ofrece, cuántos balones pierde y cuántos recupera.\n\n¿Qué tipo de pivote tiene tu equipo? Te leo en comentarios.\n\n(Pizarra: recreación de las ideas, no de jugadas concretas. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #pivote #futbolbase #entrenador",
+  "tags": [
+    "pivote",
+    "qué es un pivote",
+    "tipos de pivote",
+    "mediocentro defensivo",
+    "doble pivote",
+    "regista",
+    "salida lavolpiana",
+    "Busquets",
+    "Rodri",
+    "Pirlo",
+    "Casemiro",
+    "posiciones del fútbol",
+    "fútbol base",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.fcbarcelona.es/es/noticias/3015828/sergio-busquets-700-partidos-con-el-barca",
+    "https://www.eltiempo.com/deportes/futbol-internacional/sergio-busquets-llego-a-su-partido-700-con-el-barcelona-733483",
+    "https://www.tudn.com/futbol/rodri-elegido-como-ganador-del-balon-de-oro-2024-por-france-football",
+    "https://www.eluniversal.com.co/deportes/2024/10/28/asi-juega-rodri-el-sorpresivo-balon-de-oro/",
+    "https://www.fourfourtwo.com/features/the-regista-football-tactics-explained",
+    "https://breakingthelines.com/@btl/the-evolution-of-the-deep-lying-playmaker-from-pirlo-to-rodri",
+    "https://www.realmadrid.com/es-ES/el-club/historia/leyendas-futbol/carlos-henrique-casimiro",
+    "https://okdiario.com/deportes/casemiro-hombre-equilibro-madrid-2934950",
+    "https://www.tiempoar.com.ar/ta_article/la-salida-es-por-abajo/amp/",
+    "https://www.sisal.it/scommesse-matchpoint/blog/analisi/salida-lavolpiana"
+  ],
+  "music": "music/mixkit/135-mixkit.mp3",
+  "error": null,
+  "notes": "Serie «Las posiciones, explicadas» n.º 1, versión completa (Miguel, 06-12: «demasiado simple… explicar cada una de las funciones del pivote, tipos, ataque, defensa, referencias, capacidades»). Vertical de ~2:15, voz clonada automática. Sustituye a queue/2026-12-07-posiciones-01-pivote (draft). TikTok hoy; YouTube lunes 7 a las 14:00. Entra en el largo «Todas las posiciones» del 19-12."
+}
