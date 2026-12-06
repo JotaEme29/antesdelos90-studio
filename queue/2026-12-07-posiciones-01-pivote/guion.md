@@ -6,10 +6,10 @@ Más de setecientos partidos con el Barça y casi nunca en el resumen: Busquets,
 Juega delante de los centrales, en el centro.
 Con balón, siempre ofrece un pase y mira antes de recibir.
 Sin balón, tapa el centro para que el rival no entre.
-Si eres padre, no cuentes sus goles: cuenta cuántas veces la pide.
+Padre: no cuentes sus goles, cuenta cuántas veces la pide.
 Tarea: rondo de cuatro contra dos, con un pivote dentro.
 El balón no cambia de lado sin pasar por él.
-Si recibe mirando a su portería, no vale.
+Si recibe de espaldas, sin ver el otro lado, no vale.
 Corrijo: ¿has mirado antes de que llegue el balón?
 ¿Tu equipo tiene un cinco o lo tienes que inventar?
 

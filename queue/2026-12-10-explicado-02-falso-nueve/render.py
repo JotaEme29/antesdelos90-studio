@@ -28,7 +28,7 @@ SCRIPT = [
     "Corrijo: ¿has mirado al central antes de bajar?",
     "¿Prefieres un nueve de área o un falso nueve?",
 ]
-KEYS = ["dos", "nueve", "baja", "referencia.", "espalda.", "solo", "gira.", "entre", "él.", "pica;", "mirado", "falso"]
+KEYS = ["dos", "nueve", "baja", "referencia.", "espalda.", "solo", "gira.", "entre", "pasa", "pica;", "mirado", "falso"]
 V = C.voice_clock(SCRIPT)
 (T_HOOK, T_FALSO, T_REF, T_SAL, T_QUE, T_TAREA, T_T2, T_T3, T_T4, T_T5, T_PREG) = (V.at(p) for p in (
     "Messi marcó dos en", "Es el falso nueve", "Los centrales se quedan", "Si salen con él", "Si se quedan, Messi",

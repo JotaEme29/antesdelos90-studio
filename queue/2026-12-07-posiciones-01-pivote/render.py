@@ -19,18 +19,18 @@ SCRIPT = [
     "Juega delante de los centrales, en el centro.",
     "Con balón, siempre ofrece un pase y mira antes de recibir.",
     "Sin balón, tapa el centro para que el rival no entre.",
-    "Si eres padre, no cuentes sus goles: cuenta cuántas veces la pide.",
+    "Padre: no cuentes sus goles, cuenta cuántas veces la pide.",
     "Tarea: rondo de cuatro contra dos, con un pivote dentro.",
     "El balón no cambia de lado sin pasar por él.",
-    "Si recibe mirando a su portería, no vale.",
+    "Si recibe de espaldas, sin ver el otro lado, no vale.",
     "Corrijo: ¿has mirado antes de que llegue el balón?",
     "¿Tu equipo tiene un cinco o lo tienes que inventar?",
 ]
-KEYS = ["setecientos", "pivote.", "delante", "pase", "mira", "tapa", "pide.", "dentro.", "él.", "portería,", "mirado", "cinco"]
+KEYS = ["setecientos", "pivote.", "delante", "pase", "mira", "tapa", "pide.", "dentro.", "pasar", "espaldas,", "mirado", "cinco"]
 V = C.voice_clock(SCRIPT)
 (T_HOOK, T_DEL, T_CON, T_SIN, T_PAD, T_TAREA, T_T2, T_T3, T_T4, T_PREG) = (V.at(p) for p in (
     "Más de setecientos partidos", "Juega delante de los", "Con balón, siempre ofrece", "Sin balón, tapa el",
-    "Si eres padre, no", "Tarea: rondo de cuatro", "El balón no cambia", "Si recibe mirando a",
+    "Padre: no cuentes", "Tarea: rondo de cuatro", "El balón no cambia", "Si recibe de espaldas,",
     "Corrijo: ¿has mirado antes", "¿Tu equipo tiene un"))
 END = T_PREG - .1; TOTAL = max(END + 3.4, V.dur + V.OFF + .8)
 
@@ -67,12 +67,12 @@ F = [
     (T_PAD + .2,    R_S, B_S),
     (T_PAD + 1.2,   R0, B_P),
 ]
-P_IN = ((-10, 93), (-3, 84))
-BALL = [(0.0, CB1), (T_CON + .9, CB1), (T_CON + 1.7, BUS), (T_SIN, BUS), (T_SIN + .5, "r_m1"), (T_PAD + .3, "r_m1"),
+P_IN = ((10, 93), (-3, 84))
+BALL = [(0.0, CB2), (T_CON + .9, CB2), (T_CON + 1.7, BUS), (T_SIN, BUS), (T_SIN + .5, "r_m1"), (T_PAD + .3, "r_m1"),
         (T_PAD + .8, CB1), (T_PAD + 1.6, BUS), (T_TAREA, BUS)]
 COLOR = [(0.0, T_DEL, {BUS}),
          (T_DEL, T_CON, {BUS, CB1, CB2}),
-         (T_CON, T_SIN, {BUS, CB1, "r_9", "r_10"}),
+         (T_CON, T_SIN, {BUS, CB2, "r_9", "r_10"}),
          (T_SIN, T_PAD, {BUS, "r_m1", "r_10", "b_i1"}),
          (T_PAD, T_TAREA, {BUS, CB1})]
 NAMES = [(0.0, T_CON, {BUS}), (T_PAD, T_PAD + 1.0, {BUS})]
@@ -96,7 +96,7 @@ FD = [
 DBALL = [(0.0, "q1"), (T_T2 + .6, "q1"), (T_T2 + 1.2, PIV), (T_T2 + 1.7, PIV), (T_T2 + 2.3, "q4"),
          (T_T3 + .2, "q4"), (T_T3 + .9, PIV), (T_T4 + .2, PIV), (T_T4 + .6, "q1")]
 DA = {*Q4, PIV}
-DCOLOR = [(T_TAREA, T_T2, {*Q4, PIV, D1}),
+DCOLOR = [(T_TAREA, T_T2, {"q1", "q4", PIV, D1, D2}),
           (T_T2, T_T3, {"q1", "q4", PIV, D1, D2}),
           (T_T3, T_T4, {"q4", PIV, D1, D2}),
           (T_T4, 999, {PIV, "q1"})]
@@ -179,7 +179,7 @@ def scene(t, r=None):
     if T_SIN + 1.4 <= t < T_PAD:
         C.tag3d(b, cam, *pos(BUS, t), "TAPA", YEL, fade(t, T_SIN + 1.4, T_PAD, .2), fg=(16, 22, 40))
     if T_PAD + 1.0 <= t < T_TAREA:
-        C.tag3d(b, cam, pos(BUS, t)[0] - 8, pos(BUS, t)[1], "¿CUÁNTAS VECES LA PIDE?", YEL, fade(t, T_PAD + 1.0, T_TAREA, .2), fg=(16, 22, 40))
+        C.tag3d(b, cam, pos(BUS, t)[0] + 8, pos(BUS, t)[1], "¿CUÁNTAS VECES LA PIDE?", YEL, fade(t, T_PAD + 1.0, T_TAREA, .2), fg=(16, 22, 40))
     if T_TAREA + 1.4 <= t < T_T2:
         C.tag3d(b, cam, 0, 71, "4 + PIVOTE c 2", YEL, fade(t, T_TAREA + 1.4, T_T2), fg=(16, 22, 40))
     if T_T3 + 1.2 <= t < T_T4:
