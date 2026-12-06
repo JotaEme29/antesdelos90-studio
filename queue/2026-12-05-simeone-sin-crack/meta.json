@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "publish_at": "2026-12-05T22:00:00+01:00",
@@ -29,5 +29,5 @@
   ],
   "music": "music/mixkit/443-mixkit.mp3",
   "error": null,
-  "notes": "Formato «¿Por qué…?». La pizarra es una idea (no se nombra a ningún jugador ni se recrea una jugada real). La tarea se juega en el propio campo (motor v3.16). Experimento de la semana: gancho con nombre y dato (la cita de Simeone)."
+  "notes": "Formato «¿Por qué…?». La pizarra es una idea (no se nombra a ningún jugador ni se recrea una jugada real). La tarea se juega en el propio campo (motor v3.16). Experimento de la semana: gancho con nombre y dato (la cita de Simeone). 06-12: no llegó la voz; la actualidad caducó → draft."
 }

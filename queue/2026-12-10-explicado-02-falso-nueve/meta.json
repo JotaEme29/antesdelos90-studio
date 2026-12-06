@@ -1,0 +1,33 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "series": "explicado",
+  "series_n": 2,
+  "publish_at": "2026-12-10T22:00:00+01:00",
+  "title": "El falso 9 de Messi en el 2-6 del Bernabéu · Explicado n.º 2 #shorts",
+  "description": "Explicado por un entrenador n.º 2: el falso 9.\n\nEn el Real Madrid 2-6 Barça (2 de mayo de 2009), Guardiola movió a Messi al centro como falso nueve y marcó dos. El falso nueve arranca arriba y baja con los medios: los centrales se quedan sin referencia. Si salen con él, Eto'o y Henry pican a su espalda; si se quedan, Messi recibe solo y gira. (Pizarra: recreación de la idea, no de una jugada concreta.)\n\nAntes de los 90 (propuesta de entrenador): dos centrales y un medio (con portero) contra un nueve, dos extremos y un pasador. El nueve baja a la zona entre líneas a pedirla. Gol solo si la jugada pasa por él. Si un central le sigue, al extremo que pica; si no, gira. Corrección: ¿has mirado al central antes de bajar?\n\n¿Prefieres un nueve de área o un falso nueve? Te leo en comentarios.\n\n#tactica #futbol #falso9 #messi #entrenador",
+  "tags": [
+    "falso 9",
+    "falso nueve",
+    "Messi",
+    "Guardiola",
+    "Barça",
+    "2-6 Bernabéu",
+    "Eto'o",
+    "Henry",
+    "táctica fútbol",
+    "explicado por un entrenador",
+    "entrenamiento fútbol",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.fcbarcelona.com/en/news/1205417/ten-years-since-6-2-win-at-bernabu",
+    "https://blogarchive.statsbomb.com/articles/soccer/messi-moments-with-alex-delmas-real-madrid-2-6-barcelona-may-2009/",
+    "https://www.besoccer.com/new/amp/the-birth-of-the-best-false-nine-of-all-time-421245",
+    "https://www.topmercato.com/arg/1784261-el-falso-9-como-fue-la-charla-entre-messi-y-guardiola-antes-del-historico-6-a-2-de-barcelona-contra-real-madrid/"
+  ],
+  "music": "music/mixkit/130-mixkit.mp3",
+  "error": null,
+  "notes": "Serie Explicado n.º 2. Se graba en lote el fin de semana (junto con el n.º 1 si aún no está); si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft."
+}

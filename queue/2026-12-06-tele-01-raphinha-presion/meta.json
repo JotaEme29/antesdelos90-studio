@@ -1,0 +1,35 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "series": "tele",
+  "series_n": 1,
+  "publish_at": "2026-12-06T22:00:00+01:00",
+  "title": "Raphinha y el gol que empieza presionando · De la tele al campo n.º 1 #shorts",
+  "description": "De la tele al campo n.º 1: Barça 4-1 Celta. Raphinha salió del banquillo, marcó dos goles y llegó a 100 con el Barça.\n\nEl primero de los dos lo empezó una presión: Fermín aprieta al lateral rival en su campo, sin tiempo el pase sale mal, Fermín asiste y marca Raphinha. (Pizarra: recreación de la idea, no de la jugada exacta.)\n\nAntes de los 90 (propuesta de entrenador): medio campo; portero y cuatro salen jugando contra tres. Balón al lateral: uno salta y otro tapa el pase interior. El tercero espera cerca del área. Si robáis, seis segundos para tirar. Robo y gol, tres puntos; si cruzan el medio, uno para ellos. Corrección: ¿has saltado solo o con tu compañero?\n\n¿Tú presionas arriba o esperas en tu campo? Te leo en comentarios.\n\n#tactica #futbol #barcelona #raphinha #presion",
+  "tags": [
+    "Raphinha",
+    "Barça",
+    "Barcelona",
+    "Fermín",
+    "presión alta",
+    "Barça Celta",
+    "Hansi Flick",
+    "táctica fútbol",
+    "de la tele al campo",
+    "entrenamiento fútbol",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://socblaugrana.com/masculino/barca-4-1-celta/",
+    "https://sports.yahoo.com/soccer/articles/barcelona-4-1-celta-vigo-220253045.html",
+    "https://www.vavel.com/es/futbol/2026/12/06/fc-barcelona/1282424-el-fc-barcelona-no-falla-y-gana-por-4-1-al-celta-de-vigo.html",
+    "https://www.infobae.com/espana/agencias/2026/12/05/4-1-el-barcelona-vence-al-celta-con-goles-de-gavi-gordon-y-raphinha/",
+    "https://www.mundiario.com/deportes/barcelona-celta-diez-claves-goleada-que-retrata-equipo-flick/20261205231713456926.html",
+    "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-sabado/",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4616660/raphinha-cerca-de-alcanzar-los-100-goles-con-el-barca"
+  ],
+  "music": "music/mixkit/127-mixkit.mp3",
+  "error": null,
+  "notes": "Serie De la tele al campo n.º 1 (estrategia del 05-12). Voz de Miguel esta noche; si mañana no hay voz, pasa a draft."
+}
