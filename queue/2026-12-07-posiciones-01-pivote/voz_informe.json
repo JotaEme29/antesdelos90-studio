@@ -1,0 +1,38 @@
+[
+ {
+  "p": "Más de setecientos partidos con el Barça y casi nunca en el resumen: Busquets, el pivote. Juega delante de los centrales, en el centro.",
+  "score": 0.917,
+  "ok_dur": true,
+  "oido": " Más de 700 partidos con el Barça y casi nunca en el resumen, Busquets el Pivote.  Juega adelante de los centrales en el centro."
+ },
+ {
+  "p": "Con balón, siempre ofrece un pase y mira antes de recibir. Sin balón, tapa el centro para que el rival no entre.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Con Balón siempre ofrece un pase y mira antes de recibir.  Sin Balón, tapa el centro para que el rival no entre."
+ },
+ {
+  "p": "Padre: no cuentes sus goles, cuenta cuántas veces la pide.",
+  "score": 0.9,
+  "ok_dur": true,
+  "oido": " Padre, no cuentes sus goles, cuenta cuantas veces la pide."
+ },
+ {
+  "p": "Tarea: rondo de cuatro contra dos, con un pivote dentro. El balón no cambia de lado sin pasar por él.",
+  "score": 0.9,
+  "ok_dur": true,
+  "oido": " Tarea, rondo de 4 contra 2, con un pivote dentro.  El balón no cambia de lado sin pasar por él."
+ },
+ {
+  "p": "Si recibe de espaldas, sin ver el otro lado, no vale. Corrijo: ¿has mirado antes de que llegue el balón?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Si recibe de espaldas, sin ver el otro lado, no vale.  Corrijo.  ¿Has mirado antes de que llegue el balón?"
+ },
+ {
+  "p": "¿Tu equipo tiene un cinco o lo tienes que inventar?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Tu equipo tiene un cinco o lo tienes que inventar?"
+ }
+]
