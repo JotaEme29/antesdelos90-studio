@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:52:12+00:00",
+  "updated": "2026-12-06T08:07:56+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -193,12 +193,12 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 6876,
+      "views": 6875,
       "estimatedMinutesWatched": 1103
     },
     {
       "deviceType": "TV",
-      "views": 1020,
+      "views": 1019,
       "estimatedMinutesWatched": 547
     },
     {
@@ -215,9 +215,9 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 8820,
+      "views": 8818,
       "estimatedMinutesWatched": 1900,
-      "averageViewPercentage": 54.32
+      "averageViewPercentage": 54.35
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -229,13 +229,13 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 7747,
+      "views": 7745,
       "estimatedMinutesWatched": 1456,
       "averageViewDuration": 24
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 796,
+      "views": 797,
       "estimatedMinutesWatched": 314,
       "averageViewDuration": 46
     },
@@ -271,7 +271,7 @@
     },
     {
       "insightTrafficSourceType": "NOTIFICATION",
-      "views": 3,
+      "views": 2,
       "estimatedMinutesWatched": 0,
       "averageViewDuration": 40
     },
@@ -359,36 +359,6 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "2004 birth",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "2010",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "442",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "alfa",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "aló",
-      "views": 1,
-      "estimatedMinutesWatched": 1
-    },
-    {
-      "insightTrafficSourceDetail": "arosa celta",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
       "insightTrafficSourceDetail": "baliqlar",
       "views": 1,
       "estimatedMinutesWatched": 0
@@ -399,12 +369,42 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "bernardo silva vs psv",
+      "insightTrafficSourceDetail": "bournemouth vs celta vigo",
       "views": 1,
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "borja iglesias",
+      "insightTrafficSourceDetail": "carrilero",
+      "views": 1,
+      "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "celta vs bournemouth",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "chelsea",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "cuales son las posiciones de futbol",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "fc 27 como jugar",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "gol de enzo fernandez a inglaterra",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "ilusiones",
       "views": 1,
       "estimatedMinutesWatched": 0
     }
@@ -630,7 +630,7 @@
     },
     {
       "day": "2026-12-01",
-      "views": 478,
+      "views": 474,
       "subscribersGained": 0,
       "subscribersLost": 0
     },
@@ -656,7 +656,7 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 8834,
+      "views": 8832,
       "estimatedMinutesWatched": 1881,
       "subscribersGained": 18
     },
