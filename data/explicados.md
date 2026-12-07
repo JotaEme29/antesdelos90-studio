@@ -5,7 +5,7 @@ Lunes, jueves y sábado a las 22:00. Voz de Miguel grabada en lote el fin de sem
 ## Hechos
 | N.º | Fecha | Tema | Equipo | Carpeta |
 |---|---|---|---|---|
-| 1 | 07-12-2026 | La trampa del fuera de juego (defensa adelantada) | Barça de Flick | queue/2026-12-07-explicado-01-defensa-adelantada |
+| 1 | (draft) | La trampa del fuera de juego (defensa adelantada) | Barça de Flick (2024; Miguel 07-12: referencia antigua) | queue/2026-12-07-explicado-01-defensa-adelantada |
 | 2 | 10-12-2026 | El falso 9 | Messi en el Real Madrid 2-6 Barça (2009) | queue/2026-12-10-explicado-02-falso-nueve |
 | 3 | 12-12-2026 | El bloque bajo: el 4-4-2 | Atleti de Simeone (Liga 2013-14) | queue/2026-12-12-explicado-03-bloque-bajo-atleti |
 
