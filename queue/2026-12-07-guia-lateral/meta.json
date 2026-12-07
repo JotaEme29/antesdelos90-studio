@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -34,5 +34,7 @@
   "music": "music/mixkit/282-mixkit.mp3",
   "error": null,
   "notes": "Serie «Las posiciones, explicadas» n.º 2 (Miguel, 07-12: «Hagamos la serie de las posiciones»; sustituye en el hueco de hoy al Explicado n.º 1, que pasa a draft). Vertical de ~2:13, voz clonada automática. Entra en el largo «Todas las posiciones» del 19-12. 07-12 10:28 UTC: se subió por error una versión con la voz del texto antiguo (ewatjQsP2EU); Miguel la borra en YouTube Studio y se sube la buena con la voz regenerada.",
-  "replaced_video_id": "ewatjQsP2EU"
+  "replaced_video_id": "ewatjQsP2EU",
+  "video_id": "UwQXNRNZvjM",
+  "uploaded_at": "2026-12-07T10:54:19+00:00"
 }
