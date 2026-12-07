@@ -29,30 +29,31 @@ SCRIPT = [
     "En ataque tiene tres referencias.",
     "Uno: su extremo.",
     "Si el extremo se abre, el lateral va por dentro; si el extremo entra, el lateral da la anchura.",
-    "Dos: el extremo rival; si sube y nadie le vigila, a su espalda queda el espacio para la contra.",
-    "Tres: el área; llega para dar el último pase, mejor atrás que colgado.",
+    "Dos: el extremo rival; si el lateral sube y nadie lo vigila, la contra llega por su espalda.",
+    "Tres: el área; llega para dar el último pase, mejor atrás que un centro al aire.",
     "En defensa tiene tres tareas.",
     "Cerrar su banda: de perfil, para llevar al extremo hacia fuera.",
     "Bascular: si el balón está en la otra banda, se cierra con los centrales.",
     "Y el segundo palo: en los centros del otro lado, vigila al que entra por detrás.",
     "¿Qué necesita?",
     "Velocidad y resistencia para subir y volver, defender uno contra uno, buen centro, perfilarse bien y saber cuándo subir.",
-    "Cómo se entrena: pasillo de banda, lateral y extremo contra un defensor y un delantero en el área.",
+    "Cómo se entrena: pasillo de banda, lateral y extremo contra un defensor, con un delantero nuestro en el área.",
     "Si el extremo se abre, el lateral entra por dentro; si el extremo entra, el lateral dobla por fuera.",
     "Punto si el pase llega al delantero.",
-    "Después, uno contra uno en la banda: el extremo rival sale con balón y el lateral le lleva hacia fuera.",
-    "Si le gana por dentro, punto doble para el atacante.",
+    "Si los dos acaban por el mismo carril, el punto no vale.",
+    "Después, uno contra uno en la banda: el extremo rival sale con balón y el lateral lo lleva hacia fuera.",
+    "Si le gana por dentro, punto doble para el atacante; si el lateral roba o lo saca por la banda, punto para él.",
     "Corrijo: ¿de perfil y hacia fuera?",
     "Padre: no mires solo si sube; mira si vuelve a tiempo y cuántas veces le ganan por dentro.",
     "¿Tu lateral sube o se queda?",
 ]
 KEYS = ["veinticinco", "lateral.", "banda,", "anchura", "ofensivo,", "dentro,", "carrilero,", "regla:", "extremo.", "abre,",
-        "anchura.", "rival;", "espalda,", "área;", "atrás", "Cerrar", "perfil,", "fuera.", "Bascular:", "palo:", "pasillo",
-        "dobla", "Punto", "uno", "doble", "perfil", "vuelve", "dentro."]
+        "anchura.", "rival;", "espalda.", "área;", "atrás", "Cerrar", "perfil,", "fuera.", "Bascular:", "palo:", "pasillo",
+        "dobla", "Punto", "carril,", "uno", "doble", "perfil", "vuelve", "dentro."]
 V = C.voice_clock(SCRIPT)
 T = [V.at(" ".join(s.split()[:8])) for s in SCRIPT]
 (T_HOOK, T_DOS, T_QUE, T_ANC, T_TIP, T_OFE, T_DEN, T_CAR, T_REG, T_ATA, T_A1, T_A1B, T_A2, T_A3, T_DEF, T_D1, T_D2, T_D3,
- T_NEC, T_CAP, T_R1, T_R2, T_R3, T_S1, T_S2, T_COR, T_PAD, T_PREG) = T
+ T_NEC, T_CAP, T_R1, T_R2, T_R3, T_R4, T_S1, T_S2, T_COR, T_PAD, T_PREG) = T
 END = T_PREG - .1; TOTAL = max(END + 3.4, V.dur + V.OFF + .8)
 
 def sentences():
@@ -61,7 +62,7 @@ def sentences():
     for i, w in enumerate(V.sw):
         cur.append(i)
         clen = len(" ".join(V.sw[j] for j in cur))
-        if w[-1:] in ".?!:;" and len(cur) >= 4 or i == len(V.sw) - 1 or (w[-1:] in ".?!" and cur) or (w[-1:] == "," and clen > 30) or clen > 46:
+        if w[-1:] in ".?!:;" and len(cur) >= 4 or i == len(V.sw) - 1 or (w[-1:] in ".?!" and cur) or (w[-1:] == "," and clen > 26) or clen > 38:
             txt = " ".join(("*" + V.sw[j] + "*") if norm(V.sw[j]) in keys else V.sw[j] for j in cur)
             out.append((V.OFF + V.T[cur[0]][0], txt)); cur = []
     return [(a, (out[k + 1][0] if k + 1 < len(out) else END), x) for k, (a, x) in enumerate(out)]
@@ -154,7 +155,7 @@ COLOR = [(0.0, T_QUE, {LAT}),
          (T_DEF, T_D2, {LAT, RW, CB1}),
          (T_D2, T_D3, {LAT, CB1, CB2, "r_w2"}),
          (T_D3, T_NEC, {LAT, CB1, RW, "r_w2"})]
-NAMES = [(0.0, T_ANC + 1.2, {LAT}), (T_A1, T_A2, {W1})]
+NAMES = [(T_DOS + .2, T_ANC + 1.2, {LAT}), (T_A1, T_A2, {W1})]
 
 # ---------------- TAREAS
 # 1) pasillo de banda junto a la portería de abajo: lateral y extremo contra un defensor, delantero en el área
@@ -162,7 +163,8 @@ DL, DE, DD, D9 = "Lateral ", "Extremo ", "d_def", "d_9"
 P0 = {DL: (-24, 37), DE: (-28, 28), DD: (-22, 21), D9: (-6, 8)}
 P_A = sh(P0, **{DE: (-32, 27)})                                    # el extremo se abre
 P_B = sh(P_A, **{DL: (-17, 27), DD: (-19, 22)})                    # el lateral entra por dentro
-P_C = sh(P_B, **{DE: (-19, 17), DL: (-32, 16), DD: (-25, 12)})     # el extremo entra, el lateral dobla por fuera
+P_C1 = sh(P_B, **{DE: (-19, 21), DL: (-31, 25), DD: (-21, 18)})       # el lateral sale por fuera...
+P_C = sh(P_B, **{DE: (-19, 17), DL: (-32, 14), DD: (-25, 12)})       # ...y dobla pegado a la línea     # el extremo entra, el lateral dobla por fuera
 # 2) uno contra uno en la banda, cerca de nuestra portería
 UL, UE = "Lateral  ", "u_ext"
 U0 = {UL: (-24, 86), UE: (-24, 63)}
@@ -174,7 +176,8 @@ FD = [
     (T_R2 + 1.0,   {**P_A, **U0}),
     (T_R2 + 2.4,   {**P_B, **U0}),
     (T_R2 + 3.2,   {**P_B, **U0}),
-    (T_R2 + 4.6,   {**P_C, **U0}),
+    (T_R2 + 3.9,   {**P_C1, **U0}),
+    (T_R2 + 4.8,   {**P_C, **U0}),
     (T_S1 + 1.6,   {**P_C, **U0}),
     (T_S1 + 3.0,   {**P_C, **U_A}),
     (T_S1 + 4.6,   {**P_C, **U_B}),
@@ -280,7 +283,7 @@ def scene(t, r=None):
     if T_R2 + .9 <= t < T_R2 + 2.6:
         C.arrow(b, cam, P0[DL], P_B[DL], YEL, ease((t - T_R2 - .9) / 1.2), fade(t, T_R2 + .9, T_R2 + 2.6))
     if T_R2 + 3.3 <= t < T_R3:
-        C.arrow(b, cam, P_B[DL], P_C[DL], YEL, ease((t - T_R2 - 3.3) / 1.2), fade(t, T_R2 + 3.3, T_R3))
+        C.arrow(b, cam, P_C1[DL], P_C[DL], YEL, ease((t - T_R2 - 3.3) / 1.2), fade(t, T_R2 + 3.3, T_R3))
     if T_S1 + 3.0 <= t < T_S2:
         C.arrow(b, cam, U_A[UE], U_B[UE], YEL, ease((t - T_S1 - 3.0) / 1.4), fade(t, T_S1 + 3.0, T_S2))
     if T_S2 + .2 <= t < T_COR:
@@ -307,23 +310,25 @@ def scene(t, r=None):
     tg(T_OFE + 1.0, T_DEN, lx, lz, "1 · OFENSIVO · MARCELO")
     tg(T_DEN + 2.6, T_CAR, lx, lz, "2 · POR DENTRO · CANCELO")
     tg(T_CAR + 1.6, T_REG, lx, lz, "3 · CARRILERO · HAKIMI")
-    tg(T_REG + 1.8, T_ATA, (pos(RB, t)[0] + pos(CB2, t)[0]) / 2, pos(RB, t)[1] + 3, "EL OTRO SE QUEDA")
+    tg(T_REG + 1.8, T_ATA, pos(CB2, t)[0] - 2, pos(RB, t)[1] - 4, "EL OTRO SE QUEDA")
     tg(T_A1B + 1.4, T_A1B + 2.8, lx, lz, "1 · POR DENTRO")
     tg(T_A1B + 4.0, T_A2, lx, lz, "1 · ANCHURA")
     tg(T_A2 + 1.6, T_A3, *pos(RW, t), "2 · SU ESPALDA", RED)
-    tg(T_A3 + 2.4, T_DEF, *pos(I1, t), "3 · ATRÁS")
+    if T_A3 + 2.4 <= t < T_DEF: C.tag3d(b, cam, *pos(I1, t), "3 · ATRÁS", YEL, fade(t, T_A3 + 2.4, T_DEF, .2), fg=(16, 22, 40), h=7.0)
     tg(T_D1 + .3, T_D1 + 1.8, lx, lz, "DE PERFIL")
     tg(T_D1 + 1.9, T_D2, *pos(RW, t), "HACIA FUERA")
     tg(T_D2 + 1.6, T_D3, lx, lz, "SE CIERRA")
-    tg(T_D3 + 2.6, T_NEC, lx, lz, "SEGUNDO PALO")
+    if T_D3 + 2.6 <= t < T_NEC: C.tag3d(b, cam, lx, lz, "SEGUNDO PALO", YEL, fade(t, T_D3 + 2.6, T_NEC, .2), fg=(16, 22, 40), h=7.0)
     if pas_a > .5:
         tg(T_R2 + 1.2, T_R2 + 2.6, *pos(DL, t), "POR DENTRO")
         tg(T_R2 + 4.4, T_R3, *pos(DL, t), "DOBLA POR FUERA")
-        tg(T_R3 + 1.1, T_S1, *pos(D9, t), "PUNTO")
+        tg(T_R3 + 1.1, T_R4, *pos(D9, t), "PUNTO")
+        tg(T_R4 + .2, T_S1, -21, 24, "MISMO CARRIL = NO VALE", RED)
     if uno_a > .5:
         tg(T_S1 + 1.2, T_S1 + 3.0, -23, 92, "1 CONTRA 1")
         tg(T_S1 + 4.6, T_S2, *pos(UE, t), "HACIA FUERA")
-        tg(T_S2 + 1.0, T_COR, -16, 90, "POR DENTRO = DOBLE", RED)
+        tg(T_S2 + 1.0, T_S2 + 3.2, -16, 90, "POR DENTRO = DOBLE", RED)
+        tg(T_S2 + 3.3, T_COR, *pos(UL, t), "ROBA O FUERA = PUNTO")
         tg(T_COR + .5, END, *pos(UL, t), "¿DE PERFIL?")
     if t < T_R1 + .4: bx, bz = ball_on(BALL, t); C.ballp(b, cam, bx, bz)
     elif T_R1 + .9 < t < T_S1 - .1: bx, bz = ball_on(DBALL, t); C.ballp(b, cam, bx, bz)
@@ -340,7 +345,7 @@ def scene(t, r=None):
                [("1", "Velocidad para subir"), ("2", "Resistencia para volver"), ("3", "Defender uno contra uno"),
                 ("4", "Buen centro"), ("5", "Perfilarse bien"), ("6", "Saber cuándo subir")], y=290)
     C.drill_header(b, t, T_R1 + .2, T_PAD, "ANTES DE LOS 90 · ASÍ SE ENTRENA", "Pasillo de banda" if t < T_S1 else "Uno contra uno en banda", top=262)
-    C.factlist(b, t, T_PAD, END, "SI ERES PADRE, NO MIRES SOLO SI SUBE",
+    C.factlist(b, t, T_PAD, END, "PADRE: NO MIRES SOLO SI SUBE",
                [("1", "Si vuelve a tiempo"), ("2", "Cuántas veces le ganan por dentro")], y=520)
     if t < END: C.caption(b, t, SUBS, size=54)
     if t >= END: C.endcard(b, t - END, "¿Tu lateral", "sube o se queda?", "Las posiciones n.º 2 · Te leo en comentarios")
