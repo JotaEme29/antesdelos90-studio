@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "series": "tele",
@@ -31,5 +31,6 @@
   ],
   "music": "music/mixkit/127-mixkit.mp3",
   "error": null,
-  "notes": "Serie De la tele al campo n.º 1 (estrategia del 05-12). Voz de Miguel esta noche; si mañana no hay voz, pasa a draft."
+  "notes": "Serie De la tele al campo n.º 1 (estrategia del 05-12). Voz de Miguel esta noche; si mañana no hay voz, pasa a draft.",
+  "draft_reason": "No llegó la voz el 06-12; la actualidad caducó (rutina 07-12)."
 }
