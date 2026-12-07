@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:55:06+00:00",
+  "updated": "2026-12-07T08:54:20+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -200,8 +200,8 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 7678,
-      "estimatedMinutesWatched": 1312
+      "views": 7676,
+      "estimatedMinutesWatched": 1310
     },
     {
       "deviceType": "TV",
@@ -222,9 +222,9 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 10068,
-      "estimatedMinutesWatched": 2279,
-      "averageViewPercentage": 56.41
+      "views": 10066,
+      "estimatedMinutesWatched": 2277,
+      "averageViewPercentage": 56.38999999999999
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -236,14 +236,14 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 8923,
-      "estimatedMinutesWatched": 1811,
+      "views": 8915,
+      "estimatedMinutesWatched": 1806,
       "averageViewDuration": 25
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 862,
-      "estimatedMinutesWatched": 337,
+      "views": 868,
+      "estimatedMinutesWatched": 340,
       "averageViewDuration": 45
     },
     {
@@ -311,6 +311,11 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "anuel aa",
+      "views": 4,
+      "estimatedMinutesWatched": 2
+    },
+    {
       "insightTrafficSourceDetail": "bournemouth vs celta",
       "views": 4,
       "estimatedMinutesWatched": 0
@@ -341,11 +346,6 @@
       "estimatedMinutesWatched": 1
     },
     {
-      "insightTrafficSourceDetail": "antequera fc",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
       "insightTrafficSourceDetail": "canciones infantiles para dormir",
       "views": 2,
       "estimatedMinutesWatched": 0
@@ -357,6 +357,16 @@
     },
     {
       "insightTrafficSourceDetail": "fortnite",
+      "views": 2,
+      "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "meta futbol",
+      "views": 2,
+      "estimatedMinutesWatched": 2
+    },
+    {
+      "insightTrafficSourceDetail": "minecraft",
       "views": 2,
       "estimatedMinutesWatched": 1
     },
@@ -402,16 +412,6 @@
     },
     {
       "insightTrafficSourceDetail": "alfa",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "aló",
-      "views": 1,
-      "estimatedMinutesWatched": 1
-    },
-    {
-      "insightTrafficSourceDetail": "arosa celta",
       "views": 1,
       "estimatedMinutesWatched": 0
     }
@@ -669,8 +669,8 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 10082,
-      "estimatedMinutesWatched": 2260,
+      "views": 10080,
+      "estimatedMinutesWatched": 2258,
       "subscribersGained": 19
     },
     {
