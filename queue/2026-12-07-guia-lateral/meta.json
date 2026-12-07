@@ -1,0 +1,37 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 2,
+  "publish_at": "2026-12-07T22:00:00+01:00",
+  "title": "El lateral, explicado entero: tipos, ataque, defensa · Las posiciones n.º 2 #shorts",
+  "description": "Las posiciones, explicadas por un entrenador n.º 2: guía completa del lateral, para entrenadores, jugadores y padres.\n\nQué es: el defensa que juega por la banda, al lado de los centrales. Defiende su banda y, con balón, ayuda a dar anchura.\nTres tipos: ofensivo (Marcelo: sube por fuera hasta el área rival), por dentro (Cancelo con Guardiola: con balón, se mete al lado del pivote) y carrilero (Hakimi en el Inter de Conte: con tres centrales detrás, la banda entera es suya). Regla: si un lateral sube, casi siempre el otro se queda con los centrales.\nEn ataque, tres referencias: su extremo (si se abre, el lateral va por dentro; si entra, el lateral da la anchura), el extremo rival (si sube y nadie le vigila, a su espalda queda el espacio para la contra) y el área (el último pase, mejor atrás que colgado).\nEn defensa, tres tareas: cerrar su banda (de perfil, llevar al extremo hacia fuera), bascular (si el balón está en la otra banda, se cierra con los centrales) y el segundo palo.\nQué necesita: velocidad y resistencia, defender uno contra uno, buen centro, perfilarse bien y saber cuándo subir.\n\nAntes de los 90 (propuesta de entrenador): pasillo de banda, lateral y extremo contra un defensor y un delantero en el área (si el extremo se abre, el lateral entra por dentro; si el extremo entra, el lateral dobla por fuera; punto si el pase llega al delantero) y uno contra uno en la banda (el lateral lleva al extremo hacia fuera; si le gana por dentro, punto doble para el atacante). Corrección: ¿de perfil y hacia fuera?\n\nSi eres padre, no mires solo si sube: mira si vuelve a tiempo y cuántas veces le ganan por dentro.\n\n¿Tu lateral sube o se queda? Te leo en comentarios.\n\n(Pizarra: recreación de las ideas, no de jugadas concretas. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #lateral #futbolbase #entrenador",
+  "tags": [
+    "lateral",
+    "qué hace un lateral",
+    "tipos de lateral",
+    "lateral ofensivo",
+    "lateral por dentro",
+    "lateral invertido",
+    "carrilero",
+    "Marcelo",
+    "Cancelo",
+    "Hakimi",
+    "posiciones del fútbol",
+    "fútbol base",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.realmadrid.com/en-US/news/club/latest-news/marcelo-enhances-his-legendary-status-25-trophies-with-real-madrid",
+    "https://global.espn.com/football/story/_/id/37636586/marcelo-real-madrid-legacy-25-trophies-club",
+    "https://www.skysports.com/football/news/11679/12212747/joao-cancelos-unique-role-at-man-city-explained-by-pep",
+    "https://www.mancity.com/news/mens/joao-cancelo-manchester-citys-unique-false-full-back-63772842",
+    "https://www.goal.com/es-ar/listados/la-final-de-champions-league-especial-para-achraf-hakimi-una-sola-temporada-en-el-inter-y-la-victoria-del-scudetto-antes-de-fichar-por-el-psg/blt129393a87f4e7798",
+    "https://sport.sky.it/calcio/serie-a/2021/05/02/storia-tattica-dello-scudetto-dellinter"
+  ],
+  "music": "music/mixkit/282-mixkit.mp3",
+  "error": null,
+  "notes": "Serie «Las posiciones, explicadas» n.º 2 (Miguel, 07-12: «Hagamos la serie de las posiciones»; sustituye en el hueco de hoy al Explicado n.º 1, que pasa a draft). Vertical de ~2:13, voz clonada automática. Entra en el largo «Todas las posiciones» del 19-12."
+}

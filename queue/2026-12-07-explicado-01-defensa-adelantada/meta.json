@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "series": "explicado",
@@ -32,5 +32,6 @@
   ],
   "music": "music/mixkit/682-mixkit.mp3",
   "error": null,
-  "notes": "Serie Explicado n.º 1 (estrategia del 05-12). Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado (jueves 10), no pasa a draft."
+  "notes": "Serie Explicado n.º 1 (estrategia del 05-12). Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado (jueves 10), no pasa a draft.",
+  "draft_reason": "Miguel, 07-12: «Lo del Barça es referencia de 2024. Ya no importa hoy.» Hoy sale Las posiciones n.º 2."
 }
