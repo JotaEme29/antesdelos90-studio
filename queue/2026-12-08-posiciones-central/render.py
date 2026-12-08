@@ -1,4 +1,4 @@
-"""Las posiciones, explicadas · N.º 3: el central, fase a fase (≈ 1:30, vertical; voz clonada).
+"""Las posiciones, explicadas · N.º 1 (la serie empieza de nuevo el 08-12): el central, fase a fase (≈ 1:30, vertical; voz clonada).
 Formato nuevo (Miguel, 08-12): la primera frase es la posición y la pregunta, sin nombres de futbolistas; sencillo y por fases
 (con balón, en ataque, al perder, en defensa, al recuperar) y lo que necesita (mentalidad, físico, técnica, táctica). Sin tarea.
 Nuestro equipo (azul) defiende la portería de arriba (z=105) y ataca hacia abajo; el rival, en blanco. La cámara va en espejo
@@ -12,7 +12,7 @@ import cine as C
 
 ROOT = os.path.join(HERE, "..", "..")
 BAR = (40, 80, 180); RIV = (236, 236, 236); GREY = C.GREY; RED = (240, 56, 56)
-KICK = "LAS POSICIONES, EXPLICADAS · N.º 3"
+KICK = "LAS POSICIONES, EXPLICADAS · N.º 1"
 
 # ---------------- GUION (idéntico, palabra a palabra, a voz.txt; números en letra)
 SCRIPT = [
@@ -21,33 +21,36 @@ SCRIPT = [
     "Juega en el centro de la defensa, delante del portero.",
     "Si él falla, solo queda el portero.",
     "Con balón, empieza la jugada.",
-    "Se abre, recibe y mira hacia delante.",
-    "Si hay un compañero libre por delante, se la da.",
+    "Se abre, recibe perfilado y mira hacia delante.",
+    "Si tiene espacio, conduce para atraer a un rival.",
+    "Si hay un compañero libre, se la da.",
     "Si no, la mueve al otro central o al lateral.",
     "Y si lo presionan, juega sencillo: nada de regates cerca de su área.",
-    "Cuando el balón ya está arriba, se queda atrás con el otro central.",
+    "Cuando el balón ya está en campo rival, se queda atrás con el otro central.",
     "Vigila al delantero rival y sube la línea con sus compañeros.",
     "Y en los córners sube a rematar.",
-    "Al perder el balón, decide rápido: ¿sale a buscar al delantero o espera?",
-    "Si hay espacio a su espalda, retrocede perfilado, viendo el balón y al delantero.",
+    "Al perder el balón, mira al que lleva la pelota.",
+    "Si está presionado, sale a anticipar al delantero.",
+    "Si nadie lo presiona, retrocede perfilado, viendo el balón y al delantero.",
     "En defensa, protege el área.",
     "Marca al delantero y gana los balones por arriba.",
     "Si un compañero sale a presionar, él cubre su hueco.",
     "Y habla todo el tiempo: desde atrás ve el campo entero.",
     "Al recuperar, primer pase seguro y rápido a un compañero libre.",
-    "Si no hay nadie, fuera de peligro.",
+    "Si no hay nadie, despeja lejos de su área.",
     "¿Qué necesita?",
     "Mentalidad: calma, valentía para pedir el balón y carácter para mandar.",
     "Físico: fuerza en el choque, velocidad en los primeros metros y buen salto.",
     "Técnica: pase corto y largo, control orientado, juego de cabeza y entrada limpia.",
-    "Táctica: leer el pase antes de que salga, perfilarse y saber cuándo salir y cuándo esperar.",
-    "¿Qué pesa más en un central: la cabeza o el físico?",
+    "Táctica: leer el pase antes de que salga, colocarse entre el delantero y la portería y saber cuándo salir y cuándo retroceder.",
+    "¿Qué pesa más en un central: leer el juego o el físico?",
 ]
-KEYS = ["central,", "Fase", "portero.", "empieza", "abre,", "delante.", "libre", "sencillo:", "atrás", "Vigila", "línea",
-        "córners", "rematar.", "rápido:", "espera?", "perfilado,", "área.", "arriba.", "cubre", "habla", "seguro", "peligro.", "cabeza", "físico?"]
+KEYS = ["central,", "Fase", "portero.", "empieza", "perfilado", "conduce", "libre,", "sencillo:", "atrás", "Vigila", "línea",
+        "córners", "rematar.", "pelota.", "presionado,", "anticipar", "retrocede", "perfilado,", "arriba.", "cubre", "habla", "seguro",
+        "despeja", "juego", "físico?"]
 V = C.voice_clock(SCRIPT)
 T = [V.at(" ".join(s.split()[:8])) for s in SCRIPT]
-(T_HOOK, T_FASE, T_QUE, T_ULT, T_SAL, T_S1, T_S2, T_S3, T_S4, T_ATA, T_A1, T_A2, T_PER, T_P1, T_DEF, T_D1, T_D2, T_D3, T_REC,
+(T_HOOK, T_FASE, T_QUE, T_ULT, T_SAL, T_S1, T_S1B, T_S2, T_S3, T_S4, T_ATA, T_A1, T_A2, T_PER, T_P1, T_P2, T_DEF, T_D1, T_D2, T_D3, T_REC,
  T_REC2, T_NEC, T_MEN, T_FIS, T_TEC, T_TAC, T_PREG) = T
 END = T_PREG - .1; TOTAL = max(END + 3.4, V.dur + V.OFF + .8)
 
@@ -60,7 +63,12 @@ def sentences():
         clen = len(" ".join(V.sw[j] for j in cur))
         nxt = norm(V.sw[i + 1]) if i + 1 < len(V.sw) else ""
         weak = norm(w) in SHORTW
-        if w[-1:] in ".?!:;" and len(cur) >= 4 or i == len(V.sw) - 1 or (w[-1:] in ".?!" and cur) or (w[-1:] == "," and clen > 26) or (clen > 40 and not weak and len(nxt) > 0):
+        rest = 0                                                       # palabras que quedan hasta el final de la frase
+        for j in range(i + 1, len(V.sw)):
+            rest += 1
+            if V.sw[j][-1:] in ".?!:;": break
+        weak = weak or rest <= 2
+        if w[-1:] in ".?!:;" and len(cur) >= 4 or i == len(V.sw) - 1 or (w[-1:] in ".?!" and cur) or (w[-1:] == "," and clen > 20) or (clen > 34 and not weak and len(nxt) > 0):
             txt = " ".join(("*" + V.sw[j] + "*") if norm(V.sw[j]) in keys else V.sw[j] for j in cur)
             out.append((V.OFF + V.T[cur[0]][0], txt)); cur = []
     return [(a, (out[k + 1][0] if k + 1 < len(out) else END), x) for k, (a, x) in enumerate(out)]
@@ -78,7 +86,9 @@ R0 = {F9: (-6, 76), "r_10": (6, 74), "r_m1": (-13, 66), "r_m2": (13, 66), "r_w1"
       "r_p": (0, 60), "r_c1": (-8, 46), "r_c2": (8, 46), "r_l": (-24, 50), "r_r": (24, 50)}
 # con balón: salida
 B_SAL = sh(B0, **{CEN: (-16, 95), CB2: (16, 95), LB: (-29, 90), RB: (29, 90), I1: (-12, 74)})
-R_S4 = sh(R0, **{F9: (-12, 89)})
+B_SALc = sh(B_SAL, **{CEN: (-15, 86)})                                  # conduce para atraer
+R_S1B = sh(R0, **{F9: (-12, 80)})
+R_S4 = sh(R0, **{F9: (-14, 82)})
 # en ataque
 B_ATA = {GK: (0, 100), CEN: (-9, 66), CB2: (9, 66), LB: (-28, 46), RB: (28, 46), PIV: (0, 54), I1: (-12, 38), I2: (12, 38),
          W1: (-24, 22), N9: (0, 16), W2_: (24, 22)}
@@ -89,8 +99,9 @@ B_A2 = sh(B_A1, **{CEN: (-4, 9), N9: (3, 7), I2: (8, 14)})                  # c�
 R_A2 = sh(R_ATA, **{"r_c1": (-5, 6), "r_c2": (5, 5), "r_p": (0, 12)})
 # al perder el balón
 R_PER = sh(R_ATA, **{F9: (-6, 53), "r_m1": (-10, 40)})
-R_P1 = sh(R_PER, **{F9: (-7, 70)})
-B_P1 = sh(B_A1, **{CEN: (-7, 78), CB2: (6, 76), PIV: (-2, 60)})
+B_P1 = sh(B_A1, **{I1: (-11, 43), CEN: (-7, 56)})                     # presionado: un compañero aprieta y el central anticipa
+B_P2 = sh(B_A1, **{I1: (-15, 34), CEN: (-7, 74), CB2: (6, 72), PIV: (-2, 58)})   # sin presión: retrocede perfilado
+R_P2 = sh(R_PER, **{F9: (-7, 64)})
 # en defensa (el rival ataca hacia arriba)
 R_D = {F9: (-5, 90), "r_10": (12, 79), "r_m1": (-12, 66), "r_m2": (12, 64), "r_w1": (-24, 72), "r_w2": (26, 84),
        "r_p": (0, 56), "r_c1": (-8, 42), "r_c2": (8, 42), "r_l": (-28, 54), "r_r": (26, 52)}
@@ -101,21 +112,25 @@ F = [
     (0.0,            R0, B0),
     (T_SAL + .2,     R0, B0),
     (T_SAL + 1.4,    R0, B_SAL),
-    (T_S4 + .1,      R0, B_SAL),
-    (T_S4 + 1.0,     R_S4, B_SAL),
-    (T_ATA - .1,     R_S4, B_SAL),
+    (T_S1B + .2,     R0, B_SAL),
+    (T_S1B + 1.6,    R_S1B, B_SALc),
+    (T_S4 + .1,      R_S1B, B_SALc),
+    (T_S4 + 1.0,     R_S4, B_SALc),
+    (T_ATA - .1,     R_S4, B_SALc),
     (T_ATA + 1.6,    R_ATA, B_ATA),
     (T_A1 + 1.4,     R_ATA, B_ATA),
     (T_A1 + 2.6,     R_ATA, B_A1),
     (T_A2 + .1,      R_ATA, B_A1),
     (T_A2 + 1.4,     R_A2, B_A2),
     (T_PER - .1,     R_A2, B_A2),
-    (T_PER + .9,     R_ATA, B_A1),
-    (T_PER + 1.1,    R_ATA, B_A1),
+    (T_PER + .05,    R_ATA, B_A1),                                     # corte: el central ya está atrás
+    (T_PER + .6,     R_ATA, B_A1),
     (T_PER + 1.8,    R_PER, B_A1),
-    (T_P1 + .3,      R_PER, B_A1),
-    (T_P1 + 2.4,     R_P1, B_P1),
-    (T_DEF - .1,     R_P1, B_P1),
+    (T_P1 + .1,      R_PER, B_A1),
+    (T_P1 + 1.4,     R_PER, B_P1),
+    (T_P2 - .1,      R_PER, B_P1),
+    (T_P2 + 2.0,     R_P2, B_P2),
+    (T_DEF - .1,     R_P2, B_P2),
     (T_DEF + 1.4,    R_D, B_D),
     (T_D2 + .2,      R_D, B_D),
     (T_D2 + 1.4,     R_D, B_D2),
@@ -125,8 +140,9 @@ F = [
 BALL = [(0.0, GK), (T_S1 + .5, GK), (T_S1 + 1.2, CEN), (T_S2 + .6, CEN), (T_S2 + 1.3, I1), (T_S2 + 2.0, I1),
         (T_S2 + 2.6, CEN), (T_S3 + .6, CEN), (T_S3 + 1.3, LB), (T_S3 + 2.0, LB), (T_S3 + 2.5, CEN), (T_S4 + 1.2, CEN),
         (T_S4 + 1.8, GK), (T_ATA, GK), (T_ATA + 1.4, I1), (T_A2, I1), (T_A2 + .4, W1), (T_A2 + 1.4, W1), (T_A2 + 2.0, CEN), (T_PER - .1, CEN),
-        (T_PER + .6, "r_m1"), (T_PER + 1.2, "r_m1"), (T_PER + 1.8, F9), (T_DEF, F9), (T_DEF + .6, "r_w2"), (T_D1 + .3, "r_w2"), (T_D1 + 1.3, (-4, 91)), (T_D1 + 1.6, CEN),
-        (T_D1 + 2.4, (-2, 80)), (T_D2, "r_10"), (T_REC, "r_10"), (T_REC + .4, CB2), (T_REC + .9, CB2), (T_REC + 1.6, PIV), (T_REC2, PIV)]
+        (T_PER + .05, I1), (T_PER + .6, I1), (T_PER + 1.2, "r_m1"), (T_DEF, "r_m1"), (T_DEF + .7, "r_w2"), (T_D1 + .3, "r_w2"), (T_D1 + 1.3, (-4, 91)), (T_D1 + 1.6, CEN),
+        (T_D1 + 2.4, (-2, 80)), (T_D2, "r_10"), (T_REC, "r_10"), (T_REC + .5, CEN), (T_REC + .9, CEN), (T_REC + 1.6, PIV),
+        (T_REC2, PIV), (T_REC2 + .4, CEN), (T_REC2 + .8, CEN), (T_REC2 + 2.0, (-30, 74))]
 COLOR = [(0.0, T_QUE, {CEN}),
          (T_QUE, T_SAL, {CEN, CB2, GK}),
          (T_SAL, T_S2, {CEN, GK}),
@@ -135,11 +151,13 @@ COLOR = [(0.0, T_QUE, {CEN}),
          (T_S4, T_ATA, {CEN, F9, GK}),
          (T_ATA, T_A2, {CEN, CB2, F9}),
          (T_A2, T_PER, {CEN}),
-         (T_PER, T_DEF, {CEN, F9}),
+         (T_PER, T_P1, {CEN, F9, "r_m1"}),
+         (T_P1, T_P2, {CEN, F9, "r_m1", I1}),
+         (T_P2, T_DEF, {CEN, F9, "r_m1"}),
          (T_DEF, T_D2, {CEN, F9, "r_w2"}),
          (T_D2, T_REC, {CEN, CB2, "r_10"}),
-         (T_REC, T_NEC, {CEN, CB2, PIV})]
-NAMES = [(T_FASE + .2, T_ULT + .3, {CEN})]
+         (T_REC, T_NEC, {CEN, PIV})]
+NAMES = []
 
 HOOK = dict(el=62, d=112, tx=10, tz=70, az=180, cy=800)
 CLOSE = dict(el=64, d=92, tx=10, tz=80, az=180, cy=820)
@@ -147,12 +165,12 @@ SALC = dict(el=64, d=96, tx=8, tz=82, az=180, cy=820)
 LOW3D = dict(el=44, d=84, tx=6, tz=78, az=170, cy=900)
 ATAC = dict(el=62, d=112, tx=4, tz=50, az=180, cy=820)
 CORN = dict(el=62, d=100, tx=4, tz=12, az=180, cy=820)
-PERC = dict(el=62, d=104, tx=6, tz=66, az=180, cy=820)
+PERC = dict(el=62, d=104, tx=6, tz=50, az=180, cy=820)
 DEFC = dict(el=64, d=96, tx=2, tz=80, az=180, cy=820)
 CAMK = [
     (0.0,           HOOK), (T_QUE - .1, HOOK), (T_QUE + 1.0, CLOSE),
     (T_SAL - .1,    CLOSE), (T_SAL + 1.0, SALC), (T_ATA - .1, SALC), (T_ATA + 1.6, ATAC),
-    (T_A2 - .1,     ATAC), (T_A2 + 1.2, CORN), (T_PER - .1, CORN), (T_PER + 1.2, PERC), (T_P1 + .3, PERC), (T_P1 + 1.6, LOW3D),   # el único momento en 3D: retrocede de cara
+    (T_A2 - .1,     ATAC), (T_A2 + 1.2, CORN), (T_PER - .1, CORN), (T_PER + 1.2, PERC), (T_P2 + .1, PERC), (T_P2 + 1.4, LOW3D),   # el único momento en 3D: retrocede perfilado
     (T_DEF - .1,    LOW3D), (T_DEF + 1.2, DEFC),
 ]
 
@@ -182,7 +200,7 @@ VIG = None
 def chap_q(t):
     """la cabecera fija de cada fase (una sola arriba)"""
     for t0, t1, l1, l2 in ((T_FASE + .2, T_SAL, "Qué es", "el central"), (T_SAL, T_ATA, "Con balón", "empieza la jugada"),
-                           (T_ATA, T_PER, "En ataque", "se queda atrás"), (T_PER, T_DEF, "Al perder el balón", "sale o espera"),
+                           (T_ATA, T_PER, "En ataque", "se queda atrás"), (T_PER, T_DEF, "Al perder el balón", "sale o retrocede"),
                            (T_DEF, T_REC, "En defensa", "protege el área"), (T_REC, T_NEC, "Al recuperar", "primer pase seguro")):
         if t0 <= t < t1: return t0, l1, l2
     return None
@@ -196,26 +214,30 @@ def scene(t, r=None):
     # --- un dibujo cada vez
     if T_ULT + .3 <= t < T_SAL:
         C.ring(b, cam, *pos(GK, t), 2.8, YEL, fade(t, T_ULT + .3, T_SAL))
-    if T_S1 + .1 <= t < T_S2:
-        C.arrow(b, cam, B0[CEN], B_SAL[CEN], YEL, ease((t - T_S1 - .1) / .8), fade(t, T_S1 + .1, T_S2))
+    if T_S1 + .1 <= t < T_S1B:
+        C.arrow(b, cam, B0[CEN], B_SAL[CEN], YEL, ease((t - T_S1 - .1) / .8), fade(t, T_S1 + .1, T_S1B))
+    if T_S1B + .2 <= t < T_S2:
+        C.arrow(b, cam, B_SAL[CEN], B_SALc[CEN], YEL, ease((t - T_S1B - .2) / 1.3), fade(t, T_S1B + .2, T_S2))
     if T_S2 + .5 <= t < T_S3:
-        C.passline(b, cam, B_SAL[CEN], B_SAL[I1], t, T_S2 + .6, .7, YEL, 1.0, 9)
+        C.passline(b, cam, B_SALc[CEN], B_SAL[I1], t, T_S2 + .6, .7, YEL, 1.0, 9)
     if T_S3 + .5 <= t < T_S4:
-        C.passline(b, cam, B_SAL[CEN], B_SAL[LB], t, T_S3 + .6, .7, YEL, 1.0, 9)
+        C.passline(b, cam, B_SALc[CEN], B_SAL[LB], t, T_S3 + .6, .7, YEL, 1.0, 9)
     if T_S4 + .8 <= t < T_S4 + 2.0:
         C.pressure(b, cam, pos(F9, t), pos(CEN, t), RED, fade(t, T_S4 + .8, T_S4 + 2.0))
     if T_S4 + 1.1 <= t < T_ATA:
-        C.passline(b, cam, B_SAL[CEN], B_SAL[GK], t, T_S4 + 1.2, .6, YEL, 1.0, 9)
+        C.passline(b, cam, B_SALc[CEN], B_SAL[GK], t, T_S4 + 1.2, .6, YEL, 1.0, 9)
     if T_A1 + .1 <= t < T_A1 + 1.4:
         C.tether(b, cam, pos(CEN, t), pos(F9, t), YEL, fade(t, T_A1 + .1, T_A1 + 1.4))
     if T_A1 + 1.4 <= t < T_A2:
         C.arrow(b, cam, B_ATA[CEN], B_A1[CEN], YEL, ease((t - T_A1 - 1.4) / 1.0), fade(t, T_A1 + 1.4, T_A2))
-    if T_PER + 1.9 <= t < T_P1:
-        C.ring(b, cam, *pos(CEN, t), 2.8, YEL, fade(t, T_PER + 1.9, T_P1))
-    if T_P1 + .3 <= t < T_P1 + 1.2:
-        C.arrow(b, cam, R_PER[F9], R_P1[F9], RED, ease((t - T_P1 - .3) / .8), fade(t, T_P1 + .3, T_P1 + 1.2))
-    if T_P1 + 1.2 <= t < T_DEF:
-        C.arrow(b, cam, B_A1[CEN], B_P1[CEN], YEL, ease((t - T_P1 - 1.2) / 1.0), fade(t, T_P1 + 1.2, T_DEF))
+    if T_PER + 1.4 <= t < T_P1:
+        C.ring(b, cam, *pos("r_m1", t), 2.8, YEL, fade(t, T_PER + 1.4, T_P1))
+    if T_P1 + .2 <= t < T_P1 + 1.4:
+        C.pressure(b, cam, pos(I1, t), pos("r_m1", t), RED, fade(t, T_P1 + .2, T_P1 + 1.4))
+    if T_P1 + 1.3 <= t < T_P2:
+        C.arrow(b, cam, B_A1[CEN], B_P1[CEN], YEL, ease((t - T_P1 - 1.3) / .8), fade(t, T_P1 + 1.3, T_P2))
+    if T_P2 + .3 <= t < T_DEF:
+        C.arrow(b, cam, B_P1[CEN], B_P2[CEN], YEL, ease((t - T_P2 - .3) / 1.6), fade(t, T_P2 + .3, T_DEF))
     if T_D1 + .2 <= t < T_D2:
         C.tether(b, cam, pos(CEN, t), pos(F9, t), YEL, fade(t, T_D1 + .2, T_D2))
     if T_D2 + .4 <= t < T_D3:
@@ -223,7 +245,9 @@ def scene(t, r=None):
     if T_D3 + .2 <= t < T_REC:
         C.ring(b, cam, *pos(CEN, t), 3.2, YEL, fade(t, T_D3 + .2, T_REC))
     if T_REC + .8 <= t < T_REC2:
-        C.passline(b, cam, B_D[CB2], B_D[PIV], t, T_REC + .9, .7, YEL, 1.0, 9)
+        C.passline(b, cam, B_D[CEN], B_D[PIV], t, T_REC + .9, .7, YEL, 1.0, 9)
+    if T_REC2 + .7 <= t < T_NEC:
+        C.arrow(b, cam, B_D[CEN], (-30, 74), YEL, ease((t - T_REC2 - .7) / 1.2), fade(t, T_REC2 + .7, T_NEC))
     # --- jugadores
     people = [(n, RIV) for n in R0] + [(n, BAR) for n in B0]
     for n, col in sorted(people, key=lambda p: -cam.P(*pos(p[0], t))[2]):
@@ -240,20 +264,22 @@ def scene(t, r=None):
             C.tag3d(b, cam, x, z, txt, col, fade(t, t0, t1, .2), **kw)
     cx, cz = pos(CEN, t)
     tg(T_ULT + .4, T_SAL, *pos(GK, t), "SOLO QUEDA EL PORTERO", h=6.0)
-    tg(T_S1 + .9, T_S2, cx, cz, "SE ABRE")
+    tg(T_S1 + .9, T_S1B, cx, cz, "SE ABRE")
+    tg(T_S1B + 1.4, T_S2, cx, cz, "CONDUCE Y ATRAE")
     tg(T_S2 + 1.3, T_S3, *pos(I1, t), "LIBRE: SE LA DA")
     tg(T_S3 + 1.3, T_S4, pos(LB, t)[0] + 5, pos(LB, t)[1], "SI NO, AL LATERAL", h=6.0)
     tg(T_S4 + 1.2, T_ATA, cx, cz, "SENCILLO", h=6.0)
     tg(T_A1 + .2, T_A1 + 1.4, cx, cz, "VIGILA")
     tg(T_A1 + 2.4, T_A2, *pos(CB2, t), "SUBE LA LÍNEA")
-    tg(T_A2 + 1.4, T_PER, cx, cz, "CÓRNER: A REMATAR", h=6.0)
-    tg(T_PER + 2.0, T_P1, cx, cz, "¿SALE O ESPERA?")
-    tg(T_P1 + 2.8, T_DEF, cx, cz, "PERFILADO", h=13.0)
+    tg(T_A2 + 1.4, T_PER, cx + 9, cz + 2, "CÓRNER: A REMATAR", h=3.5)
+    tg(T_PER + 1.6, T_P1, *pos("r_m1", t), "¿LO PRESIONAN?")
+    tg(T_P1 + 1.6, T_P2, cx, cz, "PRESIONADO: SALE", h=6.0)
+    tg(T_P2 + 2.0, T_DEF, cx, cz, "SIN PRESIÓN: RETROCEDE", h=13.0)
     tg(T_D1 + 1.4, T_D2, cx, cz, "POR ARRIBA", h=9.0)
     tg(T_D2 + 1.4, T_D3, cx, cz, "CUBRE")
     tg(T_D3 + .4, T_REC, cx, cz, "HABLA", h=6.0)
     tg(T_REC + 1.6, T_REC2, *pos(PIV, t), "PRIMER PASE SEGURO")
-    tg(T_REC2 + .2, T_NEC, cx, cz, "SI NO, FUERA DE PELIGRO", h=6.0)
+    tg(T_REC2 + 1.0, T_NEC, cx, cz, "SI NO, DESPEJA", h=6.0)
     if t < T_NEC + .2: bx, bz = ball_on(BALL, t); C.ballp(b, cam, bx, bz)
     b.alpha_composite(VIG)
     C.bigtitle(b, t, T_FASE + .2, "El central,", "¿qué hace?")
@@ -267,11 +293,11 @@ def scene(t, r=None):
     C.factlist(b, t, T_FIS, T_TEC, "FÍSICO", [("1", "Fuerza en el choque"), ("2", "Velocidad en los primeros metros"), ("3", "Buen salto")], y=560)
     C.factlist(b, t, T_TEC, T_TAC, "TÉCNICA", [("1", "Pase corto y largo"), ("2", "Control orientado"), ("3", "Juego de cabeza"),
                                                ("4", "Entrada limpia")], y=560)
-    C.factlist(b, t, T_TAC, END, "TÁCTICA", [("1", "Leer el pase antes de que salga"), ("2", "Perfilarse"),
-                                              ("3", "Saber cuándo salir y cuándo esperar")], y=560)
+    C.factlist(b, t, T_TAC, END, "TÁCTICA", [("1", "Leer el pase antes de que salga"), ("2", "Colocarse entre delantero y portería"),
+                                              ("3", "Saber cuándo salir y cuándo retroceder")], y=560)
     if T_NEC <= t < END: C.question_top(b, t, T_NEC, "Qué necesita", "un central", KICK, top=272)
     if t < END: C.caption(b, t, SUBS, size=52)
-    if t >= END: C.endcard(b, t - END, "¿Qué pesa más:", "la cabeza o el físico?", "Las posiciones n.º 3 · Te leo en comentarios")
+    if t >= END: C.endcard(b, t - END, "¿Qué pesa más:", "leer el juego o el físico?", "Las posiciones n.º 1 · Te leo en comentarios")
     return finish(b.convert("RGB"))
 
 def compose(t): return scene(t)
@@ -283,7 +309,7 @@ if __name__ == "__main__":
         C.sheet(scene, ts, out)
     else:
         sfx = out + ".sfx.wav"
-        C.sfx_track(sfx, TOTAL, whooshes=[T_SAL - .2, T_ATA - .2, T_PER - .2, T_DEF - .2, T_REC - .2, T_NEC - .2, END - .1], hits=[T_P1 + 2.2])
+        C.sfx_track(sfx, TOTAL, whooshes=[T_SAL - .2, T_ATA - .2, T_PER - .2, T_DEF - .2, T_REC - .2, T_NEC - .2, END - .1], hits=[T_P1 + 1.6])
         music = os.environ.get("MUSIC", os.path.join(ROOT, "music", "mixkit", "140-mixkit.mp3"))
         C.encode(compose, TOTAL, out, music, sfx, gain=-14 if V.wav else -8, voice=V.wav)
         os.path.exists(sfx) and os.remove(sfx)

@@ -4,10 +4,10 @@
   "voice": true,
   "voice_mode": "clone",
   "series": "posiciones",
-  "series_n": 3,
+  "series_n": 1,
   "publish_at": null,
-  "title": "El central, ¿qué hace? Explicado fase a fase · Las posiciones n.º 3 #shorts",
-  "description": "Las posiciones, explicadas por un entrenador n.º 3: el central, fase a fase.\n\nQué es: juega en el centro de la defensa, delante del portero; si él falla, solo queda el portero.\nCon balón: empieza la jugada. Se abre, recibe y mira hacia delante; si hay un compañero libre por delante, se la da; si no, al otro central o al lateral; si lo presionan, sencillo.\nEn ataque: cuando el balón ya está arriba, se queda atrás con el otro central, vigila al delantero rival y sube la línea; en los córners sube a rematar.\nAl perder el balón: decide rápido si sale o espera; si hay espacio a su espalda, retrocede perfilado, viendo el balón y al delantero.\nEn defensa: protege el área, marca al delantero, gana los balones por arriba, cubre al compañero que sale y habla todo el tiempo.\nAl recuperar: primer pase seguro y rápido; si no hay nadie, fuera de peligro.\n\nQué necesita. Mentalidad: calma, valentía para pedir el balón, carácter para mandar. Físico: fuerza en el choque, velocidad en los primeros metros, buen salto. Técnica: pase corto y largo, control orientado, juego de cabeza, entrada limpia. Táctica: leer el pase antes de que salga, perfilarse, saber cuándo salir y cuándo esperar.\n\n¿Qué pesa más en un central: la cabeza o el físico? Te leo en comentarios.\n\n(Pizarra: recreación de las ideas, no de jugadas concretas. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #central #futbolbase #entrenador",
+  "title": "El central, ¿qué hace? Explicado fase a fase · Las posiciones n.º 1 #shorts",
+  "description": "Las posiciones, explicadas por un entrenador n.º 1: el central, fase a fase.\n\nQué es: juega en el centro de la defensa, delante del portero; si él falla, solo queda el portero.\nCon balón: empieza la jugada. Se abre, recibe perfilado y mira hacia delante; si tiene espacio, conduce para atraer a un rival; si hay un compañero libre, se la da; si no, al otro central o al lateral; si lo presionan, sencillo.\nEn ataque: cuando el balón ya está en campo rival, se queda atrás con el otro central, vigila al delantero rival y sube la línea; en los córners sube a rematar.\nAl perder el balón: mira al que lleva la pelota. Si está presionado, sale a anticipar al delantero; si nadie lo presiona, retrocede perfilado, viendo el balón y al delantero.\nEn defensa: protege el área, marca al delantero, gana los balones por arriba, cubre al compañero que sale y habla todo el tiempo.\nAl recuperar: primer pase seguro y rápido; si no hay nadie, despeja lejos de su área.\n\nQué necesita. Mentalidad: calma, valentía para pedir el balón, carácter para mandar. Físico: fuerza en el choque, velocidad en los primeros metros, buen salto. Técnica: pase corto y largo, control orientado, juego de cabeza, entrada limpia. Táctica: leer el pase antes de que salga, colocarse entre el delantero y la portería, saber cuándo salir y cuándo retroceder.\n\n¿Qué pesa más en un central: leer el juego o el físico? Te leo en comentarios.\n\n(Pizarra: recreación de las ideas, no de jugadas concretas. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #central #futbolbase #entrenador",
   "tags": [
     "central",
     "qué hace un central",
@@ -16,11 +16,14 @@
     "fases del juego",
     "fútbol base",
     "entrenador",
-    "antesdelos90"
+    "antesdelos90",
+    "zaguero",
+    "defensa central qué hace",
+    "cómo juega un central"
   ],
   "sources": [],
   "music": "music/mixkit/140-mixkit.mp3",
   "error": null,
-  "notes": "Formato nuevo de la serie (Miguel, 08-12): empieza por la posición y la pregunta, sin nombres de futbolistas; fase a fase; mentalidad, físico, técnica y táctica; sin tarea. Sin datos con fuente (solo criterio de entrenador). En draft hasta que Miguel apruebe la muestra y el hueco; entonces awaiting_voice y la voz clonada se genera sola.",
+  "notes": "Formato nuevo de la serie (Miguel, 08-12): empieza por la posición y la pregunta, sin nombres de futbolistas; fase a fase; mentalidad, físico, técnica y táctica; sin tarea. Sin datos con fuente (solo criterio de entrenador). En draft hasta que Miguel apruebe la muestra y el hueco; entonces awaiting_voice y la voz clonada se genera sola. 08-12, Miguel: «Hay que comenzar la serie de nuevo con este enfoque» → el central es el n.º 1 (el pivote y el lateral anteriores quedan fuera de la numeración).",
   "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición."
 }
