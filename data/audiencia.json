@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:54:20+00:00",
+  "updated": "2026-12-08T02:33:01+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -65,9 +65,16 @@
     },
     {
       "country": "AR",
-      "views": 1257,
-      "estimatedMinutesWatched": 340,
-      "averageViewDuration": 30,
+      "views": 1281,
+      "estimatedMinutesWatched": 468,
+      "averageViewDuration": 41,
+      "subscribersGained": 0
+    },
+    {
+      "country": "CO",
+      "views": 533,
+      "estimatedMinutesWatched": 177,
+      "averageViewDuration": 35,
       "subscribersGained": 0
     },
     {
@@ -75,13 +82,6 @@
       "views": 528,
       "estimatedMinutesWatched": 106,
       "averageViewDuration": 22,
-      "subscribersGained": 0
-    },
-    {
-      "country": "CO",
-      "views": 515,
-      "estimatedMinutesWatched": 169,
-      "averageViewDuration": 36,
       "subscribersGained": 0
     },
     {
@@ -200,13 +200,13 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 7676,
-      "estimatedMinutesWatched": 1310
+      "views": 7699,
+      "estimatedMinutesWatched": 1314
     },
     {
       "deviceType": "TV",
-      "views": 1367,
-      "estimatedMinutesWatched": 697
+      "views": 1457,
+      "estimatedMinutesWatched": 855
     },
     {
       "deviceType": "TABLET",
@@ -215,16 +215,16 @@
     },
     {
       "deviceType": "DESKTOP",
-      "views": 423,
-      "estimatedMinutesWatched": 182
+      "views": 427,
+      "estimatedMinutesWatched": 183
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 10066,
-      "estimatedMinutesWatched": 2277,
-      "averageViewPercentage": 56.38999999999999
+      "views": 10184,
+      "estimatedMinutesWatched": 2440,
+      "averageViewPercentage": 59.82999999999999
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -236,19 +236,19 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 8915,
-      "estimatedMinutesWatched": 1806,
-      "averageViewDuration": 25
+      "views": 9008,
+      "estimatedMinutesWatched": 1964,
+      "averageViewDuration": 27
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 868,
-      "estimatedMinutesWatched": 340,
+      "views": 888,
+      "estimatedMinutesWatched": 344,
       "averageViewDuration": 45
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 161,
+      "views": 163,
       "estimatedMinutesWatched": 59,
       "averageViewDuration": 56
     },
@@ -260,8 +260,8 @@
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 65,
-      "estimatedMinutesWatched": 26,
+      "views": 67,
+      "estimatedMinutesWatched": 27,
       "averageViewDuration": 48
     },
     {
@@ -277,16 +277,16 @@
       "averageViewDuration": 104
     },
     {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 22
+    },
+    {
       "insightTrafficSourceType": "NOTIFICATION",
       "views": 2,
       "estimatedMinutesWatched": 0,
       "averageViewDuration": 40
-    },
-    {
-      "insightTrafficSourceType": "NO_LINK_OTHER",
-      "views": 1,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 45
     }
   ],
   "busquedas": [
@@ -331,6 +331,11 @@
       "estimatedMinutesWatched": 1
     },
     {
+      "insightTrafficSourceDetail": "4-2-3-1",
+      "views": 3,
+      "estimatedMinutesWatched": 1
+    },
+    {
       "insightTrafficSourceDetail": "fede vigevani",
       "views": 3,
       "estimatedMinutesWatched": 1
@@ -341,9 +346,9 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "4-2-3-1",
+      "insightTrafficSourceDetail": "442",
       "views": 2,
-      "estimatedMinutesWatched": 1
+      "estimatedMinutesWatched": 0
     },
     {
       "insightTrafficSourceDetail": "canciones infantiles para dormir",
@@ -402,11 +407,6 @@
     },
     {
       "insightTrafficSourceDetail": "2010",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "442",
       "views": 1,
       "estimatedMinutesWatched": 0
     },
@@ -649,7 +649,7 @@
     },
     {
       "day": "2026-12-03",
-      "views": 601,
+      "views": 599,
       "subscribersGained": 0,
       "subscribersLost": 0
     },
@@ -657,6 +657,12 @@
       "day": "2026-12-04",
       "views": 1250,
       "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-05",
+      "views": 118,
+      "subscribersGained": 0,
       "subscribersLost": 0
     }
   ],
@@ -669,13 +675,13 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 10080,
-      "estimatedMinutesWatched": 2258,
+      "views": 10190,
+      "estimatedMinutesWatched": 2422,
       "subscribersGained": 19
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 40,
+      "views": 41,
       "estimatedMinutesWatched": 34,
       "subscribersGained": 0
     }
