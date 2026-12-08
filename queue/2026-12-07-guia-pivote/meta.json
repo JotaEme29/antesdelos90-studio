@@ -1,5 +1,5 @@
 {
-  "status": "published",
+  "status": "failed",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -37,7 +37,7 @@
     "https://www.sisal.it/scommesse-matchpoint/blog/analisi/salida-lavolpiana"
   ],
   "music": "music/mixkit/135-mixkit.mp3",
-  "error": null,
+  "error": "no encontrado",
   "notes": "Serie «Las posiciones, explicadas» n.º 1, versión completa (Miguel, 06-12: «demasiado simple… explicar cada una de las funciones del pivote, tipos, ataque, defensa, referencias, capacidades»). Vertical de ~2:15, voz clonada automática. Sustituye a queue/2026-12-07-posiciones-01-pivote (draft). TikTok hoy; YouTube lunes 7 a las 14:00. Entra en el largo «Todas las posiciones» del 19-12.",
   "video_id": "RjlgAQCCFKY",
   "uploaded_at": "2026-12-06T22:12:25+00:00",
