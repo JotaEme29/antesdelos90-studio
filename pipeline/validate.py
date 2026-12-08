@@ -32,7 +32,8 @@ def check(slug, d, m):
             elif s["end"] + s.get("endcard", {}).get("dur", 3) > 60: e.append("un Short sin voz debe durar menos de 60 s")
     elif m.get("format") == "cine":
         if not os.path.isfile(os.path.join(d, "render.py")): e.append("formato cine: falta render.py en la carpeta")
-        if not m.get("sources"): e.append("formato cine: faltan 'sources' (URLs que respaldan cada dato)")
+        if not m.get("sources") and not m.get("sources_none"):
+            e.append("formato cine: faltan 'sources' (URLs que respaldan cada dato) o 'sources_none' (por qué no lleva datos)")
     elif not os.path.isfile(os.path.join(d, "video.mp4")): e.append("formato long/file: falta video.mp4 en la carpeta")
     return e
 bad = 0
