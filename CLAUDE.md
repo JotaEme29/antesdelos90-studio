@@ -55,6 +55,7 @@ Cada día toca **la serie de la parrilla** (arriba). Plantilla: `ejemplos/pizarr
 - Nada de datos inventados ni estadísticas sin fuente. Si un dato no se puede verificar, no va.
 - El sistema no decide si el extremo va por dentro o por fuera: laterales y extremos se compensan. No digas que un sistema es "difícil de entrenar".
 - Temas de actualidad con nombres reales; los sistemas se explican a través de equipos y partidos concretos.
+- **Un gol real se dibuja como fue** (Miguel, 09-12): misma dirección de ataque, banda y protagonistas que en la tele. Si las fuentes no dejan saber cómo fue, ese gol no se cuenta. Y **menos actualidad** («ya no lanzaremos tanto de actualidad»).
 - El nombre del canal tiene doble sentido: lo que decide un partido **y** cómo se prepara y se entrena hoy antes de los 90'. El fútbol se entiende y se entrena como un todo (físico, técnico, táctico y psicológico a la vez), nunca por partes.
 - Cierre con pregunta para comentarios y `@antesdelos90`.
 - Música solo de `music/` (temas de Mixkit en `music/mixkit/`, licencia en `music/mixkit/CREDITOS.md`; los 4 antiguos de la Biblioteca de YouTube).

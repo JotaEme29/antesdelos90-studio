@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "series": "tele",
@@ -33,5 +33,6 @@
   ],
   "music": "music/mixkit/22-mixkit.mp3",
   "error": null,
-  "notes": "Serie De la tele al campo n.º 2 (tras la jornada 6 de Champions). Voz de Miguel esta noche; si mañana no hay voz, pasa a draft."
+  "notes": "Serie De la tele al campo n.º 2 (tras la jornada 6 de Champions). Voz de Miguel esta noche; si mañana no hay voz, pasa a draft.",
+  "draft_reason": "Miguel, 09-12: «ya no lanzaremos tanto de actualidad y menos si se ve al revés de como se hizo el gol» (la pizarra no reproducía la orientación ni la banda reales)."
 }
