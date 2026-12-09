@@ -66,9 +66,12 @@ def synth(dirs):
     for d in dirs:
         paras = [l.strip() for l in open(os.path.join(d, "voz.txt")) if l.strip() and not l.startswith("#")]
         out, sr, report = [], 24000, []
+        import time; t_start = time.time()
+        long_ = sum(len(p.split()) for p in paras) > 600          # vídeo largo: menos tomas para no pasar del tiempo del workflow
         for pi, p in enumerate(paras):
             best = None
-            for k in range(5):
+            tries = 5 if not long_ else (3 if time.time() - t_start < 85 * 60 else 1)
+            for k in range(tries):
                 wavs, sr = m.generate_voice_clone(text=p, language="Spanish", ref_audio=ref, ref_text=ref_txt)
                 w = np.asarray(wavs[0], dtype=np.float32); nz = np.where(np.abs(w) > 0.015)[0]
                 if len(nz): w = w[max(0, nz[0] - int(sr * .03)):nz[-1] + int(sr * .18)]
@@ -82,7 +85,7 @@ def synth(dirs):
                 dur_ok = .22 * n < dur < .62 * n + 1.2                       # ni atropellado ni con silencios/balbuceos
                 print(f"[{os.path.basename(d)}] párrafo {pi} toma {k}: {score:.2f} · {dur:.1f} s · {p}", flush=True)
                 if best is None or (dur_ok, score) > (best[2], best[0]): best = (score, w, dur_ok, heard)
-                if score >= .94 and dur_ok: break
+                if score >= (.94 if not long_ else .9) and dur_ok: break
             report.append({"p": p, "score": round(best[0], 3), "ok_dur": best[2], "oido": best[3]})
             out += [best[1], np.zeros(int(sr * (.6 if p.endswith("?") else .48)), dtype=np.float32)]
         raw = os.path.join(d, "voz_raw.wav"); sf.write(raw, np.concatenate(out), sr)

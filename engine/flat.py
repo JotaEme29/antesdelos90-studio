@@ -4,6 +4,7 @@ import math, os, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS, SS = 1080, 1920, 30, 2
+if os.environ.get("FORMATO") == "16:9": W, H = 1920, 1080          # vídeo largo horizontal (desde el 09-12)
 W2, H2 = W * SS, H * SS
 BG = (11, 13, 15); YEL = (255, 204, 0); WHT = (244, 246, 248); NAVY = (14, 22, 34); RIVC = (222, 228, 236)
 GRN = (52, 211, 120); RED = (240, 72, 72); GREY = (150, 158, 166)

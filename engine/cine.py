@@ -237,8 +237,9 @@ def voice_clock(script):
     return Voice(os.environ.get("VOICE_DIR", "/nonexistent"), script)
 
 def sheet(scene_fn, ts, out, real=lambda t: t):
-    ims = [scene_fn(t, real(t)).resize((540, 960)) for t in ts]
-    sh = Image.new("RGB", (540 * len(ims), 960)); [sh.paste(im, (540 * i, 0)) for i, im in enumerate(ims)]; sh.save(out, quality=85)
+    w, h = W // 2, H // 2                                                  # 540x960 en vertical, 960x540 en 16:9
+    ims = [scene_fn(t, real(t)).resize((w, h)) for t in ts]
+    sh = Image.new("RGB", (w * len(ims), h)); [sh.paste(im, (w * i, 0)) for i, im in enumerate(ims)]; sh.save(out, quality=85)
 
 # ------------------------------------------------------------------ efectos avanzados (v3.1)
 from PIL import ImageFilter
@@ -832,7 +833,7 @@ def drillboard(b, t, t0, t1, kicker, title, rows, colA, colD, chip="Propuesta de
 
 # ------------------------------------------------------------------ modo PIZARRA (v3.9, 27-11-2026: "más lento, más limpio, se tiene que leer")
 GREY = (96, 104, 114)
-def caption(b, t, caps, y=1360, hold=1.6, size=62):
+def caption(b, t, caps, y=1360, hold=1.6, size=62, maxw=900):
     """subtítulo tranquilo: la frase entera a la vez (no palabra a palabra), una sola línea sobre una píldora oscura,
     *clave* en amarillo. caps = [(t0, t1, 'texto con *clave*')]. Si t1 es None, se queda 'hold' s."""
     cur = None
@@ -847,7 +848,7 @@ def caption(b, t, caps, y=1360, hold=1.6, size=62):
         st = w.startswith("*"); on = on or st; en = w.rstrip(".,:;!?¿¡…").endswith("*") or (st and w.count("*") == 2)
         parts.append((w.replace("*", ""), on)); on = on and not en
     sp = d.textlength(" ", font=f); tw = sum(d.textlength(p, font=f) for p, _ in parts) + sp * (len(parts) - 1)
-    scale = min(1.0, 900 * SS / max(1, tw)); f = font(size * scale, "Black")
+    scale = min(1.0, maxw * SS / max(1, tw)); f = font(size * scale, "Black")
     tw = sum(d.textlength(p, font=f) for p, _ in parts) + d.textlength(" ", font=f) * (len(parts) - 1); sp = d.textlength(" ", font=f)
     yy = y * SS - (1 - k) * 14 * SS; padx, h = 34 * SS, 58 * SS * scale + 22 * SS
     d.rounded_rectangle((W2 / 2 - tw / 2 - padx, yy - h, W2 / 2 + tw / 2 + padx, yy + h), radius=h, fill=(8, 10, 12, int(205 * k)))
