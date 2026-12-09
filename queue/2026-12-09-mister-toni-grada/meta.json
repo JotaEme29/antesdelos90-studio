@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -25,5 +25,7 @@
   "music": "music/mixkit/184-mixkit.mp3",
   "error": null,
   "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS, primera con la referencia y la cadena de sonido nuevas del 09-12). Adelantado a hoy por Miguel (09-12). El 3D se renderiza en publish.yml. Rehecho el 09-12 (Miguel): cámaras del gol y del corte corregidas; el primero subido (replaced_video_id) lo quita Miguel en YouTube Studio.",
-  "replaced_video_id": "aY_Lz3MLYRc"
+  "replaced_video_id": "aY_Lz3MLYRc",
+  "video_id": "IYjN9MITCs8",
+  "uploaded_at": "2026-12-09T17:14:56+00:00"
 }
