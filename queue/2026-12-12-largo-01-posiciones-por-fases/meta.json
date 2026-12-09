@@ -1,0 +1,32 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "largo",
+  "series_n": 1,
+  "publish_at": "2026-12-12T20:00:00+01:00",
+  "title": "Todas las posiciones del fútbol explicadas por un entrenador",
+  "hook": "¿Qué hace cada jugador en un campo de fútbol?",
+  "description": "Todas las posiciones del fútbol explicadas por un entrenador, fase a fase: la función principal de cada una, qué hace en defensa, en ataque, al recuperar el balón (transición defensa-ataque), al perderlo (transición ataque-defensa) y qué le exige el puesto.\n\nEn este vídeo\n1/8 El portero\n2/8 El central\n3/8 El lateral y el carrilero\n4/8 El pivote\n5/8 El interior\n6/8 El mediapunta\n7/8 El extremo\n8/8 El delantero centro y el falso 9\nLas posiciones se compensan\n\nVoz sintética clonada de la de Miguel, con su permiso.\n\n¿Qué gana más partidos: un gran portero o un gran 9? Te leo en comentarios.\n\n#futbol #tactica #futbolbase #posiciones #entrenador",
+  "tags": [
+    "posiciones del fútbol",
+    "posiciones de fútbol explicadas",
+    "qué hace un pivote",
+    "qué hace un lateral",
+    "qué hace un central",
+    "mediapunta",
+    "enganche",
+    "extremo",
+    "falso 9",
+    "delantero centro",
+    "portero",
+    "fútbol base",
+    "táctica fútbol",
+    "antesdelos90"
+  ],
+  "music": "music/mixkit/22-mixkit.mp3",
+  "error": null,
+  "notes": "Primer vídeo largo (horizontal 16:9, FORMATO=16:9). Adelantado por Miguel al sábado 12-12, 20:00 Madrid. Rehecho el 09-12 por función y fases (Miguel: «muy básico… no pongas ejercicios»). Voz clonada con la referencia y el sonido nuevos.",
+  "sources_none": "Sin datos ni nombres de jugadores: explicación de entrenador por función y fases (contenido del especialista en fútbol del canal, revisado)."
+}

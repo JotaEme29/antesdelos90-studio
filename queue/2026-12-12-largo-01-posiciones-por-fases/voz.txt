@@ -1,0 +1,59 @@
+# Párrafos para la voz clonada (una línea = un tirón). Números en letra. Sale de texto.txt; idéntico al SCRIPT de render.py.
+¿Qué hace cada jugador en un campo de fútbol? Vamos con las ocho posiciones en cada fase del juego: en defensa, en ataque, al recuperar el balón y al perderlo.
+Uno. El portero.
+Su función principal es evitar el gol. También es el primer atacante: con el balón, empieza la jugada.
+Ordena a su defensa con la voz. Se coloca según el balón, para cubrir la portería y la espalda de sus centrales. En los centros, si sale, sale decidido.
+Es el apoyo seguro de sus defensas. Juega en corto con los centrales o el pivote. Si el rival presiona arriba, puede buscar en largo al compañero libre.
+Al atrapar un balón, mira primero hacia delante. Si el rival está descolocado, saca rápido con la mano o lanza largo para aprovecharlo.
+Al perder, su equipo suele estar adelantado. Muchas veces debe salir del área corriendo y despejar los balones que caen a la espalda de sus centrales.
+Por eso debe ser decidido y tener calma: su error casi siempre es gol. Necesita reflejos, buen juego con los pies y leer antes que nadie dónde caerá el balón.
+Dos. El central.
+Su función principal es defender el centro, delante de su portería. Con balón, empieza a construir el juego.
+Los centrales van en pareja: si uno sale a anticipar, el otro cubre su espalda. Protegen el área y mueven la línea: si el rival tiene el balón sin presión y puede jugar a la espalda, retroceden; si está presionado o de espaldas, suben.
+Se abre para recibir y saca el balón jugado. Si tiene espacio, conduce para atraer a un rival y liberar a un compañero.
+Al recuperar, si hay un compañero libre por delante, pasa rápido. Si no, asegura el balón.
+Al perder, protege la portería. Si llega a tiempo al pase, anticipa; si no, temporiza: retrocede, cierra el camino al gol y espera ayuda.
+Por eso necesita concentración, juego aéreo y velocidad hacia atrás. Y criterio para saber cuándo salir y cuándo esperar.
+Tres. El lateral.
+Juega en la banda, en la línea defensiva. Defiende su lado y en ataque se compensa con el extremo. El carrilero, con tres centrales, ocupa él solo toda la banda.
+Se perfila para orientar al extremo rival, normalmente hacia fuera. Con el balón en la otra banda, se cierra hacia dentro. En los centros, vigila al que llega por su espalda.
+Si el extremo va por dentro, el lateral sube por fuera y da amplitud. Si el extremo se queda abierto, el lateral apoya por detrás o por dentro.
+Al recuperar, si su extremo va por dentro, sube por fuera para estirar al rival; si no, da un apoyo seguro.
+Al perder, si está cerca, presiona al que recibe. Si no, vuelve corriendo mientras un compañero cubre su hueco.
+Por eso necesita repetir esfuerzos de área a área. Y defender bien el uno contra uno, centrar y elegir cuándo subir.
+Cuatro. El pivote.
+Juega delante de los centrales y es el equilibrio del equipo: une defensa y ataque y protege la zona delante del área.
+Cierra el centro y tapa el pase al mediapunta o al delantero rival. Se mueve con el equipo hacia el lado del balón. Si un central sale, puede ocupar su sitio.
+Se ofrece delante de los centrales para recibir. Recibe perfilado y cambia el juego hacia el lado libre. Cuando el equipo ataca, se queda detrás vigilando.
+Al recuperar, da el primer pase hacia el lado libre, para salir de la presión.
+Al perder, es el primero en frenar: cierra el pase hacia delante para que el rival no salga rápido.
+Por eso debe mirar antes de recibir. Necesita calma, buen pase y orden táctico: más inteligencia que velocidad.
+Cinco. El interior.
+Juega a un lado del pivote. Une la salida con el ataque: ayuda a sacar el balón, llega al área y defiende.
+Sale a presionar al centrocampista rival de su lado. Cierra el pasillo entre su lateral y el pivote, y ayuda al lateral si atacan por su banda.
+Se mueve entre líneas o baja a ayudar en la salida. Ataca el espacio entre el lateral y el central rival, y llega desde atrás al área.
+Al recuperar, acompaña la jugada para dar más opciones de pase al que lleva el balón.
+Al perder cerca, presiona enseguida. Si no llega, vuelve para cerrar el centro junto al pivote.
+Por eso debe ser generoso: corre en las dos direcciones todo el partido. Necesita resistencia, control orientado y llegada al área.
+Seis. El mediapunta.
+Juega detrás del delantero, entre líneas. Su función es crear: dar el último pase o llegar a marcar.
+Es de los primeros en presionar. Tapa el pase al pivote rival y orienta la presión hacia una banda.
+Se coloca entre líneas, donde el rival duda quién debe marcarlo. Recibe, se gira y da el pase al delantero o al extremo. Si el nueve baja, ataca el hueco que deja.
+Al recuperar, se ofrece entre líneas y busca rápido el pase a la espalda de la defensa rival.
+Al perder, presiona enseguida al que recupera, para que el rival no salga jugando.
+Necesita personalidad para pedir el balón con poco espacio, buen primer control y visión. Y compromiso para defender: si no lo hace, el equipo se parte.
+Siete. El extremo.
+Juega en la banda, cerca del área rival. Su función es desequilibrar: ganar el uno contra uno, centrar o marcar.
+Tapa el pase al lateral rival y vuelve para que su lateral no quede en dos contra uno.
+Se compensa con su lateral: si el lateral sube por fuera, él va por dentro; si no, da amplitud pegado a la banda. Encara, centra o entra en diagonal para disparar.
+Al recuperar, da profundidad: corre al espacio a la espalda del lateral rival.
+Al perder, presiona al lateral rival o vuelve rápido para cerrar su banda.
+Necesita velocidad, regate y valentía para volver a intentarlo aunque falle. Y cabeza para saber cuándo encarar y cuándo pasar.
+Ocho. El delantero centro.
+Su función principal es marcar, pero también fijar a los centrales y hacer jugar al equipo. El falso nueve baja al centro del campo: si un central lo sigue, deja un hueco para que lo ataquen otros; si no, recibe libre.
+Es el primer defensor. Tapa el pase entre los centrales y empuja la salida rival hacia una banda.
+Ataca la espalda de la defensa con desmarques, o baja a recibir de espaldas, protege el balón y lo da a un compañero de cara. En el área, se anticipa al central.
+Al recuperar, se desmarca enseguida al espacio o se ofrece de espaldas para que el equipo suba.
+Al perder, presiona al que recupera para dar tiempo a que su equipo se reorganice.
+Necesita definición con las dos piernas, juego de espaldas y fuerza para pelear con los centrales. Y cabeza fría para fallar y volver a intentarlo.
+Ninguna posición se entiende sola: se compensan entre sí. Si el extremo va por dentro, el lateral da amplitud; si el nueve baja, alguien ataca su hueco. ¿Qué gana más partidos: un gran portero o un gran nueve?
