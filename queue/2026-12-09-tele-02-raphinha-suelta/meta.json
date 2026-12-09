@@ -1,0 +1,37 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "series": "tele",
+  "series_n": 2,
+  "publish_at": "2026-12-09T22:00:00+01:00",
+  "title": "Raphinha y el 2-1 al City: la suelta y no se queda mirando · De la tele al campo n.º 2 #shorts",
+  "hook": "¿Cómo ganó Raphinha al City cinco minutos después del empate de Haaland?",
+  "description": "De la tele al campo n.º 2: Barça 2-1 Manchester City (Champions). Haaland empata en el 73' y, cinco minutos después, Raphinha gana el partido.\n\nLa idea del gol: la suelta y no se queda mirando. El defensor mira el balón y pierde al que la soltó. Olmo se la mete al hueco. (Pizarra: recreación de la idea, no de la jugada exacta.)\n\nAntes de los 90 (propuesta de entrenador): «Suelta y llega». 40 x 35 m, dos porterías con portero, 4 contra 3. Balón del míster: uno la suelta y arranca. El compañero, a dos toques, la pone al hueco. Si marca el que la soltó, gol doble. Si roban los tres, atacan la otra portería. Corrección: arranca al soltarla, no al ver el pase.\n\n¿Qué vale más: el pase de Olmo o la carrera de Raphinha? Te leo en comentarios.\n\n#tactica #futbol #barcelona #raphinha #championsleague",
+  "tags": [
+    "Raphinha",
+    "Barça",
+    "Barcelona",
+    "Manchester City",
+    "Dani Olmo",
+    "Haaland",
+    "Champions League",
+    "Barça City",
+    "pared",
+    "desmarque de ruptura",
+    "táctica fútbol",
+    "de la tele al campo",
+    "entrenamiento fútbol",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://africa.espn.com/football/report/_/gameId/401915285",
+    "https://www.goal.com/es-mx/noticias/barcelona-vs-manchester-city-la-pizarra-tactica-del-plan-de-flick-por-la-izquierda-y-el-gol-de-raphinha-que-tumbaron-a-maresca/blt5038e2be7b353bdc",
+    "https://www.record.com.mx/historia/aparecio-el-capitan-asi-fue-el-golazo-de-raphinha-para-encaminar-la-victoria-de-barcelona-ante-manchester-city-2026120822101799439",
+    "https://futbolcentroamerica.com/noticias/barcelona-vencio-2-1-al-manchester-city-con-un-gol-decisivo-de-raphinha-en-la-champions-league-ak1cA5N3bbeK",
+    "https://www.espn.co.uk/football/match/_/gameId/401915285"
+  ],
+  "music": "music/mixkit/22-mixkit.mp3",
+  "error": null,
+  "notes": "Serie De la tele al campo n.º 2 (tras la jornada 6 de Champions). Voz de Miguel esta noche; si mañana no hay voz, pasa a draft."
+}
