@@ -21,7 +21,9 @@ def prepare(d, out_dir):
     if not src: raise SystemExit(f"No hay archivo voz.* en {d}")
     os.makedirs(out_dir, exist_ok=True); wav = os.path.join(out_dir, "voice.wav")
     # quita silencio inicial y final, filtra graves/ruido suave y normaliza a -16 LUFS
-    af = ("highpass=f=80,afftdn=nf=-25,"
+    clone = json.load(open(os.path.join(d, "meta.json"))).get("voice_mode") == "clone" if os.path.isfile(os.path.join(d, "meta.json")) else False
+    # la voz clonada ya sale limpia: el reductor de ruido solo le metía artefactos («sonido de lata»)
+    af = ("highpass=f=80," + ("" if clone else "afftdn=nf=-25,") +
           "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.15,"
           "areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.25,areverse,"
           "loudnorm=I=-16:TP=-1.5:LRA=11")

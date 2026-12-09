@@ -25,3 +25,8 @@ Receta (rama `tts-tmp`, `tmp_tts/qwen_full.py`): por párrafos, referencia limpi
 2. Generar **por párrafos** (2–3 frases juntas), no frase a frase.
 3. Puntuación pensada para la voz (comas, «…», signos de pregunta) y números en letra.
 4. Varias tomas por párrafo y elegir la mejor (descartar las que duran de más o no casan con el texto).
+
+## 09-12-2026 · Miguel: «la voz es mía, pero se escucha de mala calidad»
+Medido: la voz clonada sale apagada (energía de 7–12 kHz unos 38 dB por debajo de la voz media) porque la referencia de 9 s venía de la grabación más apagada (Fermín, 01-12: agudos −29 dB; la del 3-5-2 del 19-11 tiene −16 dB y menos ruido). Además, `atempo=0.93` metía artefactos y `engine/voice.py` le pasaba un reductor de ruido (afftdn) a una voz que no tiene ruido.
+Cambios: referencia nueva de 10–15 s sacada en cada ejecución de `voice/ref_fuente.m4a` (3-5-2) con su texto de whisper (si falla, la antigua); fundidos sin clics entre párrafos; sin atempo (pausas algo más largas); cadena `POLISH` (graves limpios, menos «caja» en 280 Hz, presencia en 3,2 kHz, aire, de-esser, compresión suave, −16 LUFS); sin afftdn para la voz clonada.
+Lo que más mejoraría: una referencia nueva de Miguel, 30 s leyendo en tono de relato, en una habitación sin eco y con el móvil a un palmo.

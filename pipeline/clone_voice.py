@@ -6,12 +6,42 @@
 Un vídeo la necesita si meta.json tiene "voice_mode": "clone", está en "awaiting_voice", tiene voz.txt y aún no tiene voz.*.
 voz.txt = el guion en PÁRRAFOS (una línea = 2–3 frases que se dicen de un tirón; números en letra).
 Receta (data/voz_clonacion.md): por párrafos, referencia limpia con su texto, cada párrafo se comprueba con faster-whisper
-y se repite si no casa (hasta 5 tomas, se queda la mejor), pausas entre párrafos y atempo 0.93 para que respire.
+y se repite si no casa (hasta 5 tomas, se queda la mejor), pausas entre párrafos, fundidos sin clics y una cadena de sonido (POLISH) sin atempo; referencia nueva de 10–15 s sacada de voice/ref_fuente.m4a.
 Sale queue/<slug>/voz.wav; desde ahí el flujo es el mismo que con la grabación de Miguel (engine/voice.py la limpia y transcribe).
 """
 import difflib, glob, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF, REF_TXT = os.path.join(ROOT, "voice", "ref_miguel.wav"), os.path.join(ROOT, "voice", "ref_miguel.txt")
+REF_SRC = os.path.join(ROOT, "voice", "ref_fuente.m4a")      # grabación de Miguel más limpia y con más agudos (3-5-2, 19-11)
+# Cadena de sonido (Miguel, 09-12: «la voz es mía, pero se escucha de mala calidad»): sin estirar con atempo (metía
+# artefactos), graves limpios, menos «caja», presencia y aire, de-esser, compresión suave y -16 LUFS.
+POLISH = ("highpass=f=75,equalizer=f=280:t=q:w=1.1:g=-2.5,equalizer=f=3200:t=q:w=1.3:g=2.5,"
+          "highshelf=f=7500:g=3,deesser=i=0.35,acompressor=threshold=-21dB:ratio=2.2:attack=8:release=140:makeup=1.5,"
+          "loudnorm=I=-16:TP=-1.5:LRA=9")
+
+def build_ref(asr, max_s=15.0):
+    """Referencia de 10–15 s cortada en final de frase de ref_fuente.m4a, con su texto exacto (whisper). None si falla."""
+    try:
+        if not os.path.isfile(REF_SRC): return None
+        w = "/tmp/ref_clean.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", REF_SRC, "-ac", "1", "-ar", "24000", "-af",
+                        "highpass=f=75,afftdn=nf=-30,loudnorm=I=-18:TP=-2", w], check=True)
+        segs, _ = asr.transcribe(w, language="es", word_timestamps=True, beam_size=5, vad_filter=True)
+        words = [x for s in segs for x in (s.words or [])]
+        end, k = None, 0
+        for i, x in enumerate(words):
+            if x.end > max_s: break
+            if x.word.strip()[-1:] in ".?!" and x.end >= 8: end, k = x.end, i + 1
+        if end is None: return None
+        start = max(0.0, words[0].start - .05)
+        out = "/tmp/ref_miguel_v2.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", w, "-ss", f"{start:.2f}", "-to", f"{end + .15:.2f}",
+                        "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.08,areverse", out], check=True)
+        txt = "".join(x.word for x in words[:k]).strip()
+        print(f"referencia nueva: {end - start:.1f} s · {txt}", flush=True)
+        return out, txt
+    except Exception as e:
+        print("referencia nueva falló, uso la antigua:", e, flush=True); return None
 norm = lambda s: re.sub(r"[^a-záéíóúñü0-9 ]", "", s.lower()).split()
 
 def pending():
@@ -30,16 +60,20 @@ def synth(dirs):
     torch.manual_seed(7)
     m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
     asr = WhisperModel("small", device="cpu", compute_type="int8")
-    ref_txt = open(REF_TXT).read().strip()
+    ref, ref_txt = REF, open(REF_TXT).read().strip()
+    nr = build_ref(asr)
+    if nr: ref, ref_txt = nr
     for d in dirs:
         paras = [l.strip() for l in open(os.path.join(d, "voz.txt")) if l.strip() and not l.startswith("#")]
         out, sr, report = [], 24000, []
         for pi, p in enumerate(paras):
             best = None
             for k in range(5):
-                wavs, sr = m.generate_voice_clone(text=p, language="Spanish", ref_audio=REF, ref_text=ref_txt)
+                wavs, sr = m.generate_voice_clone(text=p, language="Spanish", ref_audio=ref, ref_text=ref_txt)
                 w = np.asarray(wavs[0], dtype=np.float32); nz = np.where(np.abs(w) > 0.015)[0]
-                if len(nz): w = w[max(0, nz[0] - int(sr * .03)):nz[-1] + int(sr * .12)]
+                if len(nz): w = w[max(0, nz[0] - int(sr * .03)):nz[-1] + int(sr * .18)]
+                fi, fo = int(sr * .01), int(sr * .06)                      # sin clics en los cortes
+                if len(w) > fi + fo: w[:fi] *= np.linspace(0, 1, fi); w[-fo:] *= np.linspace(1, 0, fo)
                 sf.write("/tmp/para.wav", w, sr)
                 segs, _ = asr.transcribe("/tmp/para.wav", language="es", word_timestamps=False, beam_size=5)
                 heard = " ".join(s.text for s in segs)
@@ -50,9 +84,9 @@ def synth(dirs):
                 if best is None or (dur_ok, score) > (best[2], best[0]): best = (score, w, dur_ok, heard)
                 if score >= .94 and dur_ok: break
             report.append({"p": p, "score": round(best[0], 3), "ok_dur": best[2], "oido": best[3]})
-            out += [best[1], np.zeros(int(sr * (.55 if p.endswith("?") else .42)), dtype=np.float32)]
+            out += [best[1], np.zeros(int(sr * (.6 if p.endswith("?") else .48)), dtype=np.float32)]
         raw = os.path.join(d, "voz_raw.wav"); sf.write(raw, np.concatenate(out), sr)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "atempo=0.93,highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", os.path.join(d, "voz.wav")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", POLISH, "-ar", "48000", os.path.join(d, "voz.wav")], check=True)
         os.remove(raw)
         json.dump(report, open(os.path.join(d, "voz_informe.json"), "w"), ensure_ascii=False, indent=1)
         low = [r for r in report if r["score"] < .85]
