@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:01:47+00:00",
+  "updated": "2026-12-09T11:57:21+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -65,8 +65,8 @@
     },
     {
       "country": "AR",
-      "views": 1281,
-      "estimatedMinutesWatched": 468,
+      "views": 1302,
+      "estimatedMinutesWatched": 472,
       "averageViewDuration": 41,
       "subscribersGained": 0
     },
@@ -200,31 +200,31 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 7698,
-      "estimatedMinutesWatched": 1314
+      "views": 7720,
+      "estimatedMinutesWatched": 1321
     },
     {
       "deviceType": "TV",
-      "views": 1457,
-      "estimatedMinutesWatched": 855
+      "views": 1515,
+      "estimatedMinutesWatched": 872
     },
     {
       "deviceType": "TABLET",
-      "views": 639,
+      "views": 641,
       "estimatedMinutesWatched": 98
     },
     {
       "deviceType": "DESKTOP",
-      "views": 427,
-      "estimatedMinutesWatched": 183
+      "views": 433,
+      "estimatedMinutesWatched": 184
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 10183,
-      "estimatedMinutesWatched": 2440,
-      "averageViewPercentage": 59.82999999999999
+      "views": 10271,
+      "estimatedMinutesWatched": 2465,
+      "averageViewPercentage": 59.75
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -236,27 +236,27 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 9006,
-      "estimatedMinutesWatched": 1964,
+      "views": 9072,
+      "estimatedMinutesWatched": 1982,
       "averageViewDuration": 27
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 889,
-      "estimatedMinutesWatched": 344,
+      "views": 908,
+      "estimatedMinutesWatched": 349,
       "averageViewDuration": 45
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 163,
+      "views": 164,
       "estimatedMinutesWatched": 59,
       "averageViewDuration": 56
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 81,
-      "estimatedMinutesWatched": 43,
-      "averageViewDuration": 45
+      "views": 83,
+      "estimatedMinutesWatched": 45,
+      "averageViewDuration": 46
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -311,6 +311,11 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "fede vigevani",
+      "views": 5,
+      "estimatedMinutesWatched": 1
+    },
+    {
       "insightTrafficSourceDetail": "anuel aa",
       "views": 4,
       "estimatedMinutesWatched": 2
@@ -336,9 +341,9 @@
       "estimatedMinutesWatched": 1
     },
     {
-      "insightTrafficSourceDetail": "fede vigevani",
+      "insightTrafficSourceDetail": "antequera club de fútbol",
       "views": 3,
-      "estimatedMinutesWatched": 1
+      "estimatedMinutesWatched": 0
     },
     {
       "insightTrafficSourceDetail": "4 4 4",
@@ -407,11 +412,6 @@
     },
     {
       "insightTrafficSourceDetail": "2010",
-      "views": 1,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "alfa",
       "views": 1,
       "estimatedMinutesWatched": 0
     }
@@ -655,13 +655,19 @@
     },
     {
       "day": "2026-12-04",
-      "views": 1250,
+      "views": 1249,
       "subscribersGained": 1,
       "subscribersLost": 0
     },
     {
       "day": "2026-12-05",
       "views": 118,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-06",
+      "views": 88,
       "subscribersGained": 0,
       "subscribersLost": 0
     }
@@ -675,13 +681,13 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 10189,
-      "estimatedMinutesWatched": 2421,
+      "views": 10273,
+      "estimatedMinutesWatched": 2445,
       "subscribersGained": 19
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 41,
+      "views": 43,
       "estimatedMinutesWatched": 34,
       "subscribersGained": 0
     }
