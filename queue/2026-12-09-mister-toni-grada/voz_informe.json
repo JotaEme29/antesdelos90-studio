@@ -1,0 +1,50 @@
+[
+ {
+  "p": "¿Quién manda en el partido de tu hijo: el entrenador o la grada?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Quién manda en el partido de tu hijo, el entrenador o la grada?"
+ },
+ {
+  "p": "Sábado. Toni le pide a Leo, su lateral, que se quede atrás. Desde la grada, su padre grita: ¡sube, sube!",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Sábado Toni le pide a Leo su lateral que se quede atrás, desde la grada su padre grita  sube sube"
+ },
+ {
+  "p": "Leo se queda a mitad de camino. Ni sube ni defiende. Y por su espalda, gol del rival.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Leo se queda a mitad de camino, ni sube ni defiende, y por su espalda gol del rival."
+ },
+ {
+  "p": "El lunes, Toni no discute con el padre. Lo invita a ver el entrenamiento.",
+  "score": 0.929,
+  "ok_dur": true,
+  "oido": " El lunes Tony no discute con el padre, lo invita a ver el entrenamiento."
+ },
+ {
+  "p": "Le enseña por qué ese día el lateral espera: si sube, nadie cubre su espalda.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Le enseña por qué ese día el lateral espera. Si sube nadie cubre su espalda."
+ },
+ {
+  "p": "El sábado siguiente, el padre solo aplaude. Y Leo decide por sí mismo. Corta el balón.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El sábado siguiente el padre solo aplaude y Leo decide por sí mismo.  Corta el balón."
+ },
+ {
+  "p": "Dos voces confunden a un jugador. Una sola le deja pensar.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Dos voces confunden a un jugador, una sola le deja pensar."
+ },
+ {
+  "p": "¿Tú, desde la grada, animas o das instrucciones?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Tú desde la grada, animas o das instrucciones"
+ }
+]
