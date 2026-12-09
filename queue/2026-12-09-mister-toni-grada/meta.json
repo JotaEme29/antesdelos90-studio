@@ -1,0 +1,28 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 3,
+  "publish_at": "2026-12-09T22:00:00+01:00",
+  "title": "¿Quién manda en el partido de tu hijo: el entrenador o la grada? · Míster Toni #shorts",
+  "hook": "¿Quién manda en el partido de tu hijo: el entrenador o la grada?",
+  "description": "Míster Toni: el padre que entrena desde la grada.\n\nSábado. Toni le pide a Leo, su lateral, que se quede atrás. Desde la grada, su padre grita: «¡sube, sube!». Leo se queda a mitad de camino: ni sube ni defiende. Y por su espalda, gol del rival.\n\nEl lunes, Toni no discute con el padre: lo invita a ver el entrenamiento y le enseña por qué ese día el lateral espera (si sube, nadie cubre su espalda). El sábado siguiente, el padre solo aplaude… y Leo decide por sí mismo.\n\nDos voces confunden a un jugador. Una sola le deja pensar.\n\n¿Tú, desde la grada, animas o das instrucciones? Te leo en comentarios.\n\nEl sábado, en el vídeo largo: todas las posiciones del fútbol, explicadas por un entrenador.\n\n(Toni, Leo y su padre son personajes inventados. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #padres #entrenador #futbol",
+  "tags": [
+    "fútbol base",
+    "padres en el fútbol",
+    "padres en la grada",
+    "entrenador de fútbol",
+    "Míster Toni",
+    "lateral",
+    "toma de decisiones",
+    "antesdelos90"
+  ],
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: Toni, Leo y su padre son personajes inventados."
+  ],
+  "music": "music/mixkit/184-mixkit.mp3",
+  "error": null,
+  "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS, primera con la referencia y la cadena de sonido nuevas del 09-12). Adelantado a hoy por Miguel (09-12). El 3D se renderiza en publish.yml."
+}
