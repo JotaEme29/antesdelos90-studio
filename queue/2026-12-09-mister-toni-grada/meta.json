@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -24,5 +24,7 @@
   ],
   "music": "music/mixkit/184-mixkit.mp3",
   "error": null,
-  "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS, primera con la referencia y la cadena de sonido nuevas del 09-12). Adelantado a hoy por Miguel (09-12). El 3D se renderiza en publish.yml."
+  "notes": "Serie Míster Toni (3D, voz clonada Qwen3-TTS, primera con la referencia y la cadena de sonido nuevas del 09-12). Adelantado a hoy por Miguel (09-12). El 3D se renderiza en publish.yml.",
+  "video_id": "aY_Lz3MLYRc",
+  "uploaded_at": "2026-12-09T16:51:55+00:00"
 }
