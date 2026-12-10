@@ -1,0 +1,50 @@
+[
+ {
+  "p": "El Atleti de Simeone ganó la Liga de dos mil catorce encajando solo veintiséis goles.",
+  "score": 0.786,
+  "ok_dur": true,
+  "oido": " El atleti de Simeone ganó la Liga de 2014 encajando solo 26 goles."
+ },
+ {
+  "p": "Su base: un cuatro, cuatro, dos en bloque bajo. Dos líneas de cuatro, muy juntas, por delante del área.",
+  "score": 0.865,
+  "ok_dur": true,
+  "oido": " Su base un 4x4, dos en bloque bajo, dos líneas de 4 muy juntas por delante del área."
+ },
+ {
+  "p": "Los de banda se meten por dentro y cierran el centro. Por dentro casi no entra nada: el rival tiene que ir a la banda.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Los de banda se meten por dentro y cierran el centro.  Por dentro casi no entra nada, el rival tiene que ir a la banda."
+ },
+ {
+  "p": "Tarea: ocho en dos líneas contra seis atacantes. El balón circula por fuera.",
+  "score": 0.769,
+  "ok_dur": true,
+  "oido": " Tarea 8 en 2 líneas contra 6 atacantes.  El balón circula por fuera."
+ },
+ {
+  "p": "Las dos líneas se mueven juntas hacia el balón.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Las dos líneas se mueven juntas hacia el balón."
+ },
+ {
+  "p": "Pase entre líneas que llega o gol, punto para el ataque. Robo y contra a dos miniporterías, punto doble.",
+  "score": 0.895,
+  "ok_dur": true,
+  "oido": " Pase entre líneas que llega o gol, punto para el ataque.  Robo y contra dos mini porterías, punto doble."
+ },
+ {
+  "p": "Corrijo: ¿cuántos metros hay entre tus líneas?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Corrijo cuántos metros hay entre tus líneas."
+ },
+ {
+  "p": "¿Defenderías así o prefieres tener el balón?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Defenderías así o prefieres tener el balón?"
+ }
+]

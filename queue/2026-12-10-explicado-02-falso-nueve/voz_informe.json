@@ -1,0 +1,50 @@
+[
+ {
+  "p": "Messi marcó dos en el dos a seis del Bernabéu… jugando de nueve sin serlo.",
+  "score": 0.733,
+  "ok_dur": true,
+  "oido": " Messi marcó 2 en el 2 a 6 del Bernabéu, jugando de 9 sin serlo."
+ },
+ {
+  "p": "Es el falso nueve: arranca arriba y baja con los medios. Los centrales se quedan sin referencia.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " es el falso 9, arranca arriba y baja con los medios. Los centrales se quedan sin referencia."
+ },
+ {
+  "p": "Si salen con él, Eto'o y Henry pican a su espalda. Si se quedan, Messi recibe solo y gira.",
+  "score": 0.947,
+  "ok_dur": true,
+  "oido": " Si salen con él, etodo y Henry pican a su espalda.  Si se quedan, Messi recibe solo y gira."
+ },
+ {
+  "p": "Tarea: dos centrales y un medio contra un nueve, dos extremos y un pasador.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Tarea, dos centrales y un medio contra un nueve, dos extremos y un pasador."
+ },
+ {
+  "p": "El nueve baja a la zona entre líneas a pedirla. Gol solo si la jugada pasa por él.",
+  "score": 0.944,
+  "ok_dur": true,
+  "oido": " El 9 baja a la zona entre líneas a pedirla, gol solo si la jugada pasa por él."
+ },
+ {
+  "p": "Si un central le sigue, al extremo que pica; si no, gira.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Si un central le sigue al extremo que pica, si no, gira."
+ },
+ {
+  "p": "Corrijo: ¿has mirado al central antes de bajar?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Corrijo? ¿Has mirado al central antes de bajar?"
+ },
+ {
+  "p": "¿Prefieres un nueve de área o un falso nueve?",
+  "score": 0.778,
+  "ok_dur": true,
+  "oido": " ¿Prefieres un 9 de área o un falso 9?"
+ }
+]
