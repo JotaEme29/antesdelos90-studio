@@ -1,0 +1,80 @@
+[
+ {
+  "p": "El central, ¿qué hace? Fase a fase.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El central, ¿qué hace?  Fase a fase."
+ },
+ {
+  "p": "Juega en el centro de la defensa, delante del portero. Si él falla, solo queda el portero.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " juega en el centro de la defensa delante del portero, si el falla solo queda el portero."
+ },
+ {
+  "p": "Con balón, empieza la jugada. Se abre, recibe perfilado y mira hacia delante. Si tiene espacio, conduce para atraer a un rival. Si hay un compañero libre, se la da.",
+  "score": 0.967,
+  "ok_dur": true,
+  "oido": " con balón empieza la jugada. Se abre, recibe perfilado y mira hacia adelante. Si tiene espacio  conduce para atraer a un rival. Si hay un compañero libre, se la da."
+ },
+ {
+  "p": "Si no, la mueve al otro central o al lateral. Y si lo presionan, juega sencillo: nada de regates cerca de su área.",
+  "score": 0.978,
+  "ok_dur": true,
+  "oido": " Si no, la mueve al otro central o lateral y si lo presionan juega sencillo, nada de regates  cerca de su área."
+ },
+ {
+  "p": "Cuando el balón ya está en campo rival, se queda atrás con el otro central. Vigila al delantero rival y sube la línea con sus compañeros. Y en los córners sube a rematar.",
+  "score": 0.939,
+  "ok_dur": true,
+  "oido": " Cuando el balón ya está en campo rival, se queda atrás con el otro central.  Vigila el delantero rival y sube la línea con sus compañeros.  Y en los corners sube a rematar."
+ },
+ {
+  "p": "Al perder el balón, mira al que lleva la pelota. Si está presionado, sale a anticipar al delantero. Si nadie lo presiona, retrocede perfilado, viendo el balón y al delantero.",
+  "score": 0.983,
+  "ok_dur": true,
+  "oido": " Al perder el balón, mira al que lleva la pelota, si está presionado sale anticipar al delantero.  Si nadie lo presiona, retrocede perfilado viendo el balón y al delantero."
+ },
+ {
+  "p": "En defensa, protege el área. Marca al delantero y gana los balones por arriba. Si un compañero sale a presionar, él cubre su hueco. Y habla todo el tiempo: desde atrás ve el campo entero.",
+  "score": 0.971,
+  "ok_dur": true,
+  "oido": " En defensa protege el área, marca el delantero y gana los balones por arriba.  Si un compañero sale a presionar, él cubre su hueco.  Y habla todo el tiempo, desde atrás ve el campo entero."
+ },
+ {
+  "p": "Al recuperar, primer pase seguro y rápido a un compañero libre. Si no hay nadie, despeja lejos de su área.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " al recuperar primer pase seguro y rápido a un compañero libre.  Si no hay nadie, despeja lejos de su área."
+ },
+ {
+  "p": "¿Qué necesita? Mentalidad: calma, valentía para pedir el balón y carácter para mandar.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Qué necesita?  Mentalidad, calma, valentía para pedir el balón y carácter para mandar."
+ },
+ {
+  "p": "Físico: fuerza en el choque, velocidad en los primeros metros y buen salto.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Físico, fuerza en el choque, velocidad en los primeros metros y buen salto."
+ },
+ {
+  "p": "Técnica: pase corto y largo, control orientado, juego de cabeza y entrada limpia.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Técnica, pase corto y largo, control orientado, juego de cabeza y entrada limpia."
+ },
+ {
+  "p": "Táctica: leer el pase antes de que salga, colocarse entre el delantero y la portería y saber cuándo salir y cuándo retroceder.",
+  "score": 0.955,
+  "ok_dur": true,
+  "oido": " táctica, leer el pase antes de que salga, colocarse entre el delantero y la portería y  saber cuándo salir y cuando retroceder."
+ },
+ {
+  "p": "¿Qué pesa más en un central: leer el juego o el físico?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Qué pesa más en un central? ¿Leer el juego o el físico?"
+ }
+]
