@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -25,5 +25,7 @@
   "music": "music/mixkit/140-mixkit.mp3",
   "error": null,
   "notes": "Formato nuevo de la serie (Miguel, 08-12): empieza por la posición y la pregunta, sin nombres de futbolistas; fase a fase; mentalidad, físico, técnica y táctica; sin tarea. Sin datos con fuente (solo criterio de entrenador). En draft hasta que Miguel apruebe la muestra y el hueco; entonces awaiting_voice y la voz clonada se genera sola. 08-12, Miguel: «Hay que comenzar la serie de nuevo con este enfoque» → el central es el n.º 1 (el pivote y el lateral anteriores quedan fuera de la numeración). 10-12 (Miguel: «íbamos a sacar shorts de mejor explicación de cada posición, 1 a 1, desde el 1»): sale hoy 22:00 en el hueco del Explicado n.º 2.",
-  "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición."
+  "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición.",
+  "video_id": "apWj-xZgkOk",
+  "uploaded_at": "2026-12-10T15:18:37+00:00"
 }
