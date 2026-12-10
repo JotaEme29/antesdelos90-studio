@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:36:19+00:00",
+  "updated": "2026-12-10T23:29:50+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -200,13 +200,13 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 7903,
-      "estimatedMinutesWatched": 1383
+      "views": 7947,
+      "estimatedMinutesWatched": 1401
     },
     {
       "deviceType": "TV",
-      "views": 1618,
-      "estimatedMinutesWatched": 925
+      "views": 1619,
+      "estimatedMinutesWatched": 927
     },
     {
       "deviceType": "TABLET",
@@ -215,16 +215,16 @@
     },
     {
       "deviceType": "DESKTOP",
-      "views": 443,
-      "estimatedMinutesWatched": 186
+      "views": 448,
+      "estimatedMinutesWatched": 187
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 10580,
-      "estimatedMinutesWatched": 2586,
-      "averageViewPercentage": 58.56
+      "views": 10630,
+      "estimatedMinutesWatched": 2606,
+      "averageViewPercentage": 58.78
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -242,14 +242,14 @@
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 960,
-      "estimatedMinutesWatched": 368,
+      "views": 997,
+      "estimatedMinutesWatched": 384,
       "averageViewDuration": 45
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 171,
-      "estimatedMinutesWatched": 62,
+      "views": 181,
+      "estimatedMinutesWatched": 65,
       "averageViewDuration": 57
     },
     {
@@ -260,15 +260,15 @@
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 68,
-      "estimatedMinutesWatched": 27,
-      "averageViewDuration": 48
+      "views": 70,
+      "estimatedMinutesWatched": 28,
+      "averageViewDuration": 49
     },
     {
       "insightTrafficSourceType": "EXT_URL",
-      "views": 14,
-      "estimatedMinutesWatched": 6,
-      "averageViewDuration": 36
+      "views": 15,
+      "estimatedMinutesWatched": 7,
+      "averageViewDuration": 35
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
@@ -356,6 +356,11 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "antequera cf",
+      "views": 2,
+      "estimatedMinutesWatched": 1
+    },
+    {
       "insightTrafficSourceDetail": "canciones infantiles para dormir",
       "views": 2,
       "estimatedMinutesWatched": 0
@@ -374,6 +379,11 @@
       "insightTrafficSourceDetail": "fortnite",
       "views": 2,
       "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "giosbr",
+      "views": 2,
+      "estimatedMinutesWatched": 0
     },
     {
       "insightTrafficSourceDetail": "meta futbol",
@@ -403,16 +413,6 @@
     {
       "insightTrafficSourceDetail": "vecinos de verdad",
       "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "футбол",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "2004 birth",
-      "views": 1,
       "estimatedMinutesWatched": 0
     }
   ],
@@ -452,6 +452,14 @@
     {
       "sharingService": "OTHER",
       "shares": 2
+    },
+    {
+      "sharingService": "FACEBOOK_MESSENGER",
+      "shares": 1
+    },
+    {
+      "sharingService": "COPY_PASTE",
+      "shares": 1
     }
   ],
   "por_dia": [
@@ -676,6 +684,12 @@
       "views": 310,
       "subscribersGained": 0,
       "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-08",
+      "views": 50,
+      "subscribersGained": 0,
+      "subscribersLost": 0
     }
   ],
   "contenido": [
@@ -687,8 +701,8 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 10583,
-      "estimatedMinutesWatched": 2566,
+      "views": 10633,
+      "estimatedMinutesWatched": 2586,
       "subscribersGained": 19
     },
     {
