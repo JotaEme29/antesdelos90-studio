@@ -1,13 +1,15 @@
 # Explicado por un entrenador · lista de temas
 
+**PARADO desde el 10-12 (Miguel):** sus huecos los ocupa «Las posiciones», 1 a 1 (central, lateral, pivote, interior, mediapunta, extremo, delantero centro, portero).
+
 Lunes y jueves a las 22:00 (hasta el 12-12 también el sábado). Voz clonada desde el 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»). Siempre: un concepto que la gente busca + un equipo famoso + su tarea.
 
 ## Hechos
 | N.º | Fecha | Tema | Equipo | Carpeta |
 |---|---|---|---|---|
 | 1 | (draft) | La trampa del fuera de juego (defensa adelantada) | Barça de Flick (2024; Miguel 07-12: referencia antigua) | queue/2026-12-07-explicado-01-defensa-adelantada |
-| 2 | 10-12-2026 | El falso 9 | Messi en el Real Madrid 2-6 Barça (2009) | queue/2026-12-10-explicado-02-falso-nueve |
-| 3 | 12-12-2026 | El bloque bajo: el 4-4-2 | Atleti de Simeone (Liga 2013-14) | queue/2026-12-12-explicado-03-bloque-bajo-atleti |
+| 2 | (draft, 10-12: Miguel, no se hacen partidos antiguos) | El falso 9 | Messi en el Real Madrid 2-6 Barça (2009) | queue/2026-12-10-explicado-02-falso-nueve |
+| 3 | (draft, 10-12) | El bloque bajo: el 4-4-2 | Atleti de Simeone (Liga 2013-14) | queue/2026-12-12-explicado-03-bloque-bajo-atleti |
 
 ## Pendiente esta semana (arranque)
 - Hecho el 06-12: n.º 2 y n.º 3 preparados; Miguel graba los tres Explicados (1, 2, 3) de una vez. Desde el viernes 11, rutina normal (el viernes, los 3 de la semana siguiente: n.º 4, 5 y 6).

@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -30,5 +30,5 @@
   ],
   "music": "music/mixkit/132-mixkit.mp3",
   "error": null,
-  "notes": "Serie Explicado n.º 3. Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft. 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»): pasa a voz clonada (voz.txt)."
+  "notes": "Serie Explicado n.º 3. Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft. 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»): pasa a voz clonada (voz.txt). 10-12 tarde (Miguel): fuera, ya no se hacen vídeos de partidos antiguos; el hueco del sábado 12 lo ocupa Las posiciones n.º 2."
 }

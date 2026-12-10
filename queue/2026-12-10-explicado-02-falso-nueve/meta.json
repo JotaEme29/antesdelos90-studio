@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -30,7 +30,6 @@
   ],
   "music": "music/mixkit/130-mixkit.mp3",
   "error": null,
-  "notes": "Serie Explicado n.º 2. Se graba en lote el fin de semana (junto con el n.º 1 si aún no está); si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft. 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»): pasa a voz clonada (voz.txt).",
-  "video_id": "vnRc-w_rp3I",
-  "uploaded_at": "2026-12-10T14:15:40+00:00"
+  "notes": "Serie Explicado n.º 2. Se graba en lote el fin de semana (junto con el n.º 1 si aún no está); si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft. 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»): pasa a voz clonada (voz.txt). 10-12 tarde (Miguel: «este tipo de vídeos hablando de cosas que pasaron hace mucho tiempo ya no los íbamos a hacer»): fuera. Ya estaba subido y programado (replaced_video_id): Miguel lo pasa a privado o lo borra en YouTube Studio antes de las 22:00 (el token no permite cambiarlo).",
+  "replaced_video_id": "vnRc-w_rp3I"
 }
