@@ -1,6 +1,6 @@
 # Explicado por un entrenador n.º 2 · El falso 9 de Messi en el 2-6 del Bernabéu (guion para grabar · ~38 s)
 
-Grábalo este fin de semana, junto con los otros Explicados (se publica el jueves 10 a las 22:00). Léelo tranquilo, con pausas en los puntos. 110 palabras; la segunda mitad es la tarea: sin prisa. «2-6»: «dos a seis».
+Voz clonada (Miguel, 10-12: «todo clonado»); antes: grábalo este fin de semana, junto con los otros Explicados (se publica el jueves 10 a las 22:00). Léelo tranquilo, con pausas en los puntos. 110 palabras; la segunda mitad es la tarea: sin prisa. «2-6»: «dos a seis».
 
 Messi marcó dos en el 2-6 del Bernabéu… jugando de nueve sin serlo.
 

@@ -1,6 +1,6 @@
 # Explicado por un entrenador · lista de temas
 
-Lunes, jueves y sábado a las 22:00. Voz de Miguel grabada en lote el fin de semana. Siempre: un concepto que la gente busca + un equipo famoso + su tarea.
+Lunes y jueves a las 22:00 (hasta el 12-12 también el sábado). Voz clonada desde el 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»). Siempre: un concepto que la gente busca + un equipo famoso + su tarea.
 
 ## Hechos
 | N.º | Fecha | Tema | Equipo | Carpeta |

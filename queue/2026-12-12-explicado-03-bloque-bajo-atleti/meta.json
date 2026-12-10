@@ -2,11 +2,12 @@
   "status": "awaiting_voice",
   "format": "cine",
   "voice": true,
+  "voice_mode": "clone",
   "series": "explicado",
   "series_n": 3,
   "publish_at": "2026-12-12T22:00:00+01:00",
   "title": "El 4-4-2 del Atleti de Simeone: el bloque bajo · Explicado n.º 3 #shorts",
-  "description": "Explicado por un entrenador n.º 3: el bloque bajo y el 4-4-2 del Atleti de Simeone.\n\nEl Atleti ganó la Liga 2013-14 encajando solo 26 goles. Dos líneas de cuatro, muy juntas, por delante del área; los de banda se meten por dentro y cierran el centro. Por dentro casi no entra nada: el rival tiene que ir a la banda. (Pizarra: recreación de la idea, no de una jugada concreta.)\n\nAntes de los 90 (propuesta de entrenador): ocho defensores en dos líneas contra seis atacantes. El balón circula por fuera y las dos líneas se mueven juntas hacia el balón. Pase entre líneas que llega o gol, punto para el ataque. Robo y contra a dos porterías pequeñas, punto doble. Corrección: ¿cuántos metros hay entre tus líneas?\n\n¿Defenderías así o prefieres tener el balón? Te leo en comentarios.\n\n#tactica #futbol #442 #atleti #simeone",
+  "description": "Explicado por un entrenador n.º 3: el bloque bajo y el 4-4-2 del Atleti de Simeone.\n\nEl Atleti ganó la Liga 2013-14 encajando solo 26 goles. Dos líneas de cuatro, muy juntas, por delante del área; los de banda se meten por dentro y cierran el centro. Por dentro casi no entra nada: el rival tiene que ir a la banda. (Pizarra: recreación de la idea, no de una jugada concreta.)\n\nAntes de los 90 (propuesta de entrenador): ocho defensores en dos líneas contra seis atacantes. El balón circula por fuera y las dos líneas se mueven juntas hacia el balón. Pase entre líneas que llega o gol, punto para el ataque. Robo y contra a dos porterías pequeñas, punto doble. Corrección: ¿cuántos metros hay entre tus líneas?\n\n¿Defenderías así o prefieres tener el balón? Te leo en comentarios.\n\n(Voz sintética clonada de la de Miguel, con su permiso.)\n\n#tactica #futbol #442 #atleti #simeone",
   "tags": [
     "4-4-2",
     "bloque bajo",
@@ -29,5 +30,5 @@
   ],
   "music": "music/mixkit/132-mixkit.mp3",
   "error": null,
-  "notes": "Serie Explicado n.º 3. Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft."
+  "notes": "Serie Explicado n.º 3. Se graba en lote el fin de semana; si no llega la voz a tiempo, se mueve al siguiente hueco de Explicado, no pasa a draft. 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»): pasa a voz clonada (voz.txt)."
 }

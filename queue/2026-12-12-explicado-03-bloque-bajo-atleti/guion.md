@@ -1,6 +1,6 @@
 # Explicado por un entrenador n.º 3 · El 4-4-2 del Atleti de Simeone: el bloque bajo (guion para grabar · ~38 s)
 
-Grábalo este fin de semana, junto con los otros Explicados (se publica el sábado 12 a las 22:00). Léelo tranquilo, con pausas en los puntos. 110 palabras; la segunda mitad es la tarea: sin prisa. «4-4-2»: «cuatro, cuatro, dos». «Liga de 2014» es la temporada 2013-14.
+Voz clonada (Miguel, 10-12: «todo clonado»); antes: grábalo este fin de semana, junto con los otros Explicados (se publica el sábado 12 a las 22:00). Léelo tranquilo, con pausas en los puntos. 110 palabras; la segunda mitad es la tarea: sin prisa. «4-4-2»: «cuatro, cuatro, dos». «Liga de 2014» es la temporada 2013-14.
 
 El Atleti de Simeone ganó la Liga de 2014 encajando solo veintiséis goles.
 

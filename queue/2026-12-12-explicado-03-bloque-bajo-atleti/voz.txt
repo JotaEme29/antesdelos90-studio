@@ -1,0 +1,9 @@
+# Párrafos para la voz clonada (una línea = un tirón). Números en letra. Idéntico al SCRIPT de render.py.
+El Atleti de Simeone ganó la Liga de dos mil catorce encajando solo veintiséis goles.
+Su base: un cuatro, cuatro, dos en bloque bajo. Dos líneas de cuatro, muy juntas, por delante del área.
+Los de banda se meten por dentro y cierran el centro. Por dentro casi no entra nada: el rival tiene que ir a la banda.
+Tarea: ocho en dos líneas contra seis atacantes. El balón circula por fuera.
+Las dos líneas se mueven juntas hacia el balón.
+Pase entre líneas que llega o gol, punto para el ataque. Robo y contra a dos miniporterías, punto doble.
+Corrijo: ¿cuántos metros hay entre tus líneas?
+¿Defenderías así o prefieres tener el balón?
