@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T14:11:54+00:00",
+  "updated": "2026-12-11T15:44:56+00:00",
   "channel": {
-    "viewCount": "12152",
+    "viewCount": "12256",
     "subscriberCount": "18",
     "hiddenSubscriberCount": false,
-    "videoCount": "26"
+    "videoCount": "24"
   },
   "videos": [
     {
@@ -1763,8 +1763,8 @@
       "comments": 0,
       "shares": 2,
       "subscribersGained": 2,
-      "live_views": 294,
-      "live_likes": 13,
+      "live_views": 295,
+      "live_likes": 14,
       "live_comments": 0,
       "retention": [
         [
@@ -9441,19 +9441,6 @@
       "feed": 97,
       "spk": 0.8,
       "dur": 40
-    },
-    {
-      "slug": "2026-12-08-posiciones-central",
-      "id": "apWj-xZgkOk",
-      "title": "El central, ¿qué hace? Explicado fase a fase · Las posiciones n.º 1 #shorts",
-      "published_at": "2026-12-10T23:29:38+00:00",
-      "live_views": 27,
-      "live_likes": 0,
-      "live_comments": 0,
-      "sources": {},
-      "feed": 0,
-      "spk": 0,
-      "dur": 88
     },
     {
       "slug": "2026-12-09-mister-toni-grada",
