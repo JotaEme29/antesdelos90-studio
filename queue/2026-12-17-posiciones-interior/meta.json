@@ -1,0 +1,31 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 4,
+  "publish_at": "2026-12-17T22:00:00+01:00",
+  "title": "El interior (el 8), ¿qué hace? Explicado fase a fase · Las posiciones n.º 4 #shorts",
+  "description": "Las posiciones, explicadas por un entrenador n.º 4: el interior (el ocho, volante mixto), fase a fase.\n\nQué es: juega en el centro del campo, a un lado del pivote. Une la salida con el ataque: ayuda a sacar el balón, llega al área y defiende.\nCon balón: se ofrece para ayudar a salir. Si el rival tapa al pivote, baja a su lado para recibir. Busca un hueco libre entre rivales y recibe perfilado. Si puede girarse, juega hacia delante; si no, de primera al compañero que tiene de cara.\nEn ataque: se mueve entre líneas y se combina con el lateral y el extremo de su lado. Si el extremo se abre, ataca el hueco entre el lateral y el central rival. Llega desde atrás al área, cuando los defensas ya miran a los delanteros. Si el otro interior ya llega, él se queda para equilibrar.\nAl perder el balón: si está cerca, presiona enseguida; si no llega, vuelve a cerrar el centro junto al pivote.\nEn defensa: sale a presionar al centrocampista rival de su lado, cierra el pasillo entre su lateral y el pivote y, si atacan por su banda, ayuda al lateral.\nAl recuperar: acompaña la jugada, cerca o hacia delante, para dar más opciones al que lleva el balón.\n\nQué necesita. Mentalidad: generosidad para correr en las dos direcciones, personalidad para pedir el balón entre rivales. Físico: resistencia para ir y volver, cambio de ritmo para llegar al área. Técnica: control orientado, pase corto rápido, conducción, disparo desde fuera del área. Táctica: mirar antes de recibir, saber cuándo llegar y cuándo quedarse, cuándo salir a presionar y cuándo cerrar.\n\n¿Qué pesa más en un interior: llegar al área o volver a defender? Te leo en comentarios.\n\nTodas las posiciones en un solo vídeo: «Todas las posiciones del fútbol explicadas por un entrenador» en el canal.\n\n(Pizarra: recreación de las ideas, no de jugadas concretas. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #interior #futbolbase #entrenador",
+  "tags": [
+    "interior",
+    "qué hace un interior",
+    "el 8",
+    "volante mixto",
+    "volante",
+    "centrocampista",
+    "posiciones del fútbol",
+    "fases del juego",
+    "fútbol base",
+    "entrenador",
+    "antesdelos90",
+    "mediocampista",
+    "número 8"
+  ],
+  "sources": [],
+  "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición (encargo A del especialista).",
+  "music": "music/mixkit/400-mixkit.mp3",
+  "error": null,
+  "notes": "11-12: preparado el viernes para el hueco del jueves 17-12, 22:00. Voz clonada al hacer push."
+}

@@ -1,0 +1,31 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 3,
+  "publish_at": "2026-12-14T22:00:00+01:00",
+  "title": "El pivote, ¿qué hace? Explicado fase a fase · Las posiciones n.º 3 #shorts",
+  "description": "Las posiciones, explicadas por un entrenador n.º 3: el pivote (el 5, volante central o de contención), fase a fase.\n\nQué es: juega delante de los centrales, en el centro del campo. Es el equilibrio del equipo: une la defensa con el ataque.\nCon balón: se ofrece a los centrales en el hueco entre los rivales que presionan, donde no le puedan tapar el pase. Mira a los dos lados antes de recibir y recibe perfilado para jugar hacia delante. Si el rival cierra un lado, cambia el juego al otro; si lo presionan, a un toque con el compañero más cercano y se vuelve a ofrecer.\nEn ataque: se queda por detrás de la jugada. Es el apoyo para empezar otra vez si el ataque se atasca, y vigila al rival que se queda arriba esperando el contragolpe.\nAl perder el balón: es el primero en frenar. Se pone entre el balón y su portería y tapa el pase vertical del rival; si no puede robar, no entra: frena al rival y da tiempo a que su equipo vuelva.\nEn defensa: protege la zona delante de los centrales y tapa el pase al mediapunta o al delantero. Se mueve con el equipo hacia el lado del balón. Si un central sale, puede ocupar su hueco. No se va lejos a presionar: dejaría libre el centro.\nAl recuperar: primer pase hacia el lado libre para salir de la presión.\n\nQué necesita. Mentalidad: calma bajo presión, valentía para pedir el balón aunque lo marquen, disciplina para no perder su sitio. Físico: resistencia, agilidad para girar en poco espacio, fuerza en el choque. Técnica: control orientado, pase corto y largo con las dos piernas, entrada limpia. Táctica: mirar antes de recibir, dar siempre una línea de pase, leer el pase rival antes de que salga.\n\n¿Qué vale más en un pivote: robar o dar el pase? Te leo en comentarios.\n\nTodas las posiciones en un solo vídeo: «Todas las posiciones del fútbol explicadas por un entrenador» en el canal.\n\n(Pizarra: recreación de las ideas, no de jugadas concretas. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #tactica #pivote #futbolbase #entrenador",
+  "tags": [
+    "pivote",
+    "qué hace un pivote",
+    "mediocentro defensivo",
+    "volante de contención",
+    "cinco",
+    "posiciones del fútbol",
+    "fases del juego",
+    "fútbol base",
+    "entrenador",
+    "antesdelos90",
+    "cómo juega un pivote",
+    "el 5",
+    "volante central"
+  ],
+  "sources": [],
+  "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición (encargo A del especialista).",
+  "music": "music/mixkit/738-mixkit.mp3",
+  "error": null,
+  "notes": "11-12: preparado el viernes para el hueco del lunes 14-12, 22:00 (Las posiciones sustituyen al Explicado desde el 10-12). Voz clonada al hacer push."
+}
