@@ -1,0 +1,92 @@
+[
+ {
+  "p": "El lateral, ¿qué hace? Fase a fase.",
+  "score": 0.857,
+  "ok_dur": true,
+  "oido": " el lateral que hace, fase a fase"
+ },
+ {
+  "p": "Juega en la banda, en la línea de defensa. Defiende su lado y también ataca por él.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " juegue en la banda en la línea de defensa, defiende su lado y también ataca por él."
+ },
+ {
+  "p": "Con balón, se abre hacia la banda para que el central tenga un pase. Recibe perfilado, mirando hacia delante y hacia dentro. Si el extremo está libre, se la da.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Con balón se abre hacia la banda para que el central tenga un pase.  Recibe perfilado mirando hacia delante y hacia dentro.  Si el extremo está libre se la da."
+ },
+ {
+  "p": "Si lo presionan contra la banda, juega sencillo: de vuelta al central o por dentro al pivote.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " Si lo presionan contra la banda juega sencillo, de vuelta al central o por dentro al pibote."
+ },
+ {
+  "p": "En ataque, se compensa con su extremo. Si el extremo va por dentro, el lateral sube por fuera y da amplitud. Si el extremo se queda abierto, el lateral apoya por detrás o por dentro.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " En ataque, se compensa con su extremo.  Si el extremo va por dentro, el lateral sube por fuera y da amplitud.  Si el extremo se queda abierto, el lateral apoya por detrás o por dentro."
+ },
+ {
+  "p": "Cuando llega arriba, levanta la cabeza antes de centrar. Y si su equipo ataca por la otra banda, suele quedarse más atrás para dar equilibrio.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Cuando llega arriba, levanta la cabeza antes de centrar.  Y si su equipo ataca por la otra banda, suele quedarse más atrás para dar equilibrio."
+ },
+ {
+  "p": "Al perder el balón, si está cerca, presiona al que recibe. Si no, vuelve corriendo en diagonal hacia su portería, mientras un compañero cubre su hueco.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Al perder el balón si está cerca, presiona al que recibe.  Si no, vuelve corriendo en diagonal hacia su portería mientras un compañero cubre su  hueco."
+ },
+ {
+  "p": "En defensa, frena al extremo rival. Normalmente, se perfila para llevarlo hacia fuera, lejos de la portería. En el uno contra uno no se lanza: espera y entra cuando el balón se separa del pie.",
+  "score": 0.971,
+  "ok_dur": true,
+  "oido": " En defensa, frena al extremo rival.  Normalmente, se perfila para llevarlo hacia afuera, lejos de la portería.  En el uno contra uno no se lanza, espera y entra cuando el balón se separa del pie."
+ },
+ {
+  "p": "Con el balón en la otra banda, se cierra hacia dentro, cerca del central. Y en los centros vigila al que llega por su espalda.",
+  "score": 0.96,
+  "ok_dur": true,
+  "oido": " Con el balón en la otra banda se cierra hacia adentro cerca del central, y en los centros  vigila al que llega por su espalda."
+ },
+ {
+  "p": "Al recuperar, si su extremo va por dentro, sube por fuera para estirar al rival. Si no, da un apoyo seguro al que recupera.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Al recuperar, si su extremo va por dentro, sube por fuera para estirar al rival, si no, da un apoyo seguro al que recupera."
+ },
+ {
+  "p": "¿Qué necesita? Mentalidad: concentración aunque el balón esté lejos, generosidad para correr y carácter para no venirse abajo si lo regatean.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Qué necesita? Mentalidad, concentración, aunque el balón esté lejos, generosidad para  correr y carácter para no venirse abajo si lo regatean."
+ },
+ {
+  "p": "Físico: repetir esfuerzos de área a área, velocidad y cambios de dirección.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " físico, repetir esfuerzos de área a área, velocidad y cambios de dirección."
+ },
+ {
+  "p": "Técnica: centro, pase al pie, control orientado hacia delante y defensa del uno contra uno.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Técnica, centro, pase al pie, control orientado hacia delante y defensa del uno contra uno."
+ },
+ {
+  "p": "Táctica: saber cuándo subir y cuándo quedarse, compensarse con el extremo y mantener la línea con los centrales.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Táctica, saber cuándo subir y cuándo quedarse, compensarse con el extremo y mantener la línea  con los centrales."
+ },
+ {
+  "p": "¿Un lateral es un defensa que ataca o un atacante que defiende?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Un lateral es un defensa que ataca o un atacante que defiende."
+ }
+]
