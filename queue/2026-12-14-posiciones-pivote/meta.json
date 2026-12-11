@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -27,5 +27,6 @@
   "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición (encargo A del especialista).",
   "music": "music/mixkit/738-mixkit.mp3",
   "error": null,
-  "notes": "11-12: preparado el viernes para el hueco del lunes 14-12, 22:00 (Las posiciones sustituyen al Explicado desde el 10-12). Voz clonada al hacer push."
+  "notes": "11-12: preparado el viernes para el hueco del lunes 14-12, 22:00 (Las posiciones sustituyen al Explicado desde el 10-12). Voz clonada al hacer push. 11-12 tarde: a draft antes de subirse. Mismo formato que el central (27 vistas en 16 h) y Miguel dice que el central y el falso 9 «no van bien» y no debían publicarse: no sale nada de esta serie hasta que él apruebe el formato.",
+  "status_before_draft": "awaiting_voice"
 }

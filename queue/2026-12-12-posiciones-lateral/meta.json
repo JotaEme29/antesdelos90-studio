@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "draft",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -25,5 +25,6 @@
   "sources_none": "Sin datos ni nombres propios: solo criterio de entrenador sobre la posición (encargo A del especialista).",
   "music": "music/mixkit/443-mixkit.mp3",
   "error": null,
-  "notes": "11-12: Las posiciones n.º 2 en el hueco del sábado 12-12, 22:00 (el Explicado n.º 3 del Atleti quedó en draft el 10-12). Formato del central (08-12). Sustituye a la guía del lateral del 07-12, que quedó fuera de la numeración."
+  "notes": "11-12: Las posiciones n.º 2 en el hueco del sábado 12-12, 22:00 (el Explicado n.º 3 del Atleti quedó en draft el 10-12). Formato del central (08-12). Sustituye a la guía del lateral del 07-12, que quedó fuera de la numeración. 11-12 tarde: a draft antes de subirse. Mismo formato que el central (27 vistas en 16 h) y Miguel dice que el central y el falso 9 «no van bien» y no debían publicarse: no sale nada de esta serie hasta que él apruebe el formato.",
+  "status_before_draft": "approved"
 }
