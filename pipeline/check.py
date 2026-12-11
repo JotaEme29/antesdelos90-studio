@@ -23,6 +23,8 @@ def main():
             m["replaced_status"] = "borrado" if not st else st.get("privacyStatus") + (" (programado " + st["publishAt"] + ")" if st.get("publishAt") else "")
             print("SUSTITUIDO", slug, m["replaced_video_id"], "·", m["replaced_status"]); save_meta(d, m)
             if st and st.get("publishAt"): print("AVISO", slug, "· el vídeo sustituido sigue programado"); problems += 1
+            elif st and st.get("privacyStatus") == "public":   # salió aunque Miguel lo había frenado: hay que borrarlo o pasarlo a privado
+                print("AVISO", slug, "· el vídeo sustituido está PÚBLICO"); problems += 1
     for slug, d, m in tracked:
         v = info.get(m["video_id"])
         if not v: print("FALLO", slug, "· el vídeo ya no existe en el canal"); m.update(status="failed", error="no encontrado"); problems += 1; save_meta(d, m); continue
