@@ -91,43 +91,101 @@ MV = {
 }
 SHIFT = {"def": -10, "tad": 4, "att": 8, "tda": 0}   # el bloque entero: más atrás en defensa, más arriba en ataque
 
+# Miguel (12-12): «cuando la voz vaya explicando cada fase, que se muestre justo lo que explica». Las fichas se mueven
+# FRASE A FRASE: STEPS[(capítulo, fase)][k] = movimiento de la frase k de esa fase (k = 0 es el de MV).
+# Cada paso: (inicio, final del protagonista, otros jugadores, pase o None[, otros en color]).
+STEPS = {
+ ("gk", "def"): {2: (None, (3, 13), {}, None)},                                             # en los centros, sale decidido
+ ("gk", "att"): {1: (None, (0, 9), {}, ((0, 9), (0, 46)), {"piv"}),                                   # en corto con el pivote
+                 2: (None, (0, 9), {}, ((0, 9), (-26, 76)), {"wl"})},                                # en largo al compañero libre
+ ("cb", "def"): {1: (None, (-9, 25), {"cb2": (9, 25)}, None, {"cb2"})},                     # la pareja mueve la línea
+ ("cb", "att"): {0: ((-9, 30), (-18, 20), {"cb2": (18, 20)}, None),                        # se abre para recibir
+                 1: (None, (-15, 38), {}, None)},                                           # conduce para atraer
+ ("cb", "tda"): {1: (None, (-9, 22), {}, ((-9, 22), (9, 22)), {"cb2"})},                             # si no, asegura el balón
+ ("lb", "def"): {0: ((-27, 22), (-31, 21), {}, None),                                       # orienta al extremo hacia fuera
+                 1: (None, (-18, 20), {}, None),                                            # balón en la otra banda: se cierra
+                 2: (None, (-13, 11), {}, None)},                                           # vigila al que llega por su espalda
+ ("lb", "att"): {0: ((-27, 40), (-31, 74), {"wl": (-13, 76)}, None, {"wl"}),               # extremo por dentro → lateral por fuera
+                 1: (None, (-17, 60), {"wl": (-31, 80)}, None, {"wl"})},                   # extremo abierto → lateral por dentro
+ ("lb", "tad"): {0: ((-31, 62), (-28, 70), {}, None),                                       # si está cerca, presiona
+                 1: (None, (-27, 32), {"piv": (-17, 38)}, None, {"piv"})},                  # si no, vuelve y otro cubre su hueco
+ ("piv", "def"): {1: (None, (-10, 27), {}, None),                                           # hacia el lado del balón
+                  2: (None, (-9, 14), {"cb": (-12, 32)}, None, {"cb"})},                    # si un central sale, ocupa su sitio
+ ("piv", "att"): {0: ((0, 46), (0, 30), {"cb": (-16, 20), "cb2": (16, 20)}, ((-16, 20), (0, 30)), {"cb"}),   # se ofrece delante de los centrales
+                  1: (None, (0, 30), {}, ((0, 30), (26, 76)), {"wr"}),                              # cambia el juego al lado libre
+                  2: (None, (0, 36), {"cb": (-12, 28), "cb2": (12, 28)}, None)},           # se queda detrás vigilando
+ ("il", "def"): {0: ((-14, 39), (-12, 57), {}, None),                                       # presiona al centrocampista de su lado
+                 1: (None, (-20, 40), {}, None)},                                           # cierra el pasillo
+ ("il", "att"): {0: ((-14, 57), (-12, 70), {}, None),                                       # entre líneas
+                 1: (None, (-19, 86), {}, None)},                                           # ataca el espacio lateral-central
+ ("il", "tad"): {0: ((-12, 66), (-12, 73), {}, None),                                       # presiona enseguida
+                 1: (None, (-6, 44), {}, None)},                                            # vuelve a cerrar junto al pivote
+ ("mp", "def"): {0: ((0, 52), (1, 64), {}, None)},
+ ("mp", "att"): {0: ((0, 66), (2, 74), {}, None),                                           # entre líneas
+                 1: (None, (2, 74), {}, ((2, 74), (26, 76)), {"wr"}),                               # pase al extremo
+                 2: (None, (3, 91), {"cf": (0, 70)}, None, {"cf"})},                        # el 9 baja: ataca su hueco
+ ("wr", "att"): {0: ((27, 72), (14, 84), {"rb": (31, 76)}, None, {"rb"}),                  # lateral por fuera, él por dentro
+                 1: (None, (7, 95), {}, None)},                                             # diagonal para disparar
+ ("cf", "att"): {1: (None, (-3, 99), {}, None)},                                            # en el área, se anticipa
+}
+for (cap_, act_), st_ in STEPS.items():
+    if 0 not in st_ and MV.get(cap_, {}).get(act_): st_[0] = MV[cap_][act_]
+for cap_, d_ in MV.items():
+    for act_, mv_ in d_.items(): STEPS.setdefault((cap_, act_), {0: mv_})
+
 def target(cap, act):
     p = dict(BASE)
     if cap == "mp": p["ir"] = (0, 62); p["il"] = (-14, 46); p["piv"] = (-4, 38)
     sh = SHIFT.get(act, 0)
     if sh: p = {n: (x, max(4 if n == "gk" else 8, z + sh) if n != "gk" else z) for n, (x, z) in p.items()}
-    mv = MV.get(cap, {}).get(act)
-    if mv:
-        p[WHO[cap]] = mv[1]; p.update(mv[2])
+    if cap == "end" and act == "comp": p["wl"] = (-13, 74); p["lb"] = (-31, 70)
     return p
-def start_of(cap, act):
-    mv = MV.get(cap, {}).get(act); return mv[0] if mv else None
+# por frase (beat): índice dentro de su fase, su paso (o None) y la posición de todos al final de esa frase
+KIDX, STEP, POS = [], [], []
+for i, b in enumerate(BEATS):
+    k = sum(1 for x in BEATS[:i] if x[2] == b[2] and x[3] == b[3]); KIDX.append(k)
+    st = STEPS.get((b[2], b[3]), {}).get(k); STEP.append(st)
+    p = dict(POS[i - 1]) if k > 0 else target(b[2], b[3])
+    if st:
+        w_ = WHO[b[2]]; p[w_] = st[1]; p.update(st[2])
+    POS.append(p)
+def bidx(t):
+    for i, b in enumerate(BEATS):
+        if b[0] <= t < b[1]: return i
+    return len(BEATS) - 1
+def step_at(t):
+    """último paso con movimiento de la fase actual: (índice de su frase, paso, fin del tramo)."""
+    i = bidx(t); b = BEATS[i]; j = i
+    while j >= 0 and BEATS[j][2] == b[2] and BEATS[j][3] == b[3] and STEP[j] is None: j -= 1
+    if j < 0 or BEATS[j][2] != b[2] or BEATS[j][3] != b[3]: return None
+    e = i + 1
+    while e < len(BEATS) and BEATS[e][2] == b[2] and BEATS[e][3] == b[3] and STEP[e] is None: e += 1
+    return j, STEP[j], BEATS[e - 1][1]
+def step_start(j):
+    st = STEP[j]; w_ = WHO.get(BEATS[j][2])
+    if st[0] is not None and KIDX[j] == 0: return st[0]
+    return POS[j - 1][w_] if j > 0 and KIDX[j] > 0 else (st[0] or st[1])
 def blue_pos(n, t):
-    b = beat(t); cap, act = b[2], b[3]; p1 = target(cap, act)[n]
-    # primera frase de la fase: el protagonista sale de su punto de inicio y llega al final
-    first = next((x for x in BEATS if x[2] == cap and x[3] == act), b)
-    st = start_of(cap, act)
-    if st and n == WHO.get(cap):
-        return lerp2(st, p1, ease((t - first[0] - .3) / 2.2))
-    prev = [x for x in BEATS if x[1] <= first[0] + 1e-6]
-    p0 = target(prev[-1][2], prev[-1][3])[n] if prev else p1
-    return lerp2(p0, p1, ease((t - first[0]) / 1.4))
+    i = bidx(t); b = BEATS[i]; p1 = POS[i][n]; who = WHO.get(b[2])
+    if STEP[i] and n == who:
+        return lerp2(step_start(i), p1, ease((t - b[0] - .3) / 2.2))
+    p0 = POS[i - 1][n] if i > 0 else p1
+    return lerp2(p0, p1, ease((t - b[0]) / 1.4))
 def riv_pos(n, t):
-    b = beat(t); x, z = RIVB[n]
+    b = BEATS[bidx(t)]; x, z = RIVB[n]
     if b[3] in ("def",): z -= 10
     if b[3] in ("att",): z += 4
     return (x, z)
 
 def cam_for(t):
-    b = beat(t); cap, act = b[2], b[3]
+    b = BEATS[bidx(t)]; cap, act = b[2], b[3]
     wide = dict(el=58, d=142, tx=0, tz=52.5, az=90, cy=505)
     if cap in ("intro", "end") or act in ("who", "fun", "exige"): return wide
     n = WHO[cap]; x, z = blue_pos(n, t)
     return dict(el=60, d=108, tx=x * .5, tz=min(76, max(30, z)), az=90, cy=520)
 CAMK = []
-for b in BEATS:
-    first = next(x for x in BEATS if x[2] == b[2] and x[3] == b[3])
-    if first is b:
+for i, b in enumerate(BEATS):
+    if KIDX[i] == 0 or (STEP[i] and b[2] not in ("intro", "end") and b[3] not in ("who", "fun", "exige")):
         CAMK.append((b[0], cam_for(b[0] + .01))); CAMK.append((b[0] + 1.6, cam_for(b[0] + 2.4)))
 CAMK.sort(key=lambda k: k[0])
 
@@ -228,20 +286,24 @@ def scene(t, r=None):
     first = next((x for x in BEATS if x[2] == cap and x[3] == act), b)
     last = [x for x in BEATS if x[2] == cap and x[3] == act][-1]
     ph0, ph1 = first[0], last[1]
-    # ---- un dibujo cada vez: la flecha de la fase (carrera del protagonista o pase)
-    mv = MV.get(cap, {}).get(act)
-    if mv and who:
-        if mv[3]:
-            p, q = mv[3]; C.passline(img, cam, p, q, t, ph0 + .6, .9, YEL, 1.0, 99)
-        elif mv[0] != mv[1]:
-            C.arrow(img, cam, mv[0], mv[1], YEL if act != "tad" else RED, ease((t - ph0 - .3) / 2.0), fade(t, ph0, ph1))
+    # ---- un dibujo cada vez: la flecha de la frase que se está diciendo (carrera del protagonista o pase)
+    sa = step_at(t) if who else None
+    extra = set()
+    if sa:
+        j, st, te = sa; tj = BEATS[j][0]; extra = set(st[4]) if len(st) > 4 else set()
+        if st[3]:
+            p, q = st[3]; C.passline(img, cam, p, q, t, tj + .6, .9, YEL, 1.0, 99)
+        else:
+            s0 = step_start(j)
+            if s0 != st[1]:
+                C.arrow(img, cam, s0, st[1], YEL if act != "tad" else RED, ease((t - tj - .3) / 2.0), fade(t, tj, te))
     if act == "comp":
-        C.arrow(img, cam, BASE["wl"], (-13, 74), YEL, ease((t - b[0] - .2) / 1.2), fade(t, b[0], b[1]))
+        C.arrow(img, cam, (-27, 28), (-31, 70), YEL, ease((t - b[0] - .2) / 1.2), fade(t, b[0], b[1]))
     # ---- jugadores
     if cap in ("intro",) or (cap == "end" and act != "comp"): hl = set(BASE)
     elif cap == "end": hl = {"lb", "wl"}
     elif cap == "cf" and act == "f9": hl = {"cf", "il", "ir"}
-    else: hl = {who}
+    else: hl = {who} | extra
     people = [(n, BLUE, blue_pos(n, t)) for n in BASE] + [(n, RIV, riv_pos(n, t)) for n in RIVB]
     for n, col, (x, z) in sorted(people, key=lambda p: -cam.P(*p[2])[2]):
         on = n in hl
@@ -265,6 +327,21 @@ def scene(t, r=None):
     if t >= END - .2: endcard(img, t - END + .2)
     return finish(img.convert("RGB"))
 
+# Miguel (12-12): «necesita una música que acompañe mejor». El tema anterior (3:19) se acababa a mitad del vídeo (7:45):
+# ahora, base continua con dos temas de Mixkit enlazados (148 → 127 → 148 → 127, fundidos de 4 s) hasta el final.
+BED = ["148-mixkit.mp3", "127-mixkit.mp3"]
+def music_bed(path, total):
+    import subprocess
+    files, dur = [], 0.0
+    while dur < total + 10:
+        f = os.path.join(ROOT, "music", "mixkit", BED[len(files) % len(BED)]); files.append(f)
+        dur += float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f])) - 4
+    ins = sum((["-i", f] for f in files), []); fc, last = "", "[0:a]"
+    for k in range(1, len(files)):
+        fc += f"{last}[{k}:a]acrossfade=d=4:c1=tri:c2=tri[x{k}];"; last = f"[x{k}]"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc.rstrip(";"), "-map", last, "-c:a", "aac", "-b:a", "192k", path], check=True)
+    return path
+
 if __name__ == "__main__":
     out = sys.argv[1]
     if "--sheet" in sys.argv:
@@ -276,6 +353,7 @@ if __name__ == "__main__":
     else:
         sfx = out + ".sfx.wav"
         C.sfx_track(sfx, TOTAL, whooshes=[CAPT[c][0] - .2 for c in CAPS[1:]], hits=[])
-        music = os.environ.get("MUSIC", os.path.join(ROOT, "music", "mixkit", "22-mixkit.mp3"))
-        C.encode(lambda t: scene(t), TOTAL, out, music, sfx, gain=-18 if V.wav else -10, voice=V.wav)
+        music = os.environ.get("MUSIC") or music_bed(out + ".music.m4a", TOTAL + 2)
+        C.encode(lambda t: scene(t), TOTAL, out, music, sfx, gain=-15 if V.wav else -10, voice=V.wav)
+        os.path.exists(out + ".music.m4a") and os.remove(out + ".music.m4a")
         os.path.exists(sfx) and os.remove(sfx)

@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "approved",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -25,10 +25,12 @@
     "táctica fútbol",
     "antesdelos90"
   ],
-  "music": "music/mixkit/22-mixkit.mp3",
+  "music": "music/mixkit/148-mixkit.mp3",
   "error": null,
-  "notes": "Primer vídeo largo (horizontal 16:9, FORMATO=16:9). Adelantado por Miguel al sábado 12-12, 20:00 Madrid. Rehecho el 09-12 por función y fases (Miguel: «muy básico… no pongas ejercicios»). Voz clonada con la referencia y el sonido nuevos.",
+  "notes": "Primer vídeo largo (horizontal 16:9, FORMATO=16:9). Adelantado por Miguel al sábado 12-12, 20:00 Madrid. Rehecho el 09-12 por función y fases (Miguel: «muy básico… no pongas ejercicios»). Voz clonada con la referencia y el sonido nuevos. 12-12 (Miguel: «necesita una música que acompañe mejor» y que la pizarra muestre justo lo que dice la voz): rehecho el mismo día. Las fichas se mueven frase a frase (p. ej. el lateral por fuera y luego por dentro cuando el extremo se abre) y música continua 148 → 127 enlazada (la de antes, 3:19, se acababa a mitad). Se vuelve a subir para las 20:00; el subido antes (replaced_video_id) lo borra o pasa a privado Miguel en YouTube Studio en cuanto el nuevo esté programado.",
   "sources_none": "Sin datos ni nombres de jugadores: explicación de entrenador por función y fases (contenido del especialista en fútbol del canal, revisado).",
-  "video_id": "p8pdvz4O4xY",
-  "uploaded_at": "2026-12-11T15:06:22+00:00"
+  "replaced_video_id": "p8pdvz4O4xY",
+  "music_extra": [
+    "music/mixkit/127-mixkit.mp3"
+  ]
 }
