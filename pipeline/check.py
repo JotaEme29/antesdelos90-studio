@@ -39,5 +39,6 @@ def main():
             print("AVISO", slug, "· la hora de publicación ya pasó y sigue", priv); problems += 1
         else: print("OK   ", slug, "·", up, "· programado", m["publish_at"])
         save_meta(d, m)
+    print(f"Resumen: {len(tracked)} vigilados, {len(old)} sustituidos, {problems} con problemas")
     sys.exit(1 if problems else 0)
 if __name__ == "__main__": main()
