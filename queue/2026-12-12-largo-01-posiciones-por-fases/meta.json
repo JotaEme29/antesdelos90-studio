@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -34,5 +34,6 @@
     "music/mixkit/127-mixkit.mp3"
   ],
   "video_id": "JRTeiMNQkEo",
-  "uploaded_at": "2026-12-12T17:16:06+00:00"
+  "uploaded_at": "2026-12-12T17:16:06+00:00",
+  "published_at": "2026-12-12T22:04:28+00:00"
 }
