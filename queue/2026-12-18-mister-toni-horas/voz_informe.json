@@ -1,0 +1,50 @@
+[
+ {
+  "p": "¿Cuántas horas trabaja el entrenador de tu hijo? Muchos padres creen que son dos entrenamientos y un partido.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Cuántas horas trabaja el entrenador de tu hijo?  Muchos padres creen que son dos entrenamientos y un partido."
+ },
+ {
+  "p": "Martes, doce menos veinte de la noche. Toni sigue delante de la pantalla. Prepara la sesión del miércoles: tres tareas, quién va con quién, dónde va cada cono.",
+  "score": 0.929,
+  "ok_dur": true,
+  "oido": " Martes, 12 menos 20 de la noche.  Toni sigue delante de la pantalla.  Prepara la sesión del miércoles.  Tres tareas, quién va con quién, dónde va cada cono."
+ },
+ {
+  "p": "Miércoles. Llega antes que nadie. Charla de cinco minutos. Después apunta quién faltó y por qué.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " miércoles. Llega antes que nadie. Charla de cinco minutos. Después apunta quién faltó y por qué."
+ },
+ {
+  "p": "Viernes por la noche. Hace la convocatoria. Le cuesta más que cualquier sesión: alguno se queda fuera.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " viernes por la noche. Hace la convocatoria, le cuesta más que cualquier sesión, alguno  se queda fuera."
+ },
+ {
+  "p": "Sábado. Una hora antes, monta el campo. Habla con el jugador que hoy no juega. Luego, el partido.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Sábado, una hora antes monta el campo, habla con el jugador que hoy no juega.  Luego el partido."
+ },
+ {
+  "p": "Domingo. Le escribe un padre: ¿por qué mi hijo no fue titular?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Domingo. Le escribe un padre. ¿Por qué mi hijo no fue titular?"
+ },
+ {
+  "p": "Lo que ves es el entrenamiento y el partido. Lo que no ves es todo lo que pasa antes de los noventa.",
+  "score": 0.955,
+  "ok_dur": true,
+  "oido": " Lo que ves es el entrenamiento y el partido.  Lo que no ves es todo lo que pasa antes de los 90."
+ },
+ {
+  "p": "¿Cuántas horas crees tú que le dedica el entrenador de tu hijo?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Cuántas horas crees tú que le dedica el entrenador de tu hijo?"
+ }
+]
