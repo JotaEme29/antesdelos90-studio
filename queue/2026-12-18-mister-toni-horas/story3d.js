@@ -132,7 +132,7 @@
   }
 
   window.renderAt = function (t) {
-    const T = S.T; hideAll(); const ph = t * 11;
+    const T = S.T; hideAll(); const ph = t * 11; S.follow = null;
     const scr = S.office.userData.scr, tex = S.office.userData.tex;
     if (t < T.MAR) { light('day'); training(t, ph, 8); }
     else if (t < T.MIE) { light('room'); scr.material.map = tex.sesion; atDesk(t, { look: Math.sin(t * .8) * .1 }); }
@@ -140,11 +140,11 @@
       light('dusk');
       const C = [[-14, -2], [-6, -2], [-14, 8], [-6, 8], [-10, -6], [-10, 12]];
       if (t < T.CHARLA) {                                                 // llega el primero y pone los conos
-        const k = Math.floor(clamp((t - T.MIE) / Math.max(.5, T.CHARLA - T.MIE)) * 6.99);
+        const k = Math.min(5, Math.floor(clamp((t - T.MIE) / Math.max(.5, T.CHARLA - T.MIE)) * 6.99));
         C.forEach((p, i) => { if (i <= k) place(S.cones[i], p[0], p[1]); });
         const nxt = C[Math.min(5, k + 1)]; const cur = C[k];
         const u = ((t - T.MIE) / Math.max(.5, T.CHARLA - T.MIE) * 6.99) % 1; const p = [lerp(cur[0], nxt[0], ease(u)) + .8, lerp(cur[1], nxt[1], ease(u))];
-        place(S.toni, p[0], p[1]); face(S.toni, cur, nxt); pose(S.toni, { walk: .6, phase: ph * .6, mood: .4 });
+        place(S.toni, p[0], p[1]); face(S.toni, cur, nxt); S.follow = p; pose(S.toni, { walk: .6, phase: ph * .6, mood: .4 });
         if (S.toni.userData.clip) S.toni.userData.clip.visible = false;
       } else if (t < T.APUNTA) {                                          // charla: los jugadores en semicírculo
         C.forEach((p, i) => place(S.cones[i], p[0], p[1]));
@@ -167,11 +167,11 @@
       light('day'); S.bench.visible = true;
       if (t < T.HABLA) {                                                  // monta el campo: conos, balones, nadie más
         const C = [[-26, 0], [-26, 8], [-18, 0], [-18, 8], [-22, -4], [-22, 12]];
-        const k = Math.floor(clamp((t - T.SAB) / Math.max(.5, T.HABLA - T.SAB)) * 6.99);
+        const k = Math.min(5, Math.floor(clamp((t - T.SAB) / Math.max(.5, T.HABLA - T.SAB)) * 6.99));
         C.forEach((p, i) => { if (i <= k) place(S.cones[i], p[0], p[1]); });
         const cur = C[k], nxt = C[Math.min(5, k + 1)]; const u = ((t - T.SAB) / Math.max(.5, T.HABLA - T.SAB) * 6.99) % 1;
         const p = [lerp(cur[0], nxt[0], ease(u)) + .8, lerp(cur[1], nxt[1], ease(u))];
-        place(S.toni, p[0], p[1]); face(S.toni, cur, nxt); pose(S.toni, { walk: .6, phase: ph * .6, mood: .4 });
+        place(S.toni, p[0], p[1]); face(S.toni, cur, nxt); S.follow = p; pose(S.toni, { walk: .6, phase: ph * .6, mood: .4 });
         if (S.toni.userData.clip) S.toni.userData.clip.visible = false;
         place(S.ball, -24, 4);
       } else if (t < T.PARTIDO) {                                         // con el que hoy no juega, en el banquillo
@@ -192,6 +192,7 @@
     if (scr.material.map) scr.material.needsUpdate = true;
     S.ball.position.y = Math.max(S.ball.position.y, .11);
     camAt(S.cam, S.keys, t);
+    if (S.follow) { const f = S.follow; S.cam.position.set(f[0] + 4.5, 2.4, f[1] + 6.5); S.cam.lookAt(f[0] - .8, .9, f[1] - 1); if (S.cam.fov !== 44) { S.cam.fov = 44; S.cam.updateProjectionMatrix(); } }   // sigue a Toni mientras pone los conos
     S.r.render(S.scene, S.cam);
   };
 })();
