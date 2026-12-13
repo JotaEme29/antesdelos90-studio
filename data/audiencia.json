@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:04:39+00:00",
+  "updated": "2026-12-13T04:53:25+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -220,14 +220,14 @@
     },
     {
       "deviceType": "DESKTOP",
-      "views": 518,
+      "views": 514,
       "estimatedMinutesWatched": 204
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 12425,
+      "views": 12421,
       "estimatedMinutesWatched": 3167,
       "averageViewPercentage": 58.62
     },
@@ -241,14 +241,14 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 10923,
-      "estimatedMinutesWatched": 2564,
+      "views": 10911,
+      "estimatedMinutesWatched": 2559,
       "averageViewDuration": 26
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1117,
-      "estimatedMinutesWatched": 428,
+      "views": 1125,
+      "estimatedMinutesWatched": 432,
       "averageViewDuration": 46
     },
     {
