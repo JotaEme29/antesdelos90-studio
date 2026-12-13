@@ -1,0 +1,50 @@
+[
+ {
+  "p": "¿El entrenador tiene algo contra ti? Eso piensa Dani, catorce años. Tres partidos seguidos de suplente.",
+  "score": 0.848,
+  "ok_dur": true,
+  "oido": " ¿El entrenador tiene algo contra ti?  Eso piensa Dani, 14 años.  Tres partidos seguidos de su plente."
+ },
+ {
+  "p": "En casa lo dice claro: el entrenador no me quiere.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " En casa lo dice claro, el entrenador no me quiere."
+ },
+ {
+  "p": "El martes, Toni lo llama antes de entrenar. No le habla del partido. Le pregunta: ¿qué crees que te falta?",
+  "score": 0.95,
+  "ok_dur": true,
+  "oido": " El martes Tony lo llama antes de entrenar. No le habla del partido. Le pregunta, ¿qué  crees que te falta?"
+ },
+ {
+  "p": "Dani no sabe qué decir. Toni sí: cuando pierdes el balón, te quedas mirando.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Dani no sabe qué decir. Toni sí, cuando pierdes el balón te quedas mirando."
+ },
+ {
+  "p": "Esa semana, en cada ejercicio, Dani pierde balones. Pero ya no se para. Presiona en cuanto lo pierde.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Esa semana, en cada ejercicio, Dani pierde balones, pero ya no se para.  Presiona en cuanto lo pierde."
+ },
+ {
+  "p": "Sábado, minuto sesenta. Dani entra. Pierde un balón… y es el primero en ir a recuperarlo.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Sábado minuto sesenta, Dani entra, pierde un balón y es el primero en ir a recuperarlo."
+ },
+ {
+  "p": "Toni no tenía nada contra él. Pero tenía que habérselo dicho antes. Un jugador que sabe qué mejorar, mejora.",
+  "score": 0.923,
+  "ok_dur": true,
+  "oido": " Toni no tenía nada contra él, pero tenía que haberse lo dicho antes, un jugador que  sabe qué mejorar mejora."
+ },
+ {
+  "p": "Si un jugador no juega, ¿quién tiene que hablar primero: el entrenador o el jugador?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Si un jugador no juega, ¿quién tiene que hablar primero, el entrenador o el jugador?"
+ }
+]
