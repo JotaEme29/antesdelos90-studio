@@ -1562,3 +1562,35 @@ def drill_header(b, t, t0, t1, kicker, title, chip="Propuesta de entrenador", to
     f = font(24, "Bold"); cw = d.textlength(chip, font=f); cy = (top + 118) * SS
     d.rounded_rectangle((W2 / 2 - cw / 2 - 20 * SS, cy - 19 * SS, W2 / 2 + cw / 2 + 20 * SS, cy + 19 * SS), radius=19 * SS, fill=(*YEL, int(235 * k)))
     d.text((W2 / 2, cy), chip, font=f, fill=(*NAVY, int(255 * k)), anchor="mm")
+
+
+# ------------------------------------------------------------------ mejora visual (semana 14–20 dic): relato de la semana
+def checklist(b, t, items, title=None, x=70, y=330, step=96):
+    """lista que se va llenando (lo que «no se ve»): items = [(t_entra, texto)], cada uno con su casilla marcada.
+    Una línea por cosa, se acumulan; la última que entra, en amarillo. Sirve para resumir una historia de varios días."""
+    vis = [(t0, s) for t0, s in items if t >= t0]
+    if not vis and not title: return
+    d = ImageDraw.Draw(b, "RGBA"); f = font(50, "Black"); X = x * SS
+    if title:
+        d.text((X, y * SS), title, font=font(64, "Black"), fill=(240, 56, 56, 255), anchor="lm", stroke_width=int(6 * SS), stroke_fill=(0, 0, 0, 255))
+    for i, (t0, s) in enumerate(vis):
+        u = ease((t - t0) / .25); Y = (y + (i + (1.15 if title else 0)) * step) * SS; xo = (1 - u) * -40 * SS
+        last = i == len(vis) - 1; col = YEL if last else WHT; A = int(255 * u)
+        bx = X + xo; d.rounded_rectangle((bx, Y - 30 * SS, bx + 60 * SS, Y + 30 * SS), radius=10 * SS, fill=(14, 16, 20, int(225 * u)), outline=(*YEL, A), width=int(4 * SS))
+        d.line([(bx + 14 * SS, Y), (bx + 26 * SS, Y + 13 * SS), (bx + 47 * SS, Y - 14 * SS)], fill=(*YEL, A), width=int(7 * SS))
+        d.text((bx + 84 * SS, Y), s.upper(), font=f, fill=(*col, A), anchor="lm", stroke_width=int(6 * SS), stroke_fill=(0, 0, 0, A))
+
+def phonemsg(b, t, t0, t1, who, txt, y=620):
+    """burbuja de mensaje de móvil (quién lo manda arriba, el texto en la burbuja), centrada; entra deslizando."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); u = back(min(1, (t - t0) / .35)); a = 1 - ease((t - t1 + .25) / .25); A = int(255 * a)
+    f, fw = font(52, "Bold"), font(32, "Black"); lines, cur = [], ""
+    for w in txt.split():
+        if d.textlength((cur + " " + w).strip(), font=f) > 760 * SS: lines.append(cur); cur = w
+        else: cur = (cur + " " + w).strip()
+    lines.append(cur); lh = 66 * SS; bw = max(d.textlength(l, font=f) for l in lines) + 70 * SS; bh = lh * len(lines) + 50 * SS
+    X = 110 * SS; Y = y * SS + (1 - u) * 60 * SS
+    d.text((X + 10 * SS, Y - 34 * SS), who.upper(), font=fw, fill=(*YEL, A), anchor="lm", stroke_width=int(4 * SS), stroke_fill=(0, 0, 0, A))
+    d.rounded_rectangle((X, Y, X + bw, Y + bh), radius=34 * SS, fill=(250, 250, 250, int(240 * a)))
+    d.polygon([(X + 8 * SS, Y + bh - 30 * SS), (X - 22 * SS, Y + bh + 8 * SS), (X + 44 * SS, Y + bh - 6 * SS)], fill=(250, 250, 250, int(240 * a)))
+    for i, l in enumerate(lines): d.text((X + 35 * SS, Y + 25 * SS + lh * (i + .5)), l, font=f, fill=(20, 22, 26, A), anchor="lm")

@@ -1,0 +1,28 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 4,
+  "publish_at": "2026-12-18T22:00:00+01:00",
+  "title": "¿Cuántas horas trabaja un entrenador de fútbol base? · Míster Toni #shorts",
+  "hook": "¿Cuántas horas trabaja el entrenador de tu hijo?",
+  "description": "Míster Toni: la semana que no se ve.\n\nMuchos padres creen que el entrenador trabaja lo que dura el entrenamiento y el partido. La semana de Toni: el martes, a las 23:40, prepara la sesión (tareas, quién va con quién, dónde va cada cono). El miércoles llega antes que nadie, da la charla y apunta quién faltó y por qué. El viernes por la noche hace la convocatoria: alguno se queda fuera. El sábado monta el campo una hora antes y habla con el jugador que no juega. El domingo, el mensaje de un padre: «¿por qué mi hijo no fue titular?».\n\nLo que ves es el entrenamiento y el partido. Lo que no ves es todo lo que pasa antes de los 90.\n\n¿Cuántas horas crees que le dedica el entrenador de tu hijo? Te leo en comentarios.\n\nEl sábado, en el vídeo largo: una guía nueva, explicada por un entrenador.\n\n(Toni es un personaje inventado. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #padres #futbol",
+  "tags": [
+    "fútbol base",
+    "entrenador de fútbol",
+    "horas de un entrenador",
+    "preparar una sesión",
+    "padres en el fútbol",
+    "Míster Toni",
+    "antesdelos90"
+  ],
+  "sources_none": "Historia sin datos: Toni es un personaje inventado; la semana del entrenador sale de la experiencia de Miguel (idea que Miguel trajo el 13-12).",
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: Toni es un personaje inventado."
+  ],
+  "music": "music/mixkit/135-mixkit.mp3",
+  "error": null,
+  "notes": "Míster Toni n.º 4 (3D, voz clonada). Idea de Miguel (13-12, a partir de un post sobre las horas que trabaja un entrenador; no se usa ni la foto ni el texto). TikTok: hoy 13-12 (vídeo renderizado aquí y enviado a Miguel). YouTube: vie 18-12, 22:00 (primer hueco de Míster Toni)."
+}
