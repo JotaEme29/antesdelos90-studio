@@ -1,0 +1,18 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 5,
+  "publish_at": "2026-12-15T22:00:00+01:00",
+  "title": "¿El entrenador tiene algo contra ti? · Míster Toni #shorts",
+  "hook": "¿El entrenador tiene algo contra ti?",
+  "description": "Míster Toni: el suplente que no sabía qué le faltaba.\n\nDani, 14 años, lleva tres partidos de suplente. En casa lo dice claro: «el entrenador no me quiere». El martes, Toni lo llama antes de entrenar y no le habla del partido: le pregunta qué cree que le falta. Dani no lo sabe. Toni sí: cuando pierde el balón, se queda mirando. Esa semana, Dani pierde balones… pero presiona en cuanto lo pierde. El sábado entra en el minuto 60 y es el primero en ir a recuperarlo.\n\nToni no tenía nada contra él. Pero tenía que habérselo dicho antes. Un jugador que sabe qué mejorar, mejora.\n\nSi un jugador no juega, ¿quién tiene que hablar primero: el entrenador o el jugador? Te leo en comentarios.\n\n(Toni y Dani son personajes inventados. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #jugador #futbol",
+  "tags": ["fútbol base", "suplente", "entrenador de fútbol", "reacción tras pérdida", "jugadores", "Míster Toni", "antesdelos90"],
+  "sources_none": "Historia sin datos: Toni y Dani son personajes inventados (línea editorial 23-11: «el chico que piensa que el entrenador tiene algo personal con él»).",
+  "sources": ["Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: personajes inventados."],
+  "music": "music/mixkit/282-mixkit.mp3",
+  "error": null,
+  "notes": "Míster Toni n.º 5 (3D, voz clonada). Primer Toni diario (Miguel, 13-12: «al menos 1 vídeo diario»). Mar 15-12, 22:00."
+}

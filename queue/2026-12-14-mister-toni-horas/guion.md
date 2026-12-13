@@ -12,5 +12,5 @@ Lo que ves es el entrenamiento y el partido. Lo que no ves es todo lo que pasa a
 ---
 Idea de Miguel (13-12), a partir de un post sobre las horas que trabaja un entrenador (no se usa ni su foto ni su texto). Enseñanza para padres (guía: «el proceso de ser parte de un equipo»). Sin datos: personaje inventado.
 Especialista (encargo B): «chaval» → «jugador», «portátil» → «pantalla» (español neutro); viernes: la convocatoria en vez de cortar vídeos del rival (más real en fútbol base); «noventa minutos» → «el partido» (los cadetes juegan 80').
-TikTok: hoy 13-12 (vídeo renderizado aquí). YouTube: vie 18-12, 22:00.
+TikTok: hoy 13-12 (vídeo renderizado aquí). YouTube: lun 14-12, 22:00 (adelantado, Miguel 13-12).
 Mejora visual de la semana (motor): `C.checklist` (lista «lo que no ves» que se va llenando) y `C.phonemsg` (burbuja de mensaje).

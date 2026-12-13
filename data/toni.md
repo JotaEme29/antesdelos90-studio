@@ -1,0 +1,22 @@
+# Míster Toni · temas (1 al día desde el 13-12, Miguel)
+
+Historias del día a día en 3D (entrenador, jugadores, entrenamientos, partidos, padres), voz clonada, ~45–55 s.
+Cada una: gancho con pregunta que divide, un problema real, qué hace Toni, la enseñanza (para entrenadores, jugadores o padres) y pregunta final de bando. Personajes inventados, sin datos.
+Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no se repita la enseñanza dos días seguidos.
+
+## Hechos
+- n.º 1 · Once conos: ganó 25-0 entre semana y perdió 0-5 (2026-12-02)
+- n.º 2 · Cada nivel de entrenador (2026-12-04)
+- n.º 3 · El padre que entrena desde la grada (2026-12-09)
+- n.º 4 · ¿Cuántas horas trabaja el entrenador de tu hijo? (lun 14-12)
+- n.º 5 · ¿El entrenador tiene algo contra ti? — el suplente que pregunta qué le falta (mar 15-12)
+
+## Próximos (en orden; se pueden cambiar si Miguel trae una idea)
+- La convocatoria: siete fuera cada semana y cómo se lo dice Toni (padres y jugadores)
+- La charla del descanso: perdiendo 0-2, ¿gritar o una sola idea? (entrenadores)
+- El crack que no pasa el balón (jugadores y entrenadores)
+- El primer día del nuevo en el equipo (jugadores, grupo)
+- El padre que pide explicaciones después del partido, en el aparcamiento (padres)
+- El capitán: ¿el mejor o el que tira del grupo? (entrenadores)
+- El chico que se lesiona y deja de venir: el equipo también es él (grupo)
+- El árbitro de 16 años y la grada (padres)
