@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:53:25+00:00",
+  "updated": "2026-12-13T22:13:05+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -205,35 +205,35 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 8973,
-      "estimatedMinutesWatched": 1679
+      "views": 9012,
+      "estimatedMinutesWatched": 1694
     },
     {
       "deviceType": "TV",
-      "views": 2187,
-      "estimatedMinutesWatched": 1160
+      "views": 2203,
+      "estimatedMinutesWatched": 1167
     },
     {
       "deviceType": "TABLET",
-      "views": 789,
+      "views": 790,
       "estimatedMinutesWatched": 135
     },
     {
       "deviceType": "DESKTOP",
-      "views": 514,
+      "views": 516,
       "estimatedMinutesWatched": 204
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 12421,
-      "estimatedMinutesWatched": 3167,
-      "averageViewPercentage": 58.62
+      "views": 12477,
+      "estimatedMinutesWatched": 3188,
+      "averageViewPercentage": 58.58
     },
     {
       "subscribedStatus": "SUBSCRIBED",
-      "views": 53,
+      "views": 55,
       "estimatedMinutesWatched": 16,
       "averageViewPercentage": 61.23
     }
@@ -241,27 +241,27 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 10911,
-      "estimatedMinutesWatched": 2559,
+      "views": 10938,
+      "estimatedMinutesWatched": 2567,
       "averageViewDuration": 26
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1125,
-      "estimatedMinutesWatched": 432,
+      "views": 1145,
+      "estimatedMinutesWatched": 440,
       "averageViewDuration": 46
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 252,
-      "estimatedMinutesWatched": 97,
+      "views": 260,
+      "estimatedMinutesWatched": 98,
       "averageViewDuration": 56
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 92,
+      "views": 94,
       "estimatedMinutesWatched": 48,
-      "averageViewDuration": 43
+      "averageViewDuration": 42
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -277,9 +277,9 @@
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
-      "views": 4,
-      "estimatedMinutesWatched": 6,
-      "averageViewDuration": 104
+      "views": 5,
+      "estimatedMinutesWatched": 10,
+      "averageViewDuration": 126
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -302,8 +302,8 @@
     },
     {
       "insightTrafficSourceDetail": "4 2 3 1",
-      "views": 10,
-      "estimatedMinutesWatched": 6
+      "views": 11,
+      "estimatedMinutesWatched": 7
     },
     {
       "insightTrafficSourceDetail": "celta bournemouth",
@@ -436,6 +436,10 @@
     },
     {
       "insightTrafficSourceDetail": "X45nqYLukwY",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "nBMdA0-gDqk",
       "views": 1
     }
   ],
@@ -698,13 +702,19 @@
     },
     {
       "day": "2026-12-09",
-      "views": 1528,
+      "views": 1524,
       "subscribersGained": 0,
       "subscribersLost": 0
     },
     {
       "day": "2026-12-10",
       "views": 274,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-11",
+      "views": 58,
       "subscribersGained": 1,
       "subscribersLost": 0
     }
@@ -714,18 +724,18 @@
       "creatorContentType": "creatorContentTypeUnspecified",
       "views": 0,
       "estimatedMinutesWatched": 0,
-      "subscribersGained": 1
+      "subscribersGained": 2
     },
     {
       "creatorContentType": "shorts",
-      "views": 12434,
-      "estimatedMinutesWatched": 3149,
+      "views": 12491,
+      "estimatedMinutesWatched": 3167,
       "subscribersGained": 20
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 44,
-      "estimatedMinutesWatched": 34,
+      "views": 45,
+      "estimatedMinutesWatched": 38,
       "subscribersGained": 0
     }
   ],
