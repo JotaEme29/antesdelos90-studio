@@ -1,0 +1,35 @@
+{
+  "status": "draft",
+  "voice_preview": true,
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 1,
+  "publish_at": "2026-12-17T22:00:00+01:00",
+  "title": "El central, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 1 #shorts",
+  "hook": "El central, ¿qué hace?",
+  "description": "Las posiciones, episodio 1: el central.\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. Tres tipos de central (el que sale a anticipar, el que saca el balón jugando y el líder que gana por arriba) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Qué central quieres en tu equipo: el que saca el balón jugando o el que nunca pierde un duelo? Te leo en comentarios.\n\nEpisodio 2: el lateral.\n\n(Leo, el 4, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #central #posiciones #tactica #entrenador",
+  "tags": [
+    "central",
+    "defensa central",
+    "posiciones del fútbol",
+    "qué hace un central",
+    "táctica",
+    "fútbol base",
+    "Las posiciones",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://futdados.com/arg/cuti-romero-vs-lisandro-martinez-comparacion/",
+    "https://www.elgoldigital.com/futbol/atletico-de-madrid/cuti-romero-fichaje-analisis-tactico-2/",
+    "https://www.flashscore.com.mx/noticias/futbol-mundial-cubarsi-director-de-juego-disfrazado-central-belgica/hxtWpMUj/",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/129400/pau-cubarsi",
+    "https://global.espn.com/football/story/_/id/45465679/why-liverpool-van-dijk-best-center-back-mens-soccer",
+    "https://espndeportes.espn.com/futbol/mundial/nota/_/id/16668396/mundial-2026-van-dijk-lider-dignifico-paises-bajos",
+    "https://nos.nl/artikel/2512388-momentenlezer-van-dijk-is-weer-wereldtop-het-is-eerst-virgil-en-dan-de-rest"
+  ],
+  "music": "music/mixkit/184-mixkit.mp3",
+  "error": null,
+  "notes": "PILOTO del formato nuevo de Las posiciones (Miguel, 14-12: más dinámico y llamativo, en serie como Míster Toni, adaptando lo que funciona en inglés). En draft con voice_preview: el workflow genera la voz para que Miguel lo vea; no se publica hasta que Miguel lo apruebe (entonces: status awaiting_voice→approved y su hueco)."
+}

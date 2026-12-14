@@ -50,7 +50,8 @@ def pending():
         mp = os.path.join(d, "meta.json")
         if not os.path.isfile(mp): continue
         m = json.load(open(mp))
-        if m.get("voice_mode") == "clone" and m.get("status") == "awaiting_voice" and os.path.isfile(os.path.join(d, "voz.txt")) and not find_voice(d):
+        # "voice_preview": true → piloto en draft: se genera la voz para que Miguel lo vea, pero Publicar no lo toca (draft)
+        if m.get("voice_mode") == "clone" and (m.get("status") == "awaiting_voice" or (m.get("status") == "draft" and m.get("voice_preview"))) and os.path.isfile(os.path.join(d, "voz.txt")) and not find_voice(d):
             yield d
 
 def synth(dirs):
@@ -92,6 +93,11 @@ def synth(dirs):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", POLISH, "-ar", "48000", os.path.join(d, "voz.wav")], check=True)
         os.remove(raw)
         json.dump(report, open(os.path.join(d, "voz_informe.json"), "w"), ensure_ascii=False, indent=1)
+        try:                                                       # marcas por palabra de la voz final: así se puede montar fuera del workflow (words.json manual de engine/voice.py)
+            segs, _ = asr.transcribe(os.path.join(d, "voz.wav"), language="es", word_timestamps=True, vad_filter=True, beam_size=5)
+            ws = [{"w": w.word.strip(), "s": round(w.start, 3), "e": round(w.end, 3)} for sg in segs for w in (sg.words or []) if w.word.strip()]
+            json.dump(ws, open(os.path.join(d, "words.json"), "w"), ensure_ascii=False, indent=1)
+        except Exception as e: print("words.json no disponible:", e)
         low = [r for r in report if r["score"] < .85]
         print("OK", d, "· párrafos dudosos:", len(low))
 

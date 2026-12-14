@@ -1349,10 +1349,13 @@ def caption_chunks(b, t, words, keys=(), y=1300, size=78, maxw=3):
     MAYÚSCULAS, gruesas, con contorno; la palabra clave en amarillo. words = [(t0, t1, palabra)] (tiempos de la voz).
     Corta en la puntuación para que cada trozo tenga sentido."""
     if not words: return
+    from render_spec import norm as _n
+    WEAK = {"el", "la", "los", "las", "al", "del", "de", "a", "en", "y", "o", "un", "una", "su", "sus", "que", "se", "lo", "con", "por", "para", "entre", "mira"}
     chunks, cur = [], []
     for w in words:
         cur.append(w)
-        if len(cur) >= maxw or w[2][-1:] in ".,:;?!":
+        weak = _n(w[2]) in WEAK and len(cur) < maxw + 2                 # no cortar detrás de un artículo o preposición
+        if (len(cur) >= maxw and not weak) or w[2][-1:] in ".,:;?!":
             chunks.append(cur); cur = []
     if cur: chunks.append(cur)
     cc = None
@@ -1594,3 +1597,105 @@ def phonemsg(b, t, t0, t1, who, txt, y=620):
     d.rounded_rectangle((X, Y, X + bw, Y + bh), radius=34 * SS, fill=(250, 250, 250, int(240 * a)))
     d.polygon([(X + 8 * SS, Y + bh - 30 * SS), (X - 22 * SS, Y + bh + 8 * SS), (X + 44 * SS, Y + bh - 6 * SS)], fill=(250, 250, 250, int(240 * a)))
     for i, l in enumerate(lines): d.text((X + 35 * SS, Y + 25 * SS + lh * (i + .5)), l, font=f, fill=(20, 22, 26, A), anchor="lm")
+
+
+# ------------------------------------------------------------------ serie «Las posiciones» en 3D (v3.17, 14-12-2026)
+# Mejora visual de la semana: rótulos de serie episódica (como los «explained in 60 seconds» que funcionan en inglés):
+# marca del episodio, barra de 5 momentos que se va completando, giro «crees que / en realidad», tarjetas de tipos
+# con un jugador y la carta del puesto (estilo carta de videojuego, sin números inventados).
+def epbadge(b, t, t0, t1, series, ep, x=70, y=250):
+    """marca fija de la serie arriba a la izquierda: «LAS POSICIONES» + chip «EP. 1»."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); a = ease((t - t0) / .3) * (1 - ease((t - t1 + .2) / .2)); A = int(255 * a)
+    f, fe = font(34, "Black"), font(34, "Black"); X, Y = x * SS, y * SS
+    tw = d.textlength(series, font=f)
+    d.text((X, Y), series, font=f, fill=(*WHT, A), anchor="lm", stroke_width=int(5 * SS), stroke_fill=(0, 0, 0, A))
+    ew = d.textlength(ep, font=fe) + 30 * SS; ex = X + tw + 18 * SS
+    d.rounded_rectangle((ex, Y - 26 * SS, ex + ew, Y + 26 * SS), radius=12 * SS, fill=(*YEL, A))
+    d.text((ex + ew / 2, Y), ep, font=fe, fill=(*NAVY, A), anchor="mm")
+
+def phasebar(b, t, steps, t_end, y=345, x0=90, x1=900):
+    """los 5 momentos del partido: círculos numerados unidos por una línea; el actual, grande y amarillo, con su
+    nombre debajo; los ya vistos, con un tic. steps = [(t_entra, 'CON BALÓN'), ...]; desaparece en t_end."""
+    if t < steps[0][0] or t >= t_end: return
+    d = ImageDraw.Draw(b, "RGBA"); a = ease((t - steps[0][0]) / .3) * (1 - ease((t - t_end + .25) / .25)); A = int(255 * a)
+    n = len(steps); cur = max(i for i, (s, _) in enumerate(steps) if t >= s)
+    xs = [(x0 + (x1 - x0) * i / (n - 1)) * SS for i in range(n)]; Y = y * SS
+    d.line([(xs[0], Y), (xs[-1], Y)], fill=(255, 255, 255, int(110 * a)), width=int(6 * SS))
+    d.line([(xs[0], Y), (xs[cur], Y)], fill=(*YEL, A), width=int(8 * SS))
+    for i, X in enumerate(xs):
+        if i == cur:
+            k = back(min(1, (t - steps[i][0]) / .3)); r = (34 + 8 * k) * SS
+            d.ellipse((X - r, Y - r, X + r, Y + r), fill=(*YEL, A), outline=(0, 0, 0, A), width=int(4 * SS))
+            d.text((X, Y), str(i + 1), font=font(44, "Black"), fill=(*NAVY, A), anchor="mm")
+        else:
+            r = 24 * SS; done = i < cur
+            d.ellipse((X - r, Y - r, X + r, Y + r), fill=((*YEL, int(200 * a)) if done else (14, 16, 20, int(220 * a))), outline=(*WHT, int(180 * a)), width=int(3 * SS))
+            if done: d.line([(X - 11 * SS, Y), (X - 3 * SS, Y + 9 * SS), (X + 12 * SS, Y - 9 * SS)], fill=(*NAVY, A), width=int(6 * SS))
+            else: d.text((X, Y), str(i + 1), font=font(30, "Black"), fill=(*WHT, A), anchor="mm")
+    lab = steps[cur][1]; k = ease((t - steps[cur][0]) / .25)
+    f = font(66, "Black"); tw = d.textlength(lab, font=f)
+    cx = min(max(xs[cur], 70 * SS + tw / 2), 930 * SS - tw / 2)
+    d.text((cx, Y + 86 * SS - (1 - k) * 20 * SS), lab, font=f, fill=(*WHT, int(255 * a * k)), anchor="mm", stroke_width=int(7 * SS), stroke_fill=(0, 0, 0, int(255 * a * k)))
+
+def twist(b, t, t0, t_real, t1, wrong, right, y=640):
+    """giro: «CREES QUE…» (tachado en rojo) y luego «EN REALIDAD…» en verde. wrong/right = (línea1, línea2)."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); a = 1 - ease((t - t1 + .25) / .25)
+    def block(yy, kick, lines, col, u, strike=0.0):
+        A = int(255 * a * u); fk, f = font(36, "Black"), font(58, "Black")
+        w = max(d.textlength(l, font=f) for l in lines) + 70 * SS; h = (64 * len(lines) + 80) * SS; X = W2 / 2 - w / 2; Y = yy * SS
+        d.rounded_rectangle((X, Y, X + w, Y + h), radius=22 * SS, fill=(14, 16, 20, int(232 * a * u)), outline=(*col, A), width=int(5 * SS))
+        d.text((X + 35 * SS, Y + 38 * SS), kick, font=fk, fill=(*col, A), anchor="lm")
+        for i, l in enumerate(lines):
+            ly = Y + (96 + 64 * i) * SS; d.text((X + 35 * SS, ly), l, font=f, fill=(*WHT, A), anchor="lm")
+            if strike > 0: lw = d.textlength(l, font=f) * strike; d.line([(X + 30 * SS, ly), (X + 40 * SS + lw, ly)], fill=(240, 56, 56, A), width=int(8 * SS))
+        return h / SS
+    u0 = back(min(1, (t - t0) / .3)); dim = .55 if t >= t_real else 1.0
+    h = block(y, "CREES QUE…", wrong, (240, 56, 56), u0 * dim + (1 - dim) * .0, strike=ease((t - t_real) / .35))
+    if t >= t_real: block(y + h + 30, "EN REALIDAD…", right, (60, 210, 110), back(min(1, (t - t_real) / .3)))
+
+def typecards(b, t, cards, t1, y=560, h=230):
+    """tipos de un puesto, uno debajo de otro: cards = [(t_entra, 'TIPO', 'Nombre Jugador', 'selección/club', col1, col2)].
+    Franja con los colores del equipo (sin escudos) a la izquierda; el último que entra, resaltado."""
+    vis = [c for c in cards if t >= c[0]]
+    if not vis or t >= t1: return
+    d = ImageDraw.Draw(b, "RGBA"); a = 1 - ease((t - t1 + .25) / .25)
+    for i, (t0, kind, name, team, c1, c2) in enumerate(vis):
+        u = back(min(1, (t - t0) / .35)); last = i == len(vis) - 1; A = int(255 * a * min(1, u))
+        X = 70 * SS + (1 - u) * -120 * SS; Y = (y + i * (h + 26)) * SS; w = 860 * SS; hh = h * SS
+        d.rounded_rectangle((X, Y, X + w, Y + hh), radius=22 * SS, fill=(14, 16, 20, int(235 * a)), outline=((*YEL, A) if last else (255, 255, 255, int(90 * a))), width=int(5 * SS))
+        d.rectangle((X + 24 * SS, Y + 26 * SS, X + 54 * SS, Y + hh - 26 * SS), fill=(*c1, A)); d.rectangle((X + 54 * SS, Y + 26 * SS, X + 84 * SS, Y + hh - 26 * SS), fill=(*c2, A))
+        d.text((X + 114 * SS, Y + 56 * SS), kind, font=font(40, "Black"), fill=(*YEL, A), anchor="lm")
+        d.text((X + 114 * SS, Y + 124 * SS), name, font=font(62, "Black"), fill=(*WHT, A), anchor="lm")
+        d.text((X + 114 * SS, Y + 184 * SS), team, font=font(40, "Bold"), fill=(200, 206, 212, A), anchor="lm")
+
+def poscard(b, t, t0, t1, pos, num, rows, y=520):
+    """carta del puesto (como las de los videojuegos, sin puntuaciones): nombre del puesto, dorsal típico y cuatro
+    barras que se llenan con lo que exige. rows = [(t_entra, 'MENTALIDAD', 'calma con balón…'), ...]."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); u = back(min(1, (t - t0) / .4)); a = 1 - ease((t - t1 + .25) / .25); A = int(255 * a)
+    w, h = 830 * SS, (190 + 170 * len(rows)) * SS; X = 70 * SS; Y = y * SS + (1 - u) * 160 * SS   # deja libre la columna de iconos de la derecha Y = y * SS + (1 - u) * 160 * SS
+    d.rounded_rectangle((X, Y, X + w, Y + h), radius=36 * SS, fill=(22, 26, 34, int(240 * a)), outline=(*YEL, A), width=int(7 * SS))
+    d.rounded_rectangle((X + 18 * SS, Y + 18 * SS, X + w - 18 * SS, Y + 150 * SS), radius=24 * SS, fill=(*YEL, int(235 * a)))
+    d.text((X + 54 * SS, Y + 84 * SS), num, font=font(96, "Black"), fill=(*NAVY, A), anchor="lm")
+    d.text((X + w - 54 * SS, Y + 84 * SS), pos, font=font(84, "Black"), fill=(*NAVY, A), anchor="rm")
+    for i, (tr, lab, txt) in enumerate(rows):
+        k = ease((t - tr) / .5); RY = Y + (200 + 170 * i) * SS; on = t >= tr
+        d.text((X + 54 * SS, RY + 22 * SS), lab, font=font(40, "Black"), fill=((*YEL, A) if on else (120, 126, 134, A)), anchor="lm")
+        bx0, bx1 = X + 54 * SS, X + w - 54 * SS
+        d.rounded_rectangle((bx0, RY + 52 * SS, bx1, RY + 70 * SS), radius=9 * SS, fill=(255, 255, 255, int(40 * a)))
+        if on:
+            d.rounded_rectangle((bx0, RY + 52 * SS, bx0 + (bx1 - bx0) * k, RY + 70 * SS), radius=9 * SS, fill=(*YEL, A))
+            f = font(38, "Bold"); line = txt
+            while d.textlength(line, font=f) > bx1 - bx0 and len(line) > 4: line = line[:-2]
+            d.text((bx0, RY + 112 * SS), line, font=f, fill=(*WHT, int(255 * a * k)), anchor="lm")
+
+def nextep(b, t, t0, t1, txt, y=1180):
+    """«PRÓXIMO EPISODIO: EL LATERAL» — banda que entra desde la izquierda."""
+    if not (t0 <= t < t1): return
+    d = ImageDraw.Draw(b, "RGBA"); u = ease((t - t0) / .35); a = u * (1 - ease((t - t1 + .2) / .2)); A = int(255 * a)
+    f, fk = font(60, "Black"), font(32, "Black"); tw = d.textlength(txt, font=f) + 80 * SS; X = -tw + (70 * SS + tw) * u; Y = y * SS
+    d.rounded_rectangle((X, Y - 60 * SS, X + tw, Y + 60 * SS), radius=18 * SS, fill=(*YEL, A))
+    d.text((X + 40 * SS, Y - 28 * SS), "PRÓXIMO EPISODIO", font=fk, fill=(*NAVY, A), anchor="lm")
+    d.text((X + 40 * SS, Y + 18 * SS), txt, font=f, fill=(*NAVY, A), anchor="lm")
