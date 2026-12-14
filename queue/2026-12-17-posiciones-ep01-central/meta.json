@@ -1,6 +1,5 @@
 {
-  "status": "draft",
-  "voice_preview": true,
+  "status": "approved",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -31,5 +30,5 @@
   ],
   "music": "music/mixkit/184-mixkit.mp3",
   "error": null,
-  "notes": "PILOTO del formato nuevo de Las posiciones (Miguel, 14-12: más dinámico y llamativo, en serie como Míster Toni, adaptando lo que funciona en inglés). En draft con voice_preview: el workflow genera la voz para que Miguel lo vea; no se publica hasta que Miguel lo apruebe (entonces: status awaiting_voice→approved y su hueco)."
+  "notes": "Las posiciones · Ep. 1 (formato nuevo en 3D, 14-12). Aprobado por Miguel el 14-12 («está perfecto para montar la voz, este nuevo estilo seguro pegará mejor»). Voz clonada generada (todos los párrafos ≥ 0,88). Jue 17-12, 22:00; ese día no lleva Toni."
 }
