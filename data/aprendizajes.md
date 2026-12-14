@@ -69,3 +69,32 @@ Publicados esta semana: 4 de 7 (Raphinha 30-11, Pedri 03-12 y Simeone 05-12 pasa
 **Idea copiada de otros canales:** el esquema «hay tres tipos» de las *CAV-sulas* de Carlos Antonio Vélez (Win Sports, Colombia: define el concepto y luego bloque alto, medio y bajo) y el recorrido de posiciones a funciones de Pedro el Ingeniero. Aplicación: en las guías largas, cada capítulo abre con «Hay N tipos de…» y un contador en pantalla (1/3, 2/3, 3/3) para que el espectador sepa cuánto falta. Fuente: https://www.winsports.co/cav-sulas/noticias/carlos-antonio-explica-posicionamiento-de-los-equipos-en-cancha-82875
 
 **Pendiente (Miguel):** el dato «Lo vieron / Lo pasaron» de YouTube Studio del Toni «Niveles de entrenador», del Fermín y (desde el miércoles) del pivote.
+
+## Semana 7–13 dic · resultado por serie (lunes 14-12)
+Suscriptores: **20** (17 el 07-12, +3). Objetivo 03-01: 50 → faltan 30 en 3 semanas (~10 por semana, el triple del ritmo actual). Búsqueda en el canal: 1145 de ~12.530 vistas (**9,1 %**, objetivo 15 %; 8,6 % hace una semana). Lo que más se busca sigue siendo «4-4-2» y «4 2 3 1».
+
+Publicados y vivos esta semana: 2 (Toni de la grada y el largo n.º 1). Las guías del pivote y del lateral (07-12) y el central (10-12) se borraron (frenados por Miguel); el falso 9, el bloque bajo y el lateral n.º 2 quedaron en `draft`.
+
+| Serie | Vídeos | Vistas a 72 h | Se quedan | Subs/1000 | Búsqueda |
+|---|---|---|---|---|---|
+| Míster Toni | La grada (09-12) | 1696 (récord del canal; 1559 a 24 h) | **62,7 %** (récord; media del canal 38,9 %) | 0 | 0 % (98 % feed) |
+| Las posiciones | Guía del pivote (07-12), central (10-12) | 58 en 12 h / 27 en 16 h (borrados) | – | 0 | – |
+| Vídeo largo | Todas las posiciones (12-12) | 14 a 27 h | – (Analytics no ha llegado) | 0 | 0 % de feed |
+| Explicado | parado (Miguel, 10-12) | – | – | – | – |
+| De la tele al campo | solo cuando Miguel lo pida | – | – | – | – |
+
+Toni, con tres historias: 980 / 1315 / 1696 vistas y 54–63 % se quedan, pero **0,3 subs/1000**. La gente lo ve entero y se va. La caída más grande está en el segundo 6 (paso del gancho a la historia).
+
+**Experimento de la semana 7–13 (profundidad, guía de 2:15):** no se pudo medir: las guías se borraron antes de 72 h. Lo que sí queda: el formato largo vertical de posiciones arrancó muy por debajo de la media (58 y 27 vistas) y Miguel lo frenó.
+
+**Decisión por serie (una):**
+- **Míster Toni:** desde el n.º 6 (mié 16), el cierre anuncia el siguiente episodio («Mañana, en Míster Toni: …») en vez de mandar al largo. Con Toni diario, la razón para suscribirse es no perderse el siguiente; sustituye la decisión del 07-12 (que nunca llegó a aplicarse).
+- **Vídeo largo:** solo lo encuentran por búsqueda y por enlace. Pedir a Miguel que ponga el largo como «vídeo relacionado» en los Toni de la semana (YouTube Studio, a mano; la API no lo permite).
+- **Las posiciones:** sigue en `draft` hasta que Miguel apruebe un formato nuevo. No se prepara nada.
+- **Explicado / De la tele:** parados por decisión de Miguel; nada que decidir.
+
+**Experimento semana 14–20 dic (un solo cambio): el cierre «Mañana, en Míster Toni…».** Medir subs/1000 y vistas de suscriptores de los Toni n.º 6–9 frente a los n.º 1–5 (0,3 subs/1000). Lo demás (Toni diario) lo decidió Miguel el 13-12; ver también si publicar a diario baja las vistas de cada Toni (media 1.330 por vídeo).
+
+**Idea copiada de otros canales:** los «microdramas» de Shorts por temporadas y episodios (YouTube lanzó en septiembre de 2026 las series de Shorts con temporadas, episodios y reproducción seguida; de momento solo para canales del Programa de Socios, que aún no tenemos). Lo que copiamos ya: Toni como serie con episodios y personajes que vuelven (Dani, el suplente; el padre de la grada) y el anuncio del siguiente episodio al final. Fuentes: https://techcrunch.com/2026/09/23/youtubes-new-short-series-feature-brings-episodic-viewing-to-shorts/ · https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-series-tv-features/
+
+**Pendiente (Miguel):** el dato «Lo vieron / Lo pasaron» de YouTube Studio del Toni de la grada y del de las horas (sale hoy); borrar el duplicado del Toni de las horas (`m6dO08LPMj8`) antes de las 22:00.

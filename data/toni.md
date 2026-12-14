@@ -3,6 +3,7 @@
 Historias del día a día en 3D (entrenador, jugadores, entrenamientos, partidos, padres), voz clonada, ~45–55 s.
 Cada una: gancho con pregunta que divide, un problema real, qué hace Toni, la enseñanza (para entrenadores, jugadores o padres) y pregunta final de bando. Personajes inventados, sin datos.
 Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no se repita la enseñanza dos días seguidos.
+**Desde el n.º 6 (experimento 14–20 dic):** el cierre anuncia el siguiente episodio («Mañana, en Míster Toni: …», con el tema siguiente de esta lista) justo antes de la pregunta final; personajes que vuelven cuando encaje (Dani, el suplente; el padre de la grada).
 
 ## Hechos
 - n.º 1 · Once conos: ganó 25-0 entre semana y perdió 0-5 (2026-12-02)
