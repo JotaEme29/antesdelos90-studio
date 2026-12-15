@@ -1588,7 +1588,9 @@ def phonemsg(b, t, t0, t1, who, txt, y=620):
     if not (t0 <= t < t1): return
     d = ImageDraw.Draw(b, "RGBA"); u = back(min(1, (t - t0) / .35)); a = 1 - ease((t - t1 + .25) / .25); A = int(255 * a)
     f, fw = font(52, "Bold"), font(32, "Black"); lines, cur = [], ""
-    for w in txt.split():
+    for w in txt.replace("\n", " \n ").split(" "):                     # "\n" fuerza el salto de línea (v3.18)
+        if not w: continue
+        if w == "\n": lines.append(cur); cur = ""; continue
         if d.textlength((cur + " " + w).strip(), font=f) > 760 * SS: lines.append(cur); cur = w
         else: cur = (cur + " " + w).strip()
     lines.append(cur); lh = 66 * SS; bw = max(d.textlength(l, font=f) for l in lines) + 70 * SS; bh = lh * len(lines) + 50 * SS

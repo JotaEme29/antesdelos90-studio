@@ -11,10 +11,10 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 - n.º 3 · El padre que entrena desde la grada (2026-12-09)
 - n.º 4 · ¿Cuántas horas trabaja el entrenador de tu hijo? (lun 14-12)
 - n.º 5 · ¿El entrenador tiene algo contra ti? — el suplente que pregunta qué le falta (mar 15-12)
+- n.º 6 · ¿Cómo le dices a un chico que este sábado no juega? — la convocatoria: Toni habla con los siete antes de la lista; Hugo y su padre (mié 16-12). Primer cierre «Este viernes, en Míster Toni…»
 
 ## Próximos (en orden; se pueden cambiar si Miguel trae una idea)
-- La convocatoria: siete fuera cada semana y cómo se lo dice Toni (padres y jugadores)
-- La charla del descanso: perdiendo 0-2, ¿gritar o una sola idea? (entrenadores)
+- La charla del descanso: perdiendo 0-2, ¿gritar o una sola idea? (entrenadores) → **vie 18-12** (anunciado al final del n.º 6; el jue 17 es Las posiciones)
 - El crack que no pasa el balón (jugadores y entrenadores)
 - El primer día del nuevo en el equipo (jugadores, grupo)
 - El padre que pide explicaciones después del partido, en el aparcamiento (padres)

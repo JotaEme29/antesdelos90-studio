@@ -1,0 +1,28 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 6,
+  "publish_at": "2026-12-16T22:00:00+01:00",
+  "title": "¿Cómo le dices a un jugador que no va convocado? · Míster Toni #shorts",
+  "hook": "¿Cómo le dices a un chico que este sábado no juega?",
+  "description": "Míster Toni: la convocatoria.\n\nToni tiene 25 jugadores y cada semana 7 se quedan fuera. Lo fácil es mandar la lista al grupo y apagar el teléfono. Toni no lo hace: el viernes, antes de la lista, habla con los siete, uno a uno. Hugo, 15 años, se queda fuera por primera vez. Esa noche su padre escribe: «¿Por qué mi hijo no?». Toni contesta: «Hugo ya lo sabe. Pregúntele a él. Y si luego quiere hablar, aquí estoy».\n\nQuedarse fuera duele. Enterarse por una lista duele el doble.\n\n¿La convocatoria se explica a cada jugador o basta con la lista? Te leo en comentarios.\n\nEste viernes, en Míster Toni: perdiendo 0-2 al descanso. ¿Gritar o una sola idea?\n\n(Toni y Hugo son personajes inventados. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #padres #futbol",
+  "tags": [
+    "fútbol base",
+    "convocatoria",
+    "entrenador de fútbol",
+    "padres de fútbol",
+    "jugadores",
+    "Míster Toni",
+    "antesdelos90"
+  ],
+  "sources_none": "Historia sin datos: Toni y Hugo son personajes inventados (línea editorial 23-11: «la convocatoria dejando a 7 fuera cada semana, la crítica de los padres de los no convocados»).",
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: personajes inventados."
+  ],
+  "music": "music/mixkit/682-mixkit.mp3",
+  "error": null,
+  "notes": "Míster Toni n.º 6 (3D, voz clonada). Primer Toni con el cierre que anuncia el siguiente (experimento 14–20 dic); «El viernes» porque el jueves 17 es Las posiciones Ep. 1. Mié 16-12, 22:00."
+}
