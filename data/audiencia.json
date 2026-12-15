@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:52:21+00:00",
+  "updated": "2026-12-15T14:24:27+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -63,15 +63,15 @@
     },
     {
       "country": "MX",
-      "views": 1787,
-      "estimatedMinutesWatched": 460,
+      "views": 1809,
+      "estimatedMinutesWatched": 467,
       "averageViewDuration": 27,
       "subscribersGained": 0
     },
     {
       "country": "AR",
-      "views": 1648,
-      "estimatedMinutesWatched": 588,
+      "views": 1668,
+      "estimatedMinutesWatched": 599,
       "averageViewDuration": 38,
       "subscribersGained": 0
     },
@@ -202,59 +202,40 @@
       "subscribersGained": 0
     }
   ],
-  "dispositivos": [
-    {
-      "deviceType": "MOBILE",
-      "views": 9012,
-      "estimatedMinutesWatched": 1694
-    },
-    {
-      "deviceType": "TV",
-      "views": 2203,
-      "estimatedMinutesWatched": 1167
-    },
-    {
-      "deviceType": "TABLET",
-      "views": 790,
-      "estimatedMinutesWatched": 135
-    },
-    {
-      "deviceType": "DESKTOP",
-      "views": 516,
-      "estimatedMinutesWatched": 204
-    }
-  ],
+  "dispositivos": {
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-15&metrics=views%2CestimatedMinutesWatched&dimensions=deviceType&sort=-views&alt=json returned \"Internal error encountered.\". Details: \"[{'message': 'Internal "
+  },
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 12477,
-      "estimatedMinutesWatched": 3188,
-      "averageViewPercentage": 58.58
+      "views": 12573,
+      "estimatedMinutesWatched": 3233,
+      "averageViewPercentage": 58.5
     },
     {
       "subscribedStatus": "SUBSCRIBED",
-      "views": 55,
-      "estimatedMinutesWatched": 16,
-      "averageViewPercentage": 61.23
+      "views": 56,
+      "estimatedMinutesWatched": 17,
+      "averageViewPercentage": 52.239999999999995
     }
   ],
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 10938,
-      "estimatedMinutesWatched": 2567,
+      "views": 11010,
+      "estimatedMinutesWatched": 2589,
       "averageViewDuration": 26
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1145,
-      "estimatedMinutesWatched": 440,
+      "views": 1165,
+      "estimatedMinutesWatched": 458,
       "averageViewDuration": 46
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 260,
-      "estimatedMinutesWatched": 98,
+      "views": 263,
+      "estimatedMinutesWatched": 100,
       "averageViewDuration": 56
     },
     {
@@ -277,9 +258,9 @@
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
-      "views": 5,
-      "estimatedMinutesWatched": 10,
-      "averageViewDuration": 126
+      "views": 7,
+      "estimatedMinutesWatched": 16,
+      "averageViewDuration": 142
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -356,17 +337,17 @@
       "estimatedMinutesWatched": 1
     },
     {
+      "insightTrafficSourceDetail": "442",
+      "views": 3,
+      "estimatedMinutesWatched": 0
+    },
+    {
       "insightTrafficSourceDetail": "antequera club de fútbol",
       "views": 3,
       "estimatedMinutesWatched": 0
     },
     {
       "insightTrafficSourceDetail": "4 4 4",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "442",
       "views": 2,
       "estimatedMinutesWatched": 0
     },
@@ -427,6 +408,10 @@
       "views": 1
     },
     {
+      "insightTrafficSourceDetail": "8ggT1-tZZzE",
+      "views": 1
+    },
+    {
       "insightTrafficSourceDetail": "DB7tPIjHbGE",
       "views": 1
     },
@@ -440,6 +425,10 @@
     },
     {
       "insightTrafficSourceDetail": "nBMdA0-gDqk",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "rZBqkeGrT7A",
       "views": 1
     }
   ],
@@ -717,6 +706,12 @@
       "views": 58,
       "subscribersGained": 1,
       "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-12",
+      "views": 97,
+      "subscribersGained": 0,
+      "subscribersLost": 0
     }
   ],
   "contenido": [
@@ -728,14 +723,14 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 12491,
-      "estimatedMinutesWatched": 3167,
+      "views": 12575,
+      "estimatedMinutesWatched": 3197,
       "subscribersGained": 20
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 45,
-      "estimatedMinutesWatched": 38,
+      "views": 54,
+      "estimatedMinutesWatched": 54,
       "subscribersGained": 0
     }
   ],

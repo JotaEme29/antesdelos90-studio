@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -27,5 +27,6 @@
   "notes": "Míster Toni n.º 4 (3D, voz clonada). Idea de Miguel (13-12, a partir de un post sobre las horas que trabaja un entrenador; no se usa ni la foto ni el texto). TikTok: hoy 13-12 (vídeo renderizado aquí y enviado a Miguel). YouTube: lun 14-12, 22:00 (adelantado por Miguel el 13-12: «al menos 1 vídeo diario»). Subido dos veces el 13-12 (dos ejecuciones de Publicar a la vez; la segunda partía de un meta.json viejo): el bueno es video_id; el duplicado (duplicate_video_id) lo borra Miguel en YouTube Studio.",
   "video_id": "_64Xiw5I_rs",
   "uploaded_at": "2026-12-13T20:14:08+00:00",
-  "duplicate_video_id": "m6dO08LPMj8"
+  "duplicate_video_id": "m6dO08LPMj8",
+  "published_at": "2026-12-15T14:24:14+00:00"
 }
