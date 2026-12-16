@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "failed",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -29,6 +29,6 @@
     "https://nos.nl/artikel/2512388-momentenlezer-van-dijk-is-weer-wereldtop-het-is-eerst-virgil-en-dan-de-rest"
   ],
   "music": "music/mixkit/184-mixkit.mp3",
-  "error": null,
+  "error": "[Errno 32] Broken pipe",
   "notes": "Las posiciones · Ep. 1 (formato nuevo en 3D, 14-12). Aprobado por Miguel el 14-12 («está perfecto para montar la voz, este nuevo estilo seguro pegará mejor»). Voz clonada generada (todos los párrafos ≥ 0,88). Jue 17-12, 22:00; ese día no lleva Toni."
 }
