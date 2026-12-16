@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -26,5 +26,6 @@
   "error": null,
   "notes": "Míster Toni n.º 6 (3D, voz clonada). Primer Toni con el cierre que anuncia el siguiente (experimento 14–20 dic); «El viernes» porque el jueves 17 es Las posiciones Ep. 1. Mié 16-12, 22:00.",
   "video_id": "vKi3XTAzn08",
-  "uploaded_at": "2026-12-16T02:42:23+00:00"
+  "uploaded_at": "2026-12-16T02:42:23+00:00",
+  "published_at": "2026-12-16T21:22:50+00:00"
 }
