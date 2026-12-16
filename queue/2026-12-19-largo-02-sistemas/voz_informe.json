@@ -1,0 +1,230 @@
+[
+ {
+  "p": "Dos equipos salen con el mismo dibujo: cuatro cuatro dos. Uno espera atrás. El otro presiona arriba. Entonces, ¿para qué sirve el número? El sistema dice dónde empieza cada jugador. Cómo juega el equipo lo deciden sus principios. Hoy, cuatro sistemas explicados por un entrenador: con balón, sin balón, en las transiciones, y qué ventajas y riesgos tiene cada uno.",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " Dos equipos salen con el mismo dibujo, 4, 4, 2.  Uno espera atrás, el otro presiona arriba, entonces para que sirve el número.  El sistema dice dónde empieza cada jugador.  ¿Cómo juega el equipo lo deciden sus principios?  Hoy, cuatro sistemas explicados por un entrenador, con balón, sin balón, en las transiciones  y qué ventajas y riesgos tiene cada uno."
+ },
+ {
+  "p": "Uno. El cuatro cuatro dos.",
+  "score": 0.5,
+  "ok_dur": true,
+  "oido": " Uno, el 4-4-2."
+ },
+ {
+  "p": "Cuatro defensas, cuatro mediocampistas y dos delanteros. Son tres líneas, muy cerca unas de otras. Lo definen la pareja de delanteros, los dos mediocentros y los dos medios de banda, que defienden y atacan.",
+  "score": 0.914,
+  "ok_dur": true,
+  "oido": " Cuatro defensas, cuatro medio campistas y dos delanteros. Son tres líneas muy cerca unas de otras.  Lo definen la pareja de delanteros, los dos medios centros y los dos medios de banda que defienden y atacan."
+ },
+ {
+  "p": "Para salir jugando, los centrales se abren y un mediocentro baja a recibir. Si baja entre los centrales, se forma una salida de tres y los laterales pueden subir.",
+  "score": 0.949,
+  "ok_dur": true,
+  "oido": " Para salir jugando, los centrales se abren y un medio centro baja a recibir.  Si baja entre los centrales, se forma una salida de tres y los laterales pueden subir."
+ },
+ {
+  "p": "La amplitud la reparten el lateral y el medio de banda: si uno se abre, el otro va por dentro. Arriba, un delantero fija a los centrales y el otro baja a recibir o ataca el espacio. Al área llegan los dos delanteros y el medio de banda del lado contrario.",
+  "score": 0.99,
+  "ok_dur": true,
+  "oido": " La amplitud la reparten en el lateral y el medio de banda. Si uno se abre, el otro va por dentro.  Arriba, un delantero fija a los centrales y el otro baja a recibir o ataca el espacio.  Al área llegan los dos delanteros y el medio de banda del lado contrario."
+ },
+ {
+  "p": "Sin balón, defiende en dos líneas de cuatro, muy juntas. Un delantero presiona al central que tiene el balón y el otro tapa al mediocentro rival: el cuatro cuatro dos se vuelve cuatro cuatro uno uno. Y todo el bloque se mueve hacia la banda del balón.",
+  "score": 0.844,
+  "ok_dur": true,
+  "oido": " Sin balón, defiende en dos líneas de cuatro muy juntas.  Un delantero presiona el central que tiene el balón y el otro tapa al medio centro rival.  El 4-4-2 se vuelve 4-4-1-1 y todo el bloque se mueve hacia la banda del balón."
+ },
+ {
+  "p": "Al perder el balón, el más cercano presiona y los mediocentros cierran el centro. Al recuperarlo, hay dos delanteros arriba: uno se ofrece de espaldas y el otro ataca el espacio.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Al perder el balón, el más cercano presiona y los mediocentros cierran el centro.  Al recuperarlo hay dos delanteros arriba, uno se ofrece de espaldas y el otro ataca el espacio."
+ },
+ {
+  "p": "Sus ventajas: con dos jugadores por banda, ocupa bien el ancho al defender. Y tiene dos delanteros para presionar la salida rival y para llegar al área.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Sus ventajas con dos jugadores por banda ocupa bien el ancho al defender y tiene dos delanteros  para presionar la salida rival y para llegar al área."
+ },
+ {
+  "p": "Sus riesgos: en el medio puede quedar dos contra tres. Se tapa con un delantero que baja a ayudar o con un medio de banda que se mete por dentro. Y a la espalda de los mediocentros queda espacio. Se tapa con líneas cortas: un central sale a anticipar y el otro lo cubre.",
+  "score": 0.954,
+  "ok_dur": true,
+  "oido": " Sus riesgos en el medio puede quedar dos contra tres.  Se tapa con un delantero que vas a ayudar o con un medio de banda que se mete por dentro.  Y a la espalda de los medios centros queda espacio.  Se tapa con líneas cortas, un central sale a anticipar y el otro lo cubre."
+ },
+ {
+  "p": "Necesita mediocentros con recorrido, medios de banda generosos para ir y volver, y dos delanteros que se entiendan.",
+  "score": 0.919,
+  "ok_dur": true,
+  "oido": " Necesita medios centros con recorrido, medios de banda generosos para ir y volver y dos delanteros que se entiendan."
+ },
+ {
+  "p": "Dos. El cuatro tres tres.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " dos. El cuatro tres tres."
+ },
+ {
+  "p": "Cuatro defensas, tres mediocampistas y tres delanteros. En el medio, un pivote y dos interiores. Arriba, dos extremos y un nueve. Lo definen el pivote, los interiores que llegan al área y los jugadores de banda.",
+  "score": 0.904,
+  "ok_dur": true,
+  "oido": " Cuatro defensas, tres mediocampistas y tres delanteros, en el medio un pibote y dos interiores.  Arriba dos extremos y un nueve.  Lo define en el pibote los interiores que llegan al área y los jugadores de banda."
+ },
+ {
+  "p": "El pivote es la referencia de la salida. Si el rival presiona con dos, el pivote baja entre los centrales, se sale con tres y los laterales suben.",
+  "score": 0.929,
+  "ok_dur": true,
+  "oido": " El pivot es la referencia de la salida, si el rival presiona con dos, el pivot baja entre  los centrales, se sale con tres y los laterales suben."
+ },
+ {
+  "p": "En la creación, los interiores reciben entre líneas. La amplitud la da el extremo o el lateral: si uno está abierto, el otro va por dentro. Finalizan el nueve, el extremo del lado contrario y un interior que llega desde atrás.",
+  "score": 0.976,
+  "ok_dur": true,
+  "oido": " En la creación, los interiores reciben entre líneas.  La amplitud la da el extremo o el lateral.  Si uno está abierto, el otro va por dentro.  Finalizan el 9, el extremo del lado contrario y un interior que llega desde atrás."
+ },
+ {
+  "p": "Sin balón, los extremos bajan a la altura de los interiores y el equipo se vuelve cuatro uno cuatro uno. Para presionar alto, los tres de arriba presionan a los centrales y tapan el pase a los laterales, y los interiores saltan sobre los mediocentros rivales.",
+  "score": 0.921,
+  "ok_dur": true,
+  "oido": " Sin balón, los extremos bajan a la altura de los interiores y el equipo se vuelve 4-1-4-1.  Para presionar alto, los 3 de arriba presionan a los centrales y tapan el pase a los laterales  y los interiores saltan sobre los mediocentros rivales."
+ },
+ {
+  "p": "Al perder el balón, si el equipo ha atacado junto, hay mucha gente cerca y se puede presionar enseguida. Para presionar sin riesgo, antes de perderlo, el pivote y los centrales ya vigilan a los delanteros rivales. Al recuperarlo, los extremos atacan la espalda de los laterales rivales.",
+  "score": 0.979,
+  "ok_dur": true,
+  "oido": " Al perder el balón si el equipo ha atacado junto, hay mucha gente cerca y se puede presionar  enseguida. Para presionar sin riesgo, antes de perderlo, el bivote y los centrales ya  vigilan a los delanteros rivales. Al recuperarlo, los extremos atacan la espalda de los laterales  rivales."
+ },
+ {
+  "p": "Sus ventajas: forma triángulos en todo el campo, así que casi siempre hay un apoyo cerca. Y tiene tres delanteros para presionar alto y fijar a la defensa rival.",
+  "score": 0.931,
+  "ok_dur": true,
+  "oido": " Sus ventajas forman triángulos en todo el campo, así que casi siempre hay un apoyo cerca  y tiene 3 delanteros para presionar alto y fijar a la defensa rival."
+ },
+ {
+  "p": "Sus riesgos: si los dos interiores suben a la vez, el pivote se queda solo. Se tapa con un interior que se queda o con un lateral que se mete por dentro. Y cuando los laterales suben, queda espacio a su espalda. Se tapa con vigilancias: un central y el pivote atentos antes de perder el balón.",
+  "score": 0.965,
+  "ok_dur": true,
+  "oido": " Sus riesgos.  Si los dos interiores suben a la vez, el pibote se queda solo.  Se tapa con un interior que se queda o con un lateral que se mete por dentro.  Y cuando los laterales suben, queda espacio a su espalda.  Se tapa con vigilancias, un central y el pibote atentos antes de perder el balón."
+ },
+ {
+  "p": "Necesita un pivote que entienda el juego, interiores con recorrido y llegada, y jugadores de banda que ganen el uno contra uno.",
+  "score": 0.818,
+  "ok_dur": true,
+  "oido": " Necesita un pibote que entienda el juego, interiores con recorrido y llegada, y jugadores de banda  que ganen el 1 vs 1."
+ },
+ {
+  "p": "Tres. El cuatro dos tres uno.",
+  "score": 0.222,
+  "ok_dur": true,
+  "oido": " 3. El 4-2-3-1"
+ },
+ {
+  "p": "Cuatro defensas, dos mediocentros, un diez con un extremo a cada lado y un nueve. Se parece al cuatro cuatro dos, pero uno de los delanteros juega retrasado, entre líneas. Lo definen el doble pivote, el diez y el nueve que juega solo arriba.",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " Cuatro defensas, dos medio centros, un diez con un extremo a cada lado y un nueve.  Se parece al cuatro, cuatro dos, pero uno de los delanteros juega retrasado, entre líneas.  Lo defina en el doble pivote, el diez y el nueve que juega solo arriba."
+ },
+ {
+  "p": "Los dos mediocentros se escalonan: uno baja a recibir y el otro se queda por delante. Si uno baja al lado de los centrales, se forma la salida de tres.",
+  "score": 0.951,
+  "ok_dur": true,
+  "oido": " Los dos medios centros se escalonan. Uno baja a recibir y el otro se queda por delante.  Si uno baja al lado de los centrales, se forma la salida de tres."
+ },
+ {
+  "p": "En la creación, el diez recibe entre líneas y busca girarse. Si sube el lateral, el de banda se mete por dentro; si el de banda se abre, el lateral va por dentro. Al área llegan el nueve, el extremo del lado contrario y el diez.",
+  "score": 0.935,
+  "ok_dur": true,
+  "oido": " En la creación, el 10 recibe entre líneas y busca girarse.  Si sube el lateral, el de banda se mete por dentro.  Si el de banda se abre, el lateral va por dentro.  Al área llegan el 9, el extremo del lado contrario y el 10."
+ },
+ {
+  "p": "Sin balón, el diez sube junto al nueve y el equipo defiende en cuatro cuatro dos. El nueve tapa a un central y el diez, al pivote rival. Los de banda bajan a la línea de los mediocentros.",
+  "score": 0.838,
+  "ok_dur": true,
+  "oido": " Sin balón, el 10 sube junto al 9 y el equipo defiende en 4-4-2.  El 9 tapa a un central y el 10 al pivote rival. Los de banda bajan a la línea de los medio-centros."
+ },
+ {
+  "p": "Al perder el balón, el doble pivote protege a los centrales: uno sale a presionar y el otro cubre. Al recuperarlo, la primera opción son el diez y los de banda. El nueve fija a los centrales o ataca su espalda.",
+  "score": 0.951,
+  "ok_dur": true,
+  "oido": " Al perder el balón, el doble pivote protege a los centrales, uno sale a presionar y el  otro cubre.  Al recuperarlo, la primera opción son el 10 y los de banda.  El 9 fija a los centrales o ataca su espalda."
+ },
+ {
+  "p": "Sus ventajas: es equilibrado. Dos mediocentros protegen el centro y quedan cuatro jugadores para atacar. Y el diez, entre líneas, obliga al rival a decidir quién lo marca.",
+  "score": 0.964,
+  "ok_dur": true,
+  "oido": " Sus ventajas es equilibrado, dos mediocentros protegen el centro y quedan cuatro jugadores  para atacar, y el 10 entre líneas obliga al rival a decidir quién lo marca."
+ },
+ {
+  "p": "Sus riesgos: el nueve puede quedarse solo contra dos centrales. Se tapa acercando al diez y al extremo del lado contrario. Y si los dos mediocentros se quedan atrás, el equipo se parte en dos. Se tapa haciendo que uno acompañe el ataque.",
+  "score": 0.92,
+  "ok_dur": true,
+  "oido": " Sus riesgos, el 9 puede quedarse solo contra dos centrales.  Se tapa acercando al 10 y al extremo del lado contrario.  Y si los dos medios centros se quedan atrás, el equipo se parte en dos.  Se tapa haciendo que uno acompañe el ataque."
+ },
+ {
+  "p": "Necesita un diez que reciba bajo presión y piense rápido, un nueve que aguante de espaldas o ataque el espacio y dos mediocentros que se complementen.",
+  "score": 0.868,
+  "ok_dur": true,
+  "oido": " Necesita un 10 que reciba bajo presión y piense rápido.  Un 9 que aguante de espaldas o ataque el espacio y dos medio centros que se complementen."
+ },
+ {
+  "p": "Cuatro. El tres cinco dos.",
+  "score": 0.25,
+  "ok_dur": true,
+  "oido": " 4. El 352."
+ },
+ {
+  "p": "Tres centrales, dos carrileros, tres mediocampistas y dos delanteros. Lo definen los centrales de los lados, que salen con balón, los carrileros, que hacen toda la banda solos, y los dos delanteros.",
+  "score": 0.954,
+  "ok_dur": true,
+  "oido": " Tres centrales, dos carrileros, tres medio campistas y dos delanteros, lo definen los  centrales de los lados que salen con balón, los carrileros que hacen toda la banda solos  y los dos delanteros."
+ },
+ {
+  "p": "Ya sale con tres y no necesita que baje nadie. Los centrales de los lados conducen hasta el mediocampo. Los carrileros dan toda la amplitud.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " Ya sale con tres y no necesita que baje nadie, los centrales de los lados conducen hasta el  medio campo.  Los carrileros dan toda la amplitud."
+ },
+ {
+  "p": "En el medio hay un pivote y dos interiores. Arriba, un delantero fija a los centrales y el otro baja a recibir o ataca el espacio. Al área llegan los dos delanteros, un interior y el carrilero del lado contrario.",
+  "score": 0.962,
+  "ok_dur": true,
+  "oido": " En el medio hay un pibote y dos interiores.  Arriba un delantero fija los centrales y el otro baja a recibir o ataca el espacio.  Al área llegan los dos delanteros, un interior y el carrilero del lado contrario."
+ },
+ {
+  "p": "Sin balón, en bloque bajo, los carrileros se meten en la línea de defensa y el equipo se vuelve cinco tres dos. Para presionar alto, los carrileros saltan sobre los laterales rivales. Y los centrales de los lados pueden salir a anticipar, porque detrás quedan dos.",
+  "score": 0.956,
+  "ok_dur": true,
+  "oido": " Sin balón, en bloque bajo, los carrileros se meten en la línea de defensa y el equipo se  vuelve 5-3-2. Para presionar alto, los carrileros saltan sobre los laterales rivales y los centrales  de los lados pueden salir a anticipar porque detrás quedan dos."
+ },
+ {
+  "p": "Al perder el balón, tres centrales y el pivote protegen el centro. El peligro está en la espalda del carrilero. Al recuperarlo, salen rápido los dos delanteros y los carrileros.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Al perder el balón, tres centrales y el pivote protegen el centro.  El peligro está en la espalda del carrilero, al recuperarlo salen rápido los dos delanteros  y los carrileros."
+ },
+ {
+  "p": "Sus ventajas: tiene superioridad en la salida, tres contra uno o dos delanteros rivales. Y protege el centro de la defensa con tres centrales.",
+  "score": 0.833,
+  "ok_dur": true,
+  "oido": " Sus ventajas tiene superioridad en la salida, 3 contra 1 o 2 delanteros rivales y protege  el centro de la defensa con 3 centrales."
+ },
+ {
+  "p": "Sus riesgos: en la banda, un solo carrilero se enfrenta al extremo y al lateral rivales. Se tapa con el interior que sale a ayudar o con el central del lado que sale a la banda. Y si los carrileros no suben, el equipo queda con cinco atrás y poca gente arriba. Se tapa con carrileros de mucho recorrido.",
+  "score": 0.949,
+  "ok_dur": true,
+  "oido": " Sus riesgos, en la banda, un solo carrilero se enfrenta al extremo y a lateral rivales.  Se tapa con el interior que sale a ayudar o con el central de lado que sale a la banda.  Y si los carrileros no suben, el equipo queda con 5 atrás y poca gente arriba.  Se tapa con carrileros de mucho recorrido."
+ },
+ {
+  "p": "Necesita carrileros incansables y con buen centro, centrales que sepan salir con balón y defender en campo abierto, y dos delanteros que se complementen.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Necesita carrileros incansables y con buen centro, centrales que sepan salir con balón y defender  en campo abierto y dos delanteros que se complementen."
+ },
+ {
+  "p": "El sistema es el punto de partida. El mismo equipo cambia de dibujo según la fase. Sale con tres y ataca con cinco arriba. Defiende con cuatro o con cinco. Lo que manda son los principios y los jugadores que tienes. ¿Eliges el sistema por tus jugadores o buscas jugadores para tu sistema? Te leo en comentarios.",
+  "score": 0.93,
+  "ok_dur": true,
+  "oido": " El sistema es el punto de partida, el mismo equipo cambia de dibujo según la fase, sale  con 3 y ataca con 5 arriba, defiende con 4 o con 5, lo que manda son los principios  y los jugadores que tienes.  Eliges el sistema por tus jugadores o buscas jugadores para tu sistema?  Te leo en comentarios."
+ }
+]
