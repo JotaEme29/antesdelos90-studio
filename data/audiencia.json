@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:24:27+00:00",
+  "updated": "2026-12-16T08:49:09+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -202,41 +202,60 @@
       "subscribersGained": 0
     }
   ],
-  "dispositivos": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-15&metrics=views%2CestimatedMinutesWatched&dimensions=deviceType&sort=-views&alt=json returned \"Internal error encountered.\". Details: \"[{'message': 'Internal "
-  },
+  "dispositivos": [
+    {
+      "deviceType": "MOBILE",
+      "views": 9076,
+      "estimatedMinutesWatched": 1711
+    },
+    {
+      "deviceType": "TV",
+      "views": 2240,
+      "estimatedMinutesWatched": 1183
+    },
+    {
+      "deviceType": "TABLET",
+      "views": 797,
+      "estimatedMinutesWatched": 137
+    },
+    {
+      "deviceType": "DESKTOP",
+      "views": 527,
+      "estimatedMinutesWatched": 220
+    }
+  ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 12573,
-      "estimatedMinutesWatched": 3233,
-      "averageViewPercentage": 58.5
+      "views": 12597,
+      "estimatedMinutesWatched": 3247,
+      "averageViewPercentage": 58.53
     },
     {
       "subscribedStatus": "SUBSCRIBED",
-      "views": 56,
+      "views": 58,
       "estimatedMinutesWatched": 17,
-      "averageViewPercentage": 52.239999999999995
+      "averageViewPercentage": 36.88
     }
   ],
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 11010,
+      "views": 11009,
       "estimatedMinutesWatched": 2589,
       "averageViewDuration": 26
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1165,
-      "estimatedMinutesWatched": 458,
+      "views": 1186,
+      "estimatedMinutesWatched": 465,
       "averageViewDuration": 46
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 263,
-      "estimatedMinutesWatched": 100,
-      "averageViewDuration": 56
+      "views": 268,
+      "estimatedMinutesWatched": 107,
+      "averageViewDuration": 58
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -264,9 +283,9 @@
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
-      "views": 2,
+      "views": 3,
       "estimatedMinutesWatched": 0,
-      "averageViewDuration": 22
+      "averageViewDuration": 15
     },
     {
       "insightTrafficSourceType": "NOTIFICATION",
@@ -307,6 +326,16 @@
       "estimatedMinutesWatched": 3
     },
     {
+      "insightTrafficSourceDetail": "4-2-3-1",
+      "views": 4,
+      "estimatedMinutesWatched": 3
+    },
+    {
+      "insightTrafficSourceDetail": "antequera cf",
+      "views": 4,
+      "estimatedMinutesWatched": 1
+    },
+    {
       "insightTrafficSourceDetail": "anuel aa",
       "views": 4,
       "estimatedMinutesWatched": 2
@@ -332,11 +361,6 @@
       "estimatedMinutesWatched": 1
     },
     {
-      "insightTrafficSourceDetail": "4-2-3-1",
-      "views": 3,
-      "estimatedMinutesWatched": 1
-    },
-    {
       "insightTrafficSourceDetail": "442",
       "views": 3,
       "estimatedMinutesWatched": 0
@@ -350,11 +374,6 @@
       "insightTrafficSourceDetail": "4 4 4",
       "views": 2,
       "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "antequera cf",
-      "views": 2,
-      "estimatedMinutesWatched": 1
     },
     {
       "insightTrafficSourceDetail": "canciones infantiles para dormir",
@@ -712,6 +731,12 @@
       "views": 97,
       "subscribersGained": 0,
       "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-13",
+      "views": 26,
+      "subscribersGained": 1,
+      "subscribersLost": 0
     }
   ],
   "contenido": [
@@ -723,15 +748,15 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 12575,
-      "estimatedMinutesWatched": 3197,
+      "views": 12595,
+      "estimatedMinutesWatched": 3204,
       "subscribersGained": 20
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 54,
-      "estimatedMinutesWatched": 54,
-      "subscribersGained": 0
+      "views": 60,
+      "estimatedMinutesWatched": 60,
+      "subscribersGained": 1
     }
   ],
   "edad_espana": [
