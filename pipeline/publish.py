@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Renderiza y sube a YouTube, programados, los vídeos con status 'approved'.
 Cada vídeo sube como privado con publishAt: YouTube lo hace público solo a esa hora."""
-import os, subprocess, sys, json
+import os, subprocess, sys, json, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import datetime as dt
 from common import items, save_meta, ROOT, BUILD, now, parse
@@ -77,7 +77,14 @@ def main():
         print("→", slug)
         try:
             path = os.path.join(d, "video.mp4") if m.get("format") in ("long", "file") else render(slug, d, voice=bool(m.get("voice")), fmt=m.get("format", "short"))
-            vid = upload(yt, path, m)
+            # 17-12: el 3D tarda ~40 min y la conexión abierta antes caducaba («Broken pipe» al subir el Ep. 1).
+            # Conexión nueva después de renderizar y hasta 3 intentos si se corta (sin vídeo creado no hay duplicado).
+            for intento in range(3):
+                try:
+                    yt = youtube(); vid = upload(yt, path, m); break
+                except (OSError, ConnectionError) as e:
+                    if intento == 2: raise
+                    print(f"  conexión cortada ({e}); reintento {intento + 2}/3", flush=True); time.sleep(20)
             thumb = os.path.join(d, "thumbnail.jpg")
             if m.get("format") == "long" and os.path.isfile(thumb):
                 yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb, mimetype="image/jpeg")).execute()
