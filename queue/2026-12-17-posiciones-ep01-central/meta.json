@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -32,5 +32,6 @@
   "notes": "Las posiciones · Ep. 1 (formato nuevo en 3D, 14-12). Aprobado por Miguel el 14-12 («está perfecto para montar la voz, este nuevo estilo seguro pegará mejor»). Voz clonada generada (todos los párrafos ≥ 0,88). Jue 17-12, 22:00; ese día no lleva Toni. 17-12: la subida del 16-12 falló al final («Broken pipe»: conexión caducada tras 40 min de render 3D); se relanza con conexión nueva.",
   "video_id": "Sj4WHp7DW9o",
   "uploaded_at": "2026-12-17T10:18:25+00:00",
-  "error": null
+  "error": null,
+  "published_at": "2026-12-17T22:27:35+00:00"
 }
