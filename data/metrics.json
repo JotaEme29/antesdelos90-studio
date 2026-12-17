@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T21:22:51+00:00",
+  "updated": "2026-12-17T06:33:27+00:00",
   "channel": {
-    "viewCount": "14559",
-    "subscriberCount": "20",
+    "viewCount": "14599",
+    "subscriberCount": "22",
     "hiddenSubscriberCount": false,
     "videoCount": "28"
   },
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 4,
-      "live_views": 1042,
+      "live_views": 1048,
       "live_likes": 21,
       "live_comments": 0,
       "retention": [
@@ -1768,7 +1768,7 @@
       "comments": 0,
       "shares": 2,
       "subscribersGained": 3,
-      "live_views": 332,
+      "live_views": 334,
       "live_likes": 15,
       "live_comments": 0,
       "retention": [
@@ -10350,7 +10350,7 @@
       "comments": 1,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1061,
+      "live_views": 1071,
       "live_likes": 12,
       "live_comments": 1,
       "retention": [
@@ -10779,7 +10779,7 @@
       "title": "¿El entrenador tiene algo contra ti? · Míster Toni #shorts",
       "published_at": "2026-12-16T08:48:58+00:00",
       "series": "toni",
-      "live_views": 1027,
+      "live_views": 1030,
       "live_likes": 12,
       "live_comments": 0,
       "sources": {},
@@ -10793,8 +10793,8 @@
       "title": "¿Cómo le dices a un jugador que no va convocado? · Míster Toni #shorts",
       "published_at": "2026-12-16T21:22:50+00:00",
       "series": "toni",
-      "live_views": 7,
-      "live_likes": 1,
+      "live_views": 1082,
+      "live_likes": 14,
       "live_comments": 0,
       "sources": {},
       "feed": 0,
