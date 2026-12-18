@@ -15,7 +15,6 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 SCRIPT = [
     "El lateral, ¿qué hace?",
     "Cinco momentos del partido.",
-    "Si entiendes estos cinco, entiendes al lateral.",
     "Uno: con balón.",
     "Se abre pegado a la banda, con el cuerpo de cara al campo.",
     "Si el extremo rival sale a presionarlo, se la pasa al compañero que queda libre.",
@@ -45,11 +44,12 @@ SCRIPT = [
     "Técnica: control orientado, pase, centro y entrada sin tirarse al suelo.",
     "Táctica: saber cuándo subir, por dónde, y mantenerse en línea con los centrales.",
     "En el episodio tres, el pivote.",
-    "¿Qué lateral quieres en tu equipo: el que llega a línea de fondo o el que nunca deja pasar al extremo rival?",
+    "¿Nuno Mendes, Alexander-Arnold o Hincapié?",
+    "Elige uno en comentarios.",
 ]
 KEYS = ["lateral,", "hace?", "Cinco", "banda,", "campo.", "libre.", "banda.", "extremo.", "abierto,", "dentro.", "fuera", "centra.",
         "presiona", "diagonal,", "portería,", "cubre", "lado", "lanza.", "segundo", "palo.", "delante:", "espacio", "fuera.", "tres",
-        "Mendes.", "Alexander-Arnold.", "Hincapié.", "exige", "pivote.", "fondo", "rival?"]
+        "Mendes.", "Alexander-Arnold.", "Hincapié.", "exige", "pivote.", "Hincapié?", "comentarios."]
 V = C.voice_clock(SCRIPT)
 LAB = dict(PROM="Cinco momentos del", F1="Uno: con balón.", F1B="Se abre pegado", F1C="Si el extremo rival", F2="Dos: en ataque.",
            CREES="Crees que el lateral", REAL="En realidad, depende", F2B="Si el extremo se queda", F2C="Si el extremo se mete",
@@ -57,7 +57,7 @@ LAB = dict(PROM="Cinco momentos del", F1="Uno: con balón.", F1B="Se abre pegado
            F4B="Contra el extremo rival", F4C="Lo lleva hacia", F4D="Si el balón está en la otra", F5="Cinco: al recuperar.",
            F5B="Si recupera él", F5C="Si recupera un compañero", TIPOS="Hay tres tipos", TIP1="El que sube y centra",
            TIP2="El que se mete por dentro como", TIP3="Y el que defiende", EXIGE="¿Qué le exige", MEN="Mentalidad: volver",
-           FIS="Físico: velocidad", TEC="Técnica: control", TAC="Táctica: saber", NEXT="En el episodio tres", PREG="¿Qué lateral quieres")
+           FIS="Físico: velocidad", TEC="Técnica: control", TAC="Táctica: saber", NEXT="En el episodio tres", PREG="¿Nuno Mendes, Alexander-Arnold")
 T = {k: V.at(p) for k, p in LAB.items()}
 T["END"] = V.OFF + V.T[-1][1] + .6
 TOTAL = T["END"] + 3.8
@@ -91,10 +91,10 @@ def overlay(b, t):
               (T["FIS"], "FÍSICO", "Velocidad y resistencia: subir y bajar"), (T["TEC"], "TÉCNICA", "Control orientado, pase, centro, entrada"),
               (T["TAC"], "TÁCTICA", "Cuándo subir, por dónde y en línea")], y=300)
     C.nextep(b, t, T["NEXT"], T["END"], "EL PIVOTE", y=420)
-    C.toptitle(b, t, T["PREG"], T["END"], "¿QUÉ LATERAL", "QUIERES?", y=560)
+    C.toptitle(b, t, T["PREG"], T["END"], "¿QUÉ LATERAL ELIGES?", "MENDES, ARNOLD O HINCAPIÉ", y=560)
     cap_hide = (T["TIPOS"] <= t < T["EXIGE"]) or (T["EXIGE"] <= t < T["NEXT"])       # con tarjetas y carta, solo la voz
     if t < T["END"] and not cap_hide: C.caption_chunks(b, t, WORDS, KEYS, y=1330)
-    if t >= T["END"]: C.endcard(b, t - T["END"], "¿Sube o no deja pasar?", "¿Qué lateral quieres?", "Las posiciones · Ep. 3: el pivote")
+    if t >= T["END"]: C.endcard(b, t - T["END"], "¿Cuál eliges?", "Mendes, Arnold o Hincapié", "Las posiciones · Ep. 3: el pivote")
 
 def scene(t, img=None):
     base = img if img is not None else Image.open(os.path.join(FR, f"f{int(round(t * FPS)):05d}.jpg")).convert("RGB")

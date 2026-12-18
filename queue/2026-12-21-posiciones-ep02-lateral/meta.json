@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "awaiting_voice",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -8,7 +8,7 @@
   "publish_at": "2026-12-21T22:00:00+01:00",
   "title": "El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts",
   "hook": "El lateral, ¿qué hace?",
-  "description": "Las posiciones, episodio 2: el lateral.\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. En ataque, el lateral no siempre va por la banda: depende del extremo. Tres tipos de lateral (el que sube y centra, el que se mete por dentro como un centrocampista y el que defiende primero) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Qué lateral quieres en tu equipo: el que llega a línea de fondo o el que nunca deja pasar al extremo rival? Te leo en comentarios.\n\nEpisodio 3: el pivote.\n\n(Hugo, el 3, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #lateral #posiciones #tactica #entrenador",
+  "description": "Las posiciones, episodio 2: el lateral.\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. En ataque, el lateral no siempre va por la banda: depende del extremo. Tres tipos de lateral (el que sube y centra, el que se mete por dentro como un centrocampista y el que defiende primero) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Nuno Mendes, Alexander-Arnold o Hincapié? Elige uno en comentarios.\n\nEpisodio 3: el pivote.\n\n(Hugo, el 3, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #lateral #posiciones #tactica #entrenador",
   "tags": [
     "lateral",
     "lateral izquierdo",
@@ -28,5 +28,5 @@
   ],
   "music": "music/mixkit/148-mixkit.mp3",
   "error": null,
-  "notes": "Las posiciones · Ep. 2 (formato 3D del 14-12, modelo Ep. 1). Hugo, el 3, lateral izquierdo del equipo de Toni. Lun 21-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 18-12)."
+  "notes": "Las posiciones · Ep. 2 (formato 3D del 14-12, modelo Ep. 1). Hugo, el 3, lateral izquierdo del equipo de Toni. Lun 21-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 18-12). 19-12: tras la retención del Ep. 1 (caída fuerte en los segundos 4–9 y solo ~12 % llega a la pregunta final; 0 comentarios), se quita la frase de relleno «Si entiendes estos cinco…» y la pregunta final pasa a elegir un nombre. Voz regenerada."
 }

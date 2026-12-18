@@ -1,5 +1,5 @@
 # Párrafos para la voz clonada (una línea = un tirón). Números en letra. Idéntico, palabra a palabra, al SCRIPT de render.py.
-El lateral, ¿qué hace? Cinco momentos del partido. Si entiendes estos cinco, entiendes al lateral.
+El lateral, ¿qué hace? Cinco momentos del partido.
 Uno: con balón. Se abre pegado a la banda, con el cuerpo de cara al campo. Si el extremo rival sale a presionarlo, se la pasa al compañero que queda libre.
 Dos: en ataque. Crees que el lateral siempre va por la banda. En realidad, depende del extremo.
 Si el extremo se queda abierto, el lateral sube por dentro. Si el extremo se mete por dentro, el lateral sube por fuera y centra.
@@ -11,4 +11,4 @@ El que se mete por dentro como un centrocampista, como Alexander-Arnold. Y el qu
 ¿Qué le exige el puesto? Mentalidad: volver aunque esté cansado y valentía en el uno contra uno.
 Físico: velocidad y resistencia para subir y bajar todo el partido. Técnica: control orientado, pase, centro y entrada sin tirarse al suelo.
 Táctica: saber cuándo subir, por dónde, y mantenerse en línea con los centrales.
-En el episodio tres, el pivote. ¿Qué lateral quieres en tu equipo: el que llega a línea de fondo o el que nunca deja pasar al extremo rival?
+En el episodio tres, el pivote. ¿Nuno Mendes, Alexander-Arnold o Hincapié? Elige uno en comentarios.

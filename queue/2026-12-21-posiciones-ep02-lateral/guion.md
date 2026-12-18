@@ -4,7 +4,7 @@
 
 ## Guion de voz
 
-El lateral, ¿qué hace? Cinco momentos del partido. Si entiendes estos cinco, entiendes al lateral.
+El lateral, ¿qué hace? Cinco momentos del partido.
 
 Uno: con balón. Se abre pegado a la banda, con el cuerpo de cara al campo. Si el extremo rival sale a presionarlo, se la pasa al compañero que queda libre.
 
@@ -28,7 +28,7 @@ Físico: velocidad y resistencia para subir y bajar todo el partido. Técnica: c
 
 Táctica: saber cuándo subir, por dónde, y mantenerse en línea con los centrales.
 
-En el episodio tres, el pivote. ¿Qué lateral quieres en tu equipo: el que llega a línea de fondo o el que nunca deja pasar al extremo rival?
+En el episodio tres, el pivote. ¿Nuno Mendes, Alexander-Arnold o Hincapié? Elige uno en comentarios.
 
 ## Fuentes (tipos de lateral)
 - Nuno Mendes (Portugal), sube y centra: SI, mejores laterales izquierdos (actualizado 26-11-2026) y ESPN FC 100 laterales (18-08-2026).
