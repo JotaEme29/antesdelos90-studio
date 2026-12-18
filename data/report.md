@@ -1,40 +1,40 @@
 # Informe @antesdelos90 · 2026-12-18
 
-Suscriptores: 27 · Vistas totales: 15991 · Vídeos: 29
+Suscriptores: 29 · Vistas totales: 15991 · Vídeos: 29
 
 Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va 1-3 días por detrás.
 
 | Vídeo | Publicado hace | Vistas | Vistas a 24 h | Likes | Coment. | Min vistos | Dur. media (s) | % visto | Subs |
 |---|---|---|---|---|---|---|---|---|---|
-| [¿Quién manda en el partido de tu hijo: el entrenador o la grada? · Míster Toni #shorts](https://youtu.be/IYjN9MITCs8) | 200 h | 1711 | 1559 | 32 | 0 | 518 | 24 | 56.2 | 0 |
-| [¿Cómo le dices a un jugador que no va convocado? · Míster Toni #shorts](https://youtu.be/vKi3XTAzn08) | 32 h | 1387 | 1344 | 18 | 0 | 0 | 58 | 104.7 | 0 |
-| [¿En qué nivel está tu entrenador? Del 1 al 5 #shorts](https://youtu.be/j92uq28VmE8) | 328 h | 1317 | 1079 | 13 | 1 | 503 | 36 | 92.0 | 1 |
-| [El central, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 1 #shorts](https://youtu.be/Sj4WHp7DW9o) | 8 h | 1126 | – | 30 | 0 | 0 | 0 | 0 | 0 |
-| [¿Cuántas horas trabaja un entrenador de fútbol base? · Míster Toni #shorts](https://youtu.be/_64Xiw5I_rs) | 80 h | 1080 | 1036 | 12 | 1 | 380 | 29 | 55.8 | 0 |
-| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 803 h | 1055 | 359 | 21 | 0 | 396 | 43 | 57.5 | 4 |
-| [¿El entrenador tiene algo contra ti? · Míster Toni #shorts](https://youtu.be/YyW6frezLuc) | 56 h | 1038 | 1027 | 12 | 0 | 320 | 31 | 60.8 | 0 |
-| [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 448 h | 1008 | 948 | 14 | 0 | 182 | 19 | 50.7 | 4 |
-| [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 371 h | 982 | – | 8 | 0 | 450 | 39 | 58.4 | 0 |
-| [2 goles al Atleti y no estará: ¿quién llega por Fermín? #shorts](https://youtu.be/B2OMgiwlOUo) | 392 h | 912 | 434 | 11 | 0 | 123 | 16 | 46.8 | 0 |
-| [Salida de tres: por qué el pivote baja entre centrales #shorts](https://youtu.be/dCSiaVOFfxU) | 737 h | 876 | 816 | 8 | 0 | 143 | 26 | 81.8 | 3 |
-| [Así ganó Mourinho el Clásico: le quitó el centro al Barça #shorts](https://youtu.be/63ZIgH9HvjY) | 635 h | 688 | 355 | 9 | 0 | 69 | 16 | 35.7 | 1 |
-| [Así ganó Inglaterra a la campeona del mundo: presión arriba y al hombre #shorts](https://youtu.be/9-lijHew1Pc) | 611 h | 532 | 468 | 7 | 0 | 72 | 17 | 33.0 | 0 |
-| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 785 h | 500 | 431 | 5 | 0 | 59 | 18 | 55.6 | 2 |
-| [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 520 h | 484 | 221 | 1 | 0 | 48 | 13 | 31.4 | 0 |
-| [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 809 h | 454 | 204 | 5 | 0 | 52 | 15 | 48.0 | 0 |
-| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 755 h | 338 | 26 | 15 | 0 | 156 | 57 | 72 | 3 |
-| [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 568 h | 256 | 95 | 2 | 0 | 14 | 11 | 25.7 | 1 |
-| [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 779 h | 250 | 228 | 7 | 0 | 96 | 43 | 59.0 | 0 |
-| [De 1.ª Federación y tumbó al Levante: así se castiga un mal despeje #shorts](https://youtu.be/-WuyzmcZ7DU) | 368 h | 209 | 136 | 2 | 0 | 48 | 31 | 76.1 | 0 |
-| [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así llegó el 5-1 al PSV #shorts](https://youtu.be/7IStO4_j-qg) | 544 h | 163 | 91 | 0 | 0 | 13 | 16 | 39.3 | 0 |
-| [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #shorts](https://youtu.be/ZaPReVzu5mQ) | 609 h | 160 | 130 | 1 | 0 | 11 | 15 | 31.7 | 0 |
-| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bournemouth al Celta #shorts](https://youtu.be/dPXHfPS7LiA) | 496 h | 128 | 67 | 0 | 0 | 10 | 16 | 38.8 | 0 |
-| [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 683 h | 124 | 76 | 4 | 0 | 37 | 39 | 71.1 | 0 |
-| [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 592 h | 100 | 98 | 1 | 0 | 6 | 15 | 29.2 | 0 |
-| [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 665 h | 97 | 32 | 3 | 0 | 24 | 27 | 87.3 | 0 |
-| [Todas las posiciones del fútbol explicadas por un entrenador](https://youtu.be/JRTeiMNQkEo) | 130 h | 96 | 14 | 2 | 0 | 68 | 168 | 42.8 | 1 |
-| [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 707 h | 47 | 23 | 1 | 0 | 62 | 175 | 548.2 | 1 |
-| [El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados](https://youtu.be/wXRuh25S5a8) | 852 h | 45 | – | 3 | 1 | 38 | 87 | 40.7 | 0 |
+| [¿Quién manda en el partido de tu hijo: el entrenador o la grada? · Míster Toni #shorts](https://youtu.be/IYjN9MITCs8) | 208 h | 1714 | 1559 | 32 | 0 | 518 | 24 | 56.2 | 0 |
+| [¿Cómo le dices a un jugador que no va convocado? · Míster Toni #shorts](https://youtu.be/vKi3XTAzn08) | 40 h | 1410 | 1344 | 18 | 0 | 0 | 58 | 104.7 | 0 |
+| [¿En qué nivel está tu entrenador? Del 1 al 5 #shorts](https://youtu.be/j92uq28VmE8) | 336 h | 1319 | 1079 | 13 | 1 | 503 | 36 | 92.0 | 1 |
+| [El central, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 1 #shorts](https://youtu.be/Sj4WHp7DW9o) | 16 h | 1242 | 1242 | 35 | 0 | 0 | 0 | 0 | 0 |
+| [¿Cuántas horas trabaja un entrenador de fútbol base? · Míster Toni #shorts](https://youtu.be/_64Xiw5I_rs) | 88 h | 1085 | 1036 | 12 | 1 | 380 | 29 | 55.8 | 0 |
+| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 810 h | 1056 | 359 | 21 | 0 | 396 | 43 | 57.5 | 4 |
+| [¿El entrenador tiene algo contra ti? · Míster Toni #shorts](https://youtu.be/YyW6frezLuc) | 64 h | 1039 | 1027 | 12 | 0 | 320 | 31 | 60.8 | 0 |
+| [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 456 h | 1010 | 948 | 14 | 0 | 182 | 19 | 50.7 | 4 |
+| [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 378 h | 984 | – | 8 | 0 | 450 | 39 | 58.4 | 0 |
+| [2 goles al Atleti y no estará: ¿quién llega por Fermín? #shorts](https://youtu.be/B2OMgiwlOUo) | 400 h | 914 | 434 | 11 | 0 | 123 | 16 | 46.8 | 0 |
+| [Salida de tres: por qué el pivote baja entre centrales #shorts](https://youtu.be/dCSiaVOFfxU) | 744 h | 876 | 816 | 8 | 0 | 143 | 26 | 81.8 | 3 |
+| [Así ganó Mourinho el Clásico: le quitó el centro al Barça #shorts](https://youtu.be/63ZIgH9HvjY) | 642 h | 689 | 355 | 9 | 0 | 69 | 16 | 35.7 | 1 |
+| [Así ganó Inglaterra a la campeona del mundo: presión arriba y al hombre #shorts](https://youtu.be/9-lijHew1Pc) | 618 h | 533 | 468 | 7 | 0 | 72 | 17 | 33.0 | 0 |
+| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 792 h | 500 | 431 | 5 | 0 | 59 | 18 | 55.6 | 2 |
+| [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 528 h | 485 | 221 | 1 | 0 | 48 | 13 | 31.4 | 0 |
+| [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 816 h | 454 | 204 | 5 | 0 | 52 | 15 | 48.0 | 0 |
+| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 762 h | 340 | 26 | 15 | 0 | 156 | 57 | 72 | 3 |
+| [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 576 h | 256 | 95 | 2 | 0 | 14 | 11 | 25.7 | 1 |
+| [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 786 h | 250 | 228 | 7 | 0 | 96 | 43 | 59.0 | 0 |
+| [De 1.ª Federación y tumbó al Levante: así se castiga un mal despeje #shorts](https://youtu.be/-WuyzmcZ7DU) | 376 h | 211 | 136 | 2 | 0 | 48 | 31 | 76.1 | 0 |
+| [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así llegó el 5-1 al PSV #shorts](https://youtu.be/7IStO4_j-qg) | 552 h | 164 | 91 | 0 | 0 | 13 | 16 | 39.3 | 0 |
+| [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #shorts](https://youtu.be/ZaPReVzu5mQ) | 617 h | 161 | 130 | 1 | 0 | 11 | 15 | 31.7 | 0 |
+| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bournemouth al Celta #shorts](https://youtu.be/dPXHfPS7LiA) | 504 h | 129 | 67 | 0 | 0 | 10 | 16 | 38.8 | 0 |
+| [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 690 h | 125 | 76 | 4 | 0 | 37 | 39 | 71.1 | 0 |
+| [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 600 h | 101 | 98 | 1 | 0 | 6 | 15 | 29.2 | 0 |
+| [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 672 h | 98 | 32 | 3 | 0 | 24 | 27 | 87.3 | 0 |
+| [Todas las posiciones del fútbol explicadas por un entrenador](https://youtu.be/JRTeiMNQkEo) | 138 h | 96 | 14 | 2 | 0 | 68 | 168 | 42.8 | 1 |
+| [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 714 h | 48 | 23 | 1 | 0 | 62 | 175 | 548.2 | 1 |
+| [El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados](https://youtu.be/wXRuh25S5a8) | 859 h | 45 | – | 3 | 1 | 38 | 87 | 40.7 | 0 |
 
 ## En el canal pero fuera de la cola
 

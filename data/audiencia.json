@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:53:20+00:00",
+  "updated": "2026-12-18T13:19:41+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -409,6 +409,11 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "fagundez",
+      "views": 2,
+      "estimatedMinutesWatched": 1
+    },
+    {
       "insightTrafficSourceDetail": "fortnite",
       "views": 2,
       "estimatedMinutesWatched": 1
@@ -427,11 +432,6 @@
       "insightTrafficSourceDetail": "igna",
       "views": 2,
       "estimatedMinutesWatched": 1
-    },
-    {
-      "insightTrafficSourceDetail": "meta futbol",
-      "views": 2,
-      "estimatedMinutesWatched": 2
     }
   ],
   "sugeridos": [
