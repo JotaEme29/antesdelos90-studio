@@ -13,10 +13,10 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 - n.º 5 · ¿El entrenador tiene algo contra ti? — el suplente que pregunta qué le falta (mar 15-12)
 - n.º 6 · ¿Cómo le dices a un chico que este sábado no juega? — la convocatoria: Toni habla con los siete antes de la lista; Hugo y su padre (mié 16-12). Primer cierre «Este viernes, en Míster Toni…»
 - n.º 7 · Perdiendo 0-2 al descanso: ¿gritar o una sola idea? — los dos laterales suben a la vez; Toni: agua, una pregunta y una idea («si sube un lateral, el otro se queda»); 1-2 final (vie 18-12). Vuelven Hugo (lateral izquierdo, 3) y Leo (central, 4)
+- n.º 8 · El crack que no pasa el balón — Bruno (el 10, personaje nuevo) se va de uno, le salen dos y no ve a Hugo solo; Toni: dos preguntas y regla en el 4 contra 4 (uno: regatea, vale 1; dos: pase al libre, vale doble); «regatear no es el problema, el problema es no mirar» (sáb 19-12). En el canal no se usa «chupón» (en Argentina, «morfón»; en México, chupete): «no la suelta», «no pasa el balón»
 
 ## Próximos (en orden; se pueden cambiar si Miguel trae una idea)
-- El crack que no pasa el balón (jugadores y entrenadores) → **sáb 19-12** (anunciado al final del n.º 7)
-- El primer día del nuevo en el equipo (jugadores, grupo)
+- El primer día del nuevo en el equipo (jugadores, grupo) → **dom 20-12** (anunciado al final del n.º 8)
 - El padre que pide explicaciones después del partido, en el aparcamiento (padres)
 - El capitán: ¿el mejor o el que tira del grupo? (entrenadores)
 - El chico que se lesiona y deja de venir: el equipo también es él (grupo)
