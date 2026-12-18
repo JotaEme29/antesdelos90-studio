@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -24,5 +24,7 @@
   ],
   "music": "music/mixkit/443-mixkit.mp3",
   "error": null,
-  "notes": "Míster Toni n.º 8 (3D, voz clonada). Anunciado al final del n.º 7. Cierre «Mañana, en Míster Toni» (experimento 14–20 dic): el domingo 20, el primer día del nuevo. Sáb 19-12, 22:00 (el largo sale a las 20:00: 2 h de separación). Personaje nuevo: Bruno, el 10; vuelve Hugo, el 3."
+  "notes": "Míster Toni n.º 8 (3D, voz clonada). Anunciado al final del n.º 7. Cierre «Mañana, en Míster Toni» (experimento 14–20 dic): el domingo 20, el primer día del nuevo. Sáb 19-12, 22:00 (el largo sale a las 20:00: 2 h de separación). Personaje nuevo: Bruno, el 10; vuelve Hugo, el 3.",
+  "video_id": "5i0dy8sjKk4",
+  "uploaded_at": "2026-12-18T21:56:55+00:00"
 }
