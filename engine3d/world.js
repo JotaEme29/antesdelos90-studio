@@ -13,54 +13,71 @@
   const lerp = (a, b, u) => a + (b - a) * u;
   W.U = { clamp, ease, lerp, mat, basic, box, cyl, sph };
 
-  // ---------------------------------------------------------------- personaje
-  const SKINS = [0xf0c8a0, 0xc99064, 0x8d5a3b, 0xe2b48a, 0x6b4128];
+  // ---------------------------------------------------------------- personaje (v2, 19-12-2026)
+  // Miguel, 19-12: «los jugadores con el cuerpo cuadrado, con la cabeza despegada o de color marrón, quizás se pueda mejorar».
+  // v2: cuerpo redondeado (torso torneado, brazos y piernas en cápsula, botas redondas), cuello que entra en la cabeza,
+  // piel con tonos naturales y sombreado suave (sin aspecto de barro), nariz, orejas y pelo que cubre la nuca.
+  // Misma interfaz y mismas articulaciones que la v1 (userData: body, legs, arms, head, mouth, clip): las historias no cambian.
+  const SKINS = [0xf2cfae, 0xdcae88, 0xb98260, 0xeac39f, 0x8a5c40];
   const HAIRS = [0x2a1a10, 0x4a2e18, 0x111111, 0x8a5a2a, 0x1c1c1c];
+  const smooth = (c, o = {}) => new T3.MeshStandardMaterial(Object.assign({ color: c, roughness: .75, metalness: 0, flatShading: false }, o));
+  const cap = (r, len, m) => { const g = new T3.Mesh(new T3.CapsuleGeometry(r, len, 6, 14), m); g.castShadow = true; return g; };
+  let TORSO = null;
+  function torsoGeo() {                                              // torso torneado: cintura, pecho y hombros redondeados
+    if (TORSO) return TORSO;
+    const P = [[.001, .97], [.185, .98], [.195, 1.08], [.215, 1.22], [.228, 1.36], [.222, 1.45], [.185, 1.51], [.11, 1.555], [.001, 1.565]].map(([r, y]) => new T3.Vector2(r, y));
+    TORSO = new T3.LatheGeometry(P, 28); TORSO.scale(1, 1, .64); TORSO.computeVertexNormals(); return TORSO;
+  }
   // opts: shirt, shorts, socks, skin(i), hair(i), kid(bool), num, tracksuit(bool), gk
   W.makePerson = function (o = {}) {
     const s = o.kid ? .78 : 1.0;
     const root = new T3.Group(); const body = new T3.Group(); root.add(body);
-    const skin = mat(SKINS[(o.skin || 0) % SKINS.length], { flatShading: false, roughness: .7 }); const hair = mat(HAIRS[(o.hair || 0) % HAIRS.length]);
-    const shirt = mat(o.shirt || 0x2460ce); const shorts = mat(o.shorts || 0x10182c); const socks = mat(o.socks || 0xeeeeee); const boot = mat(0x141414);
+    const sc = SKINS[(o.skin || 0) % SKINS.length];
+    const skin = smooth(sc, { roughness: .55, emissive: sc, emissiveIntensity: .1 }); const hair = smooth(HAIRS[(o.hair || 0) % HAIRS.length], { roughness: .9 });
+    const shirt = smooth(o.shirt || 0x2460ce); const shorts = smooth(o.shorts || 0x10182c); const socks = smooth(o.socks || 0xeeeeee); const boot = smooth(0x141414, { roughness: .5 });
     const legs = [];
     for (const sx of [-1, 1]) {
-      const hip = new T3.Group(); hip.position.set(sx * .13, .88, 0); body.add(hip);
-      const thigh = cyl(.075, .065, .42, o.tracksuit ? shorts : skin); thigh.position.y = -.21; hip.add(thigh);
+      const hip = new T3.Group(); hip.position.set(sx * .115, .9, 0); body.add(hip);
+      const thigh = cap(.078, .3, o.tracksuit ? shorts : skin); thigh.position.y = -.21; hip.add(thigh);
       const knee = new T3.Group(); knee.position.y = -.42; hip.add(knee);
-      const shin = cyl(.065, .055, .42, o.tracksuit ? shorts : socks); shin.position.y = -.21; knee.add(shin);
-      const foot = box(.12, .08, .24, boot); foot.position.set(0, -.44, .05); knee.add(foot);
+      const shin = cap(.064, .3, o.tracksuit ? shorts : socks); shin.position.y = -.2; knee.add(shin);
+      const foot = cap(.058, .13, boot); foot.rotation.x = Math.PI / 2; foot.scale.set(1, 1, .8); foot.position.set(0, -.43, .05); knee.add(foot);
       legs.push({ hip, knee });
     }
-    if (!o.tracksuit) { const sh = box(.42, .2, .26, shorts); sh.position.y = .9; body.add(sh); }
-    const torso = box(.46, .52, .26, shirt); torso.position.y = 1.24; body.add(torso);
+    if (!o.tracksuit) { const sh = new T3.Mesh(new T3.CylinderGeometry(.19, .2, .22, 24), shorts); sh.scale.z = .7; sh.position.y = .91; sh.castShadow = true; body.add(sh); }
+    const torso = new T3.Mesh(torsoGeo(), shirt); torso.castShadow = true; body.add(torso);
     if (o.num) {                                                       // dorsal en la espalda
       const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d');
       x.fillStyle = '#fff'; x.font = 'bold 44px Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(o.num), 32, 34);
       const p = new T3.Mesh(new T3.PlaneGeometry(.26, .26), new T3.MeshBasicMaterial({ map: new T3.CanvasTexture(c), transparent: true }));
-      p.position.set(0, 1.26, -.135); p.rotation.y = Math.PI; body.add(p);
+      p.position.set(0, 1.27, -.152); p.rotation.y = Math.PI; body.add(p);
     }
     const arms = [];
     for (const sx of [-1, 1]) {
-      const sh = new T3.Group(); sh.position.set(sx * .29, 1.45, 0); body.add(sh);
-      const up = cyl(.06, .055, .3, shirt); up.position.y = -.15; sh.add(up);
+      const sh = new T3.Group(); sh.position.set(sx * .255, 1.44, 0); body.add(sh);
+      const sleeve = cap(.06, .07, shirt); sleeve.position.y = -.07; sh.add(sleeve);             // manga corta
+      const up = cap(.052, .2, o.tracksuit ? shirt : skin); up.position.y = -.16; sh.add(up);
       const el = new T3.Group(); el.position.y = -.3; sh.add(el);
-      const fo = cyl(.05, .045, .28, o.tracksuit ? shirt : skin); fo.position.y = -.14; el.add(fo);
-      const hand = sph(.055, skin, 8, 6); hand.position.y = -.3; el.add(hand);
+      const fo = cap(.047, .19, o.tracksuit ? shirt : skin); fo.position.y = -.13; el.add(fo);
+      const hand = sph(.054, skin, 12, 10); hand.position.y = -.3; el.add(hand);
       arms.push({ sh, el, hand });
     }
-    const neck = cyl(.07, .07, .1, skin); neck.position.y = 1.54; body.add(neck);
-    const head = new T3.Group(); head.position.y = 1.62; body.add(head);
-    const hs = .19; const skull = sph(hs, skin, 16, 12); skull.position.y = hs; head.add(skull);
-    const hairC = new T3.Mesh(new T3.SphereGeometry(hs * 1.05, 16, 10, 0, Math.PI * 2, 0, Math.PI * .42), hair); hairC.position.y = hs + .02; hairC.rotation.x = -.35; head.add(hairC);
-    const eyeM = basic(0x111111); const white = basic(0xffffff);
-    const eyes = [];
+    const neck = cyl(.062, .068, .2, skin, 14); neck.position.y = 1.58; body.add(neck);              // entra en el torso y en la cabeza
+    const head = new T3.Group(); head.position.y = 1.6; body.add(head);
+    const hs = .178; const skull = sph(hs, skin, 24, 18); skull.scale.set(1, 1.07, 1.03); skull.position.y = hs; head.add(skull);
+    const jaw = sph(hs * .8, skin, 18, 12); jaw.scale.set(1, .7, .9); jaw.position.set(0, hs * .62, 0); head.add(jaw);
+    const nose = sph(.026, skin, 10, 8); nose.scale.set(1, 1.2, 1); nose.position.set(0, hs - .02, hs * 1.0); head.add(nose);
+    for (const sx of [-1, 1]) { const ear = sph(.04, skin, 10, 8); ear.scale.set(.5, 1, .8); ear.position.set(sx * hs * 1.0, hs + .0, -.01); head.add(ear); }
+    const hairC = new T3.Mesh(new T3.SphereGeometry(hs * 1.07, 24, 14, 0, Math.PI * 2, 0, Math.PI * .5), hair); hairC.scale.set(1, 1.04, 1.04); hairC.position.y = hs + .01; hairC.rotation.x = -.42; hairC.castShadow = true; head.add(hairC);
+    const nape = sph(hs * .98, hair, 18, 12); nape.scale.set(1, .75, .85); nape.position.set(0, hs + .02, -.045); head.add(nape);   // nuca
+    const eyeM = basic(0x1a1410); const white = basic(0xffffff);
     for (const sx of [-1, 1]) {
-      const w = sph(.027, white, 8, 6); w.position.set(sx * .07, hs + .03, hs * .9); w.scale.z = .5; head.add(w);
-      const e = sph(.017, eyeM, 8, 6); e.position.set(sx * .07, hs + .03, hs * .98); head.add(e); eyes.push(e);
-      const br = box(.07, .014, .01, hair); br.position.set(sx * .07, hs + .09, hs * .95); br.rotation.z = -sx * .1; head.add(br); eyes.push(br);
+      const w = sph(.03, white, 10, 8); w.position.set(sx * .066, hs + .03, hs * .9); w.scale.z = .45; head.add(w);
+      const e = sph(.018, eyeM, 10, 8); e.position.set(sx * .066, hs + .03, hs * .97); head.add(e);
+      const br = cap(.008, .05, hair); br.rotation.z = Math.PI / 2 - sx * .12; br.position.set(sx * .066, hs + .085, hs * .95); head.add(br);
     }
-    const mouth = box(.08, .018, .01, basic(0x5a2020)); mouth.position.set(0, hs - .07, hs * .96); head.add(mouth);
-    if (o.cap) { const cp = cyl(.2, .2, .07, mat(o.cap)); cp.position.y = hs + .13; head.add(cp); const v = box(.2, .02, .16, mat(o.cap)); v.position.set(0, hs + .1, .2); head.add(v); }
+    const mouth = box(.07, .016, .01, basic(0x7a3a34)); mouth.position.set(0, hs - .075, hs * .99); head.add(mouth);
+    if (o.cap) { const cp = cyl(.19, .19, .07, smooth(o.cap)); cp.position.y = hs + .15; head.add(cp); const v = box(.2, .02, .16, smooth(o.cap)); v.position.set(0, hs + .12, .2); head.add(v); }
     let clip = null;
     if (o.clipboard) { clip = box(.22, .3, .02, mat(0x8a6a3a)); const pap = box(.18, .24, .005, basic(0xf4f4f4)); pap.position.z = .015; clip.add(pap); clip.position.set(0, -.32, .08); clip.rotation.x = -.6; arms[0].el.add(clip); }
     root.scale.setScalar(s);
