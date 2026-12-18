@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:27:48+00:00",
+  "updated": "2026-12-18T05:53:20+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -212,7 +212,7 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 10409,
+      "views": 10407,
       "estimatedMinutesWatched": 2045
     },
     {
@@ -234,9 +234,9 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 14781,
+      "views": 14779,
       "estimatedMinutesWatched": 4004,
-      "averageViewPercentage": 58.37
+      "averageViewPercentage": 58.379999999999995
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -248,14 +248,14 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 13031,
-      "estimatedMinutesWatched": 3274,
+      "views": 13027,
+      "estimatedMinutesWatched": 3273,
       "averageViewDuration": 27
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1260,
-      "estimatedMinutesWatched": 489,
+      "views": 1263,
+      "estimatedMinutesWatched": 490,
       "averageViewDuration": 46
     },
     {
@@ -272,8 +272,8 @@
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 77,
-      "estimatedMinutesWatched": 31,
+      "views": 76,
+      "estimatedMinutesWatched": 30,
       "averageViewDuration": 46
     },
     {
@@ -329,14 +329,14 @@
       "estimatedMinutesWatched": 3
     },
     {
+      "insightTrafficSourceDetail": "4 4 2",
+      "views": 6,
+      "estimatedMinutesWatched": 2
+    },
+    {
       "insightTrafficSourceDetail": "celta de vigo vs bournemouth",
       "views": 6,
       "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "4 4 2",
-      "views": 5,
-      "estimatedMinutesWatched": 2
     },
     {
       "insightTrafficSourceDetail": "antequera cf",
@@ -409,11 +409,6 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "fagundez",
-      "views": 2,
-      "estimatedMinutesWatched": 1
-    },
-    {
       "insightTrafficSourceDetail": "fortnite",
       "views": 2,
       "estimatedMinutesWatched": 1
@@ -432,6 +427,11 @@
       "insightTrafficSourceDetail": "igna",
       "views": 2,
       "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "meta futbol",
+      "views": 2,
+      "estimatedMinutesWatched": 2
     }
   ],
   "sugeridos": [
