@@ -1,0 +1,86 @@
+[
+ {
+  "p": "Bruno, el diez, regatea a cualquiera. ¿Le pides que pase o lo dejas jugar?",
+  "score": 0.929,
+  "ok_dur": true,
+  "oido": " Bruno, el 10, regatea a cualquiera. ¿Le pides que pase o lo dejas jugar?"
+ },
+ {
+  "p": "Bruno recibe en el centro y se va de uno. Le salen dos más: el pivote y un central.",
+  "score": 0.947,
+  "ok_dur": true,
+  "oido": " Bruno recibe en el centro y se va de uno, le salen dos más, el pibote y un central."
+ },
+ {
+  "p": "Al salir los dos, la defensa se cierra y Hugo se queda solo por la izquierda. Levanta el brazo. Bruno no lo ve y la pierde.",
+  "score": 0.962,
+  "ok_dur": true,
+  "oido": " Al salir los dos, la defensa se cierra y Hugo se queda solo por la izquierda.  Levante el brazo, Bruno no lo ve y la pierde."
+ },
+ {
+  "p": "A la siguiente, Hugo ya no sube. Se queda atrás, quieto.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " A la siguiente, Hugo ya no sube. Se queda atrás, quieto."
+ },
+ {
+  "p": "Toni no lo castiga. Después del partido, le enseña la jugada en la pizarra.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Toni no lo castiga. Después del partido le enseña la jugada en la pizarra."
+ },
+ {
+  "p": "Y le hace dos preguntas: ¿cuántos te salieron? ¿Y quién quedó libre?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " y le hace dos preguntas ¿Cuántos te salieron y quién quedó libre?"
+ },
+ {
+  "p": "En el entrenamiento, cuatro contra cuatro. Una regla: si te sale uno, regatea. El gol vale uno. Si te salen dos, el gol vale doble cuando das el pase al libre.",
+  "score": 0.857,
+  "ok_dur": true,
+  "oido": " En el entrenamiento 4 vs 4, una regla si te sale uno regatea, el gol vale uno, si te  sale en dos el gol vale doble cuando das el pase al libre."
+ },
+ {
+  "p": "Y a los demás les pide que sigan desmarcándose, aunque no les llegue.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " y a los demás les pide que sigan desmarcándose, aunque no les llegue."
+ },
+ {
+  "p": "Sábado. Bruno se va de uno. Le salen dos. Esta vez levanta la cabeza. Hugo, solo. Gol.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Sábado Bruno se va de uno, le salen dos. Esta vez levanta la cabeza, Hugo solo gol."
+ },
+ {
+  "p": "Hugo corre a celebrarlo con Bruno. Toni, desde la banda, asiente.",
+  "score": 0.909,
+  "ok_dur": true,
+  "oido": " Hugo corre a celebrarlo con Bruno, Tony desde la banda asiente."
+ },
+ {
+  "p": "Alguna la sigue perdiendo. Pero ya mira.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Alguna la sigue perdiendo, pero ya mira."
+ },
+ {
+  "p": "Regatear no es el problema. El problema es no mirar: si te salen dos, casi siempre hay alguien solo.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Regatear no es el problema, el problema es no mirar, si te salen dos, casi siempre hay  alguien solo."
+ },
+ {
+  "p": "Mañana, en Míster Toni: el primer día del nuevo en el equipo.",
+  "score": 0.833,
+  "ok_dur": true,
+  "oido": " Mañana en Mr. Tony, el primer día del nuevo en el equipo."
+ },
+ {
+  "p": "¿Qué es peor en un equipo: el que no la suelta o el que nunca se atreve a regatear?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " qué es peor en un equipo, el que no la suelta o el que nunca se atreve a regatear."
+ }
+]

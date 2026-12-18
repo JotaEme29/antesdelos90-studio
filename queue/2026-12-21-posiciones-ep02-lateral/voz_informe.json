@@ -1,0 +1,80 @@
+[
+ {
+  "p": "El lateral, ¿qué hace? Cinco momentos del partido. Si entiendes estos cinco, entiendes al lateral.",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " el lateral que hace. Cinco momentos del partido. Si entiendes estos cinco, entiendes al lateral."
+ },
+ {
+  "p": "Uno: con balón. Se abre pegado a la banda, con el cuerpo de cara al campo. Si el extremo rival sale a presionarlo, se la pasa al compañero que queda libre.",
+  "score": 0.968,
+  "ok_dur": true,
+  "oido": " uno con balón. Se habrá pegado a la banda con el cuerpo de cara al campo. Si el extremo  rival sale a presionarlo, se la pasa al compañero que queda libre."
+ },
+ {
+  "p": "Dos: en ataque. Crees que el lateral siempre va por la banda. En realidad, depende del extremo.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " 2. En ataque. ¿Crees que el lateral siempre va por la banda? En realidad depende del extremo."
+ },
+ {
+  "p": "Si el extremo se queda abierto, el lateral sube por dentro. Si el extremo se mete por dentro, el lateral sube por fuera y centra.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " Si el extremo se queda abierto, el lateral sube por dentro.  Si el extremo se mete por dentro, el lateral sube por fuera y se entra."
+ },
+ {
+  "p": "Tres: al perder el balón. Si está cerca, presiona al que lo roba. Si está lejos, vuelve corriendo en diagonal, hacia su portería, no hacia la banda. Mientras vuelve, el pivote o el central cubre su espacio.",
+  "score": 0.946,
+  "ok_dur": true,
+  "oido": " 3. Al perder el balón, si está cerca, presiona al que lo roba. Si está lejos, vuelve corriendo  en diagonal hacia su portería, no hacia la banda. Mientras vuelve, el pibote o el central  cubre su espacio."
+ },
+ {
+  "p": "Cuatro: en defensa. Contra el extremo rival, se coloca de lado y no se lanza. Lo lleva hacia la banda, lejos de la portería. Si el balón está en la otra banda, se cierra hacia los centrales y vigila el segundo palo.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Cuatro, en defensa, contra el extremo rival, se coloca de lado y no se lanza.  Lo lleva hacia la banda, lejos de la portería.  Si el balón está en la otra banda, se cierra hacia los centrales y vigila el segundo palo."
+ },
+ {
+  "p": "Cinco: al recuperar. Si recupera él, primero mira hacia delante: un pase al espacio para el extremo. Si recupera un compañero, se abre rápido para darle una opción por fuera.",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " 5. Al recuperar.  Si recupera él, primero mira hacia adelante, un pase al espacio para el extremo.  Si recupera un compañero, se abre rápido para darle una opción por fuera."
+ },
+ {
+  "p": "Hay tres tipos de lateral. El que sube y centra, como Nuno Mendes.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Hay tres tipos de lateral, el que sube y centra como Nuno Mendes."
+ },
+ {
+  "p": "El que se mete por dentro como un centrocampista, como Alexander-Arnold. Y el que defiende primero y gana duelos, como Piero Hincapié.",
+  "score": 0.826,
+  "ok_dur": true,
+  "oido": " El que se mete por dentro como un centro campista, como Alexander Arnold, y el que defiende primero  y gana duelos como Piero Incapié."
+ },
+ {
+  "p": "¿Qué le exige el puesto? Mentalidad: volver aunque esté cansado y valentía en el uno contra uno.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Qué le exige el puesto?  Mentalidad, volver aunque esté cansado y valentía en el uno contra uno."
+ },
+ {
+  "p": "Físico: velocidad y resistencia para subir y bajar todo el partido. Técnica: control orientado, pase, centro y entrada sin tirarse al suelo.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Físico, velocidad y resistencia para subir y bajar todo el partido.  Técnica, control orientado, pase, centro y entrada sin tirarse al suelo."
+ },
+ {
+  "p": "Táctica: saber cuándo subir, por dónde, y mantenerse en línea con los centrales.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " táctica, saber cuándo subir, por dónde y mantenerse en línea con los centrales."
+ },
+ {
+  "p": "En el episodio tres, el pivote. ¿Qué lateral quieres en tu equipo: el que llega a línea de fondo o el que nunca deja pasar al extremo rival?",
+  "score": 0.964,
+  "ok_dur": true,
+  "oido": " En el episodio 3, el pivote.  ¿Qué lateral quieres en tu equipo?  El que llega a línea de fondo o el que nunca deja pasar al extremo rival."
+ }
+]
