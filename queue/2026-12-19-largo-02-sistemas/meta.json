@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -34,5 +34,6 @@
   "sources_none": "Sin datos ni nombres de equipos o jugadores: explicación de entrenador por fases (contenido del especialista en fútbol del canal, encargo A del 16-12, y revisión B).",
   "notes": "Vídeo largo n.º 2 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 19-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Tema elegido por búsqueda: «4-4-2» y «4 2 3 1» son lo que más se busca en el canal. Mismo planteamiento que el n.º 1 (Miguel, 09-12): por fases, sin tareas, sin «en la tele». Música continua 130 → 132 enlazada.",
   "video_id": "Y-5GmGGCRvE",
-  "uploaded_at": "2026-12-18T21:21:37+00:00"
+  "uploaded_at": "2026-12-18T21:21:37+00:00",
+  "published_at": "2026-12-19T21:40:20+00:00"
 }
