@@ -15,9 +15,10 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 - n.º 7 · Perdiendo 0-2 al descanso: ¿gritar o una sola idea? — los dos laterales suben a la vez; Toni: agua, una pregunta y una idea («si sube un lateral, el otro se queda»); 1-2 final (vie 18-12). Vuelven Hugo (lateral izquierdo, 3) y Leo (central, 4)
 - n.º 8 · El crack que no pasa el balón — Bruno (el 10, personaje nuevo) se va de uno, le salen dos y no ve a Hugo solo; Toni: dos preguntas y regla en el 4 contra 4 (uno: regatea, vale 1; dos: pase al libre, vale doble); «regatear no es el problema, el problema es no mirar» (sáb 19-12). En el canal no se usa «chupón» (en Argentina, «morfón»; en México, chupete): «no la suelta», «no pasa el balón»
 
+- n.º 9 · El primer día del nuevo — Nico (personaje nuevo, extremo izquierdo, camiseta verde de su antiguo club): parejas ya hechas y en el rondo no le llega; «no es maldad, es costumbre»; Toni cambia la regla del rondo 5 contra 2 (al pedirla, tu nombre; antes de pasar, el del que la recibe o al medio; diez pases valen un punto solo si la tocan los cinco); Hugo: «¿Cómo te llamas?»; Toni corrige su error (parejas libres) con parejas por puesto; «Al nuevo no se le presenta. Se le pasa el balón» (dom 20-12). Cierre: «Mañana, en Las posiciones: Hugo, el lateral»; pregunta de una palabra: ¿titular o suplente?
+
 ## Próximos (en orden; se pueden cambiar si Miguel trae una idea)
-- El primer día del nuevo en el equipo (jugadores, grupo) → **dom 20-12** (anunciado al final del n.º 8)
-- El padre que pide explicaciones después del partido, en el aparcamiento (padres)
+- El padre que pide explicaciones después del partido, en el aparcamiento (padres) → **mar 22-12** (el lunes 21 es Las posiciones)
 - El capitán: ¿el mejor o el que tira del grupo? (entrenadores)
 - El chico que se lesiona y deja de venir: el equipo también es él (grupo)
 - El árbitro de 16 años y la grada (padres)
