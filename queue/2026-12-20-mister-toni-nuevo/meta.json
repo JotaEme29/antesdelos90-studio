@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -24,5 +24,7 @@
   ],
   "music": "music/mixkit/127-mixkit.mp3",
   "error": null,
-  "notes": "Míster Toni n.º 9 (3D, voz clonada). Anunciado al final del n.º 8. Dom 20-12, 22:00. Personaje nuevo: Nico (camiseta verde de su antiguo club); vuelve Hugo, el 3. Cierre: «Mañana, en Las posiciones: Hugo, el lateral» (el lunes no hay Toni; experimento 14–20 dic: anunciar lo siguiente). Pregunta final de una palabra (titular / suplente), según el aprendizaje del Ep. 1 (0 comentarios con preguntas largas)."
+  "notes": "Míster Toni n.º 9 (3D, voz clonada). Anunciado al final del n.º 8. Dom 20-12, 22:00. Personaje nuevo: Nico (camiseta verde de su antiguo club); vuelve Hugo, el 3. Cierre: «Mañana, en Las posiciones: Hugo, el lateral» (el lunes no hay Toni; experimento 14–20 dic: anunciar lo siguiente). Pregunta final de una palabra (titular / suplente), según el aprendizaje del Ep. 1 (0 comentarios con preguntas largas).",
+  "video_id": "NeZ_y1kksd0",
+  "uploaded_at": "2026-12-19T20:20:00+00:00"
 }
