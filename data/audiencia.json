@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:40:32+00:00",
+  "updated": "2026-12-20T05:37:33+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -223,7 +223,7 @@
     {
       "deviceType": "TABLET",
       "views": 1089,
-      "estimatedMinutesWatched": 208
+      "estimatedMinutesWatched": 209
     },
     {
       "deviceType": "DESKTOP",
@@ -235,8 +235,8 @@
     {
       "subscribedStatus": "UNSUBSCRIBED",
       "views": 17497,
-      "estimatedMinutesWatched": 5152,
-      "averageViewPercentage": 56.45
+      "estimatedMinutesWatched": 5153,
+      "averageViewPercentage": 56.44
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -384,7 +384,22 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "4 4 4",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
       "insightTrafficSourceDetail": "abelito",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "cancion del medellin",
+      "views": 2,
+      "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "canciones infantiles para dormir",
       "views": 2,
       "estimatedMinutesWatched": 0
     },
@@ -415,21 +430,6 @@
     },
     {
       "insightTrafficSourceDetail": "fortnite",
-      "views": 2,
-      "estimatedMinutesWatched": 1
-    },
-    {
-      "insightTrafficSourceDetail": "futbol",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "giosbr",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "igna",
       "views": 2,
       "estimatedMinutesWatched": 1
     }
