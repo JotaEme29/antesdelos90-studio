@@ -1382,8 +1382,9 @@ def badge(b, t, t0, t1, big, small=None, x=70, y=300):
     oscura y una línea pequeña debajo. Entra con un golpe."""
     if not (t0 <= t < t1): return
     d = ImageDraw.Draw(b, "RGBA"); k = back(min(1, (t - t0) / .25)) if t - t0 < .25 else 1.0; a = 1 - ease((t - t1 + .2) / .2); A = int(255 * a)
-    f = font(76 * (.85 + .15 * k), "Black"); tw = d.textlength(big, font=f); h = 104 * SS
-    X, Y = x * SS, y * SS
+    X, Y = x * SS, y * SS; fz = 76                                         # v3.40: el rótulo se encoge si se sale de la zona segura
+    while fz > 46 and X + d.textlength(big, font=font(fz, "Black")) + 44 * SS > SAFE_R * SS: fz -= 2
+    f = font(fz * (.85 + .15 * k), "Black"); tw = d.textlength(big, font=f); h = 104 * SS
     d.rounded_rectangle((X, Y - h / 2, X + tw + 44 * SS, Y + h / 2), radius=16 * SS, fill=(14, 16, 20, int(225 * a)), outline=(*YEL, A), width=int(4 * SS))
     d.text((X + 22 * SS, Y), big, font=f, fill=(*YEL, A), anchor="lm")
     if small:
@@ -1568,6 +1569,8 @@ def drill_header(b, t, t0, t1, kicker, title, chip="Propuesta de entrenador", to
 
 
 # ------------------------------------------------------------------ mejora visual (semana 14–20 dic): relato de la semana
+SAFE_R = 930                                                              # borde derecho útil (la columna de botones de Shorts/TikTok)
+
 def checklist(b, t, items, title=None, x=70, y=330, step=96):
     """lista que se va llenando (lo que «no se ve»): items = [(t_entra, texto)], cada uno con su casilla marcada.
     Una línea por cosa, se acumulan; la última que entra, en amarillo. Sirve para resumir una historia de varios días."""
@@ -1581,7 +1584,9 @@ def checklist(b, t, items, title=None, x=70, y=330, step=96):
         last = i == len(vis) - 1; col = YEL if last else WHT; A = int(255 * u)
         bx = X + xo; d.rounded_rectangle((bx, Y - 30 * SS, bx + 60 * SS, Y + 30 * SS), radius=10 * SS, fill=(14, 16, 20, int(225 * u)), outline=(*YEL, A), width=int(4 * SS))
         d.line([(bx + 14 * SS, Y), (bx + 26 * SS, Y + 13 * SS), (bx + 47 * SS, Y - 14 * SS)], fill=(*YEL, A), width=int(7 * SS))
-        d.text((bx + 84 * SS, Y), s.upper(), font=f, fill=(*col, A), anchor="lm", stroke_width=int(6 * SS), stroke_fill=(0, 0, 0, A))
+        fi, sz = f, 50                                                     # v3.40: si no cabe antes de la columna de botones, letra más pequeña
+        while sz > 32 and X + 84 * SS + d.textlength(s.upper(), font=fi) > SAFE_R * SS: sz -= 2; fi = font(sz, "Black")
+        d.text((bx + 84 * SS, Y), s.upper(), font=fi, fill=(*col, A), anchor="lm", stroke_width=int(6 * SS), stroke_fill=(0, 0, 0, A))
 
 def phonemsg(b, t, t0, t1, who, txt, y=620):
     """burbuja de mensaje de móvil (quién lo manda arriba, el texto en la burbuja), centrada; entra deslizando."""
