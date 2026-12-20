@@ -1,0 +1,86 @@
+[
+ {
+  "p": "El padre de Dani espera a Toni junto al coche. ¿Se le piden explicaciones al entrenador a la salida del partido?",
+  "score": 0.976,
+  "ok_dur": true,
+  "oido": " El padre de Dani espera Toni junto al coche.  ¿Se le piden explicaciones al entrenador a la salida del partido?"
+ },
+ {
+  "p": "Sábado: ganan tres a uno. Dani solo juega los últimos diez minutos.",
+  "score": 0.727,
+  "ok_dur": true,
+  "oido": " Sábado ganan 3-1, Dani solo juega los últimos 10 minutos."
+ },
+ {
+  "p": "A la salida, el padre se acerca. Dani va detrás, mirando al suelo. Otros padres miran.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " A la salida el padre se acerca, Dani va detrás mirando al suelo, otros padres miran."
+ },
+ {
+  "p": "El padre: ¿diez minutos? Viene a todos los entrenamientos. Si no cuentas con él, dilo.",
+  "score": 0.933,
+  "ok_dur": true,
+  "oido": " El padre 10 minutos viene a todos los entrenamientos, si no cuentas con él, dilo."
+ },
+ {
+  "p": "No está enfadado con Toni. Está triste por su hijo.",
+  "score": 0.9,
+  "ok_dur": true,
+  "oido": " No está enfadado con Tony, está triste por su hijo."
+ },
+ {
+  "p": "Toni empieza a explicarse: es que cuando pierde el balón... Y se para. Mira a Dani.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Toni empieza a explicarse, es que cuando pierde el balón y se para, mira a Dani."
+ },
+ {
+  "p": "Delante del chico y en caliente, de minutos no se habla. Toni le dice: entiendo que estás molesto. El lunes a las siete lo hablamos, con Dani.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " delante del chico y en caliente, de minutos no se habla.  Toni le dice, entiendo que estás molesto.  El lunes a las siete lo hablamos, con Dani."
+ },
+ {
+  "p": "De vuelta a casa, silencio en el coche. Hasta que Dani habla: ya lo hablé yo con Toni. El padre no lo sabía.",
+  "score": 0.957,
+  "ok_dur": true,
+  "oido": " De vuelta a casa, silencio en el coche.  Hasta que Dani habla, ya lo hablé yo con Tony.  El padre no lo sabía."
+ },
+ {
+  "p": "El lunes, antes de entrenar, habla Dani primero: Toni me pidió que, cuando pierda el balón, vaya a recuperarlo. Y lo estoy haciendo. Toni también admite su parte: nunca explicó a las familias cómo reparte los minutos.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El lunes, antes de entrenar, habla Dani primero.  Toni me pidió que cuando pierda el balón,  vaya a recuperarlo y lo estoy haciendo.  Toni también admite su parte, nunca explicó a las familias  cómo reparte los minutos."
+ },
+ {
+  "p": "El padre escucha. Aun así, insiste: sigo pensando que merece más minutos. Toni responde: puede ser, pero lo decido yo. Te lo explico cuando quieras, pero no a la salida.",
+  "score": 0.967,
+  "ok_dur": true,
+  "oido": " El padre escucha.  Aún así, insiste.  Sigo pensando que merece más minutos.  Toni responde.  Puede ser, pero lo decido yo.  Te lo explico cuando quieras, pero no a la salida."
+ },
+ {
+  "p": "El sábado siguiente, el padre solo saluda a Toni. Y a Dani le pregunta: ¿cómo te sentiste?",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " El sábado siguiente el padre solo saluda a Tony y a Dani le pregunta cómo te sentiste."
+ },
+ {
+  "p": "En caliente se discute. En frío, se habla.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " en Caliente se discute. En frío se habla."
+ },
+ {
+  "p": "Mañana, en Míster Toni: el capitán, ¿el mejor o el que une al grupo?",
+  "score": 0.857,
+  "ok_dur": true,
+  "oido": " Mañana en Mr. Tony, el capitán, el mejor o el que une al grupo?"
+ },
+ {
+  "p": "Tu hijo juega poco: ¿hablas con el entrenador o con tu hijo?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Tu hijo juega poco. Hablas con el entrenador o con tu hijo."
+ }
+]
