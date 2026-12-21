@@ -130,3 +130,33 @@ Una entrada por vídeo a ~12 h, 24 h y 72 h: dato frente a la media de su serie 
   - No funcionó: 0 comentarios otra vez; la pregunta final («¿levantar la voz o una idea con calma?») se contesta con frase, no con palabra.
   - Mejora aplicada en el **n.º 9** (dom 20-12): pregunta final de **una palabra** («¿titular o suplente?»), igual en voz, pantalla y comentario fijado (lo mismo que se aplicó al Ep. 2 tras el Ep. 1). No choca con el experimento de la semana (el cierre que anuncia lo siguiente se mantiene: el n.º 9 anuncia Las posiciones Ep. 2 con Hugo).
 
+
+## Semana 14–20 dic · resultado por serie (lunes 21-12)
+Suscriptores: **35** (20 el 14-12, **+15**: la mejor semana del canal; la anterior, +3). Objetivo 03-01: 50 → faltan 15 en 13 días (~8 por semana: ahora sí va al ritmo). El salto lo dio Las posiciones Ep. 1 (22 → 31 en las 24 h siguientes). Búsqueda en el canal: 1.397 de ~18.900 vistas (**7,4 %**, objetivo 15 %; 9,1 % hace una semana): baja porque ya no salen sistemas sin fecha y todo llega del feed.
+
+| Serie | Vídeos | Vistas a 72 h | Se quedan | Subs/1000 | Búsqueda |
+|---|---|---|---|---|---|
+| Míster Toni | n.º 4 horas, 5 suplente, 6 convocatoria, 7 descanso (8 y 9 aún sin 72 h) | 1085 / 1042 / 1422 / 1062 (56 h) → **1153** | 59 % / 53 % / 58 % / 59 % → **57 %** | 0 / 0 / 1,4 / 1,0 → **0,6** | 0–1 % (97–98 % feed) |
+| Las posiciones | Ep. 1 · el central | **1517** | 54 % (Studio, 26 h: 57,6 %) | **4,6** (7 subs) | ~1 % (93 % feed) |
+| Vídeo largo | n.º 2 · los sistemas (sáb 19) | **3 en 33 h** (el n.º 1: 89 a 64 h) | – | 0 | – |
+| Explicado / De la tele | parados (Miguel) | – | – | – | – |
+
+**Experimento 14–20 (cierre «Mañana, en Míster Toni…»):** Toni n.º 6–7, 3 suscriptores en 2.488 vistas = **1,2 por 1000** frente a 0,3 de los n.º 1–5 (2 en 6.152). Sube, pero son 3 suscriptores: no es concluyente. Vistas por Toni con publicación diaria: 1.153 a 72 h frente a ~1.285 de los n.º 1–5 (−10 %): publicar a diario apenas canibaliza. «Se quedan» igual (57 %). **Se mantiene.**
+
+**Decisión por serie (una):**
+- **Las posiciones:** es la serie que suscribe (4,6 por 1000; Toni, 0,6). Se mantiene la fórmula entera; la única mejora del Ep. 3 (pivote, jue 24) es la del análisis del Ep. 1: frases de ≤ 7 s por momento y la pregunta de nombres fija arriba desde los tipos, para el ~88 % que no llega al final.
+- **Míster Toni:** el Toni de la víspera de Las posiciones (domingo y miércoles) anuncia el episodio con el jugador del equipo de Toni («Mañana, en Las posiciones: Álex, el pivote»), para llevar a la serie que suscribe a la gente que ve Toni (el n.º 9 ya lo hizo con Hugo; el n.º 11 lo hace con Álex).
+- **Vídeo largo:** 3 vistas en 33 h; el canal no lo distribuye (feed de Shorts 87 %, «vídeo relacionado» solo a mano). **Propuesta a Miguel, sin cambiar nada hasta su respuesta:** pausar el largo semanal y dedicar ese trabajo a Las posiciones. Si no contesta antes del miércoles 23, se prepara el n.º 3 como dice CLAUDE.md.
+- **Explicado / De la tele:** parados por decisión de Miguel.
+
+**Experimento semana 21–27 dic (un solo cambio): pregunta final de una palabra**, la misma en voz, pantalla y comentario fijado (Toni n.º 9–14 y Las posiciones Ep. 2–3). Medir **comentarios por 1000 vistas** frente a Toni n.º 1–8 (2 en ~9.400 vistas = 0,2) y el Ep. 1 (0,7). Primer dato: Toni n.º 9, 1 comentario en 874 vistas (1,1) a las 9 h.
+
+**Idea copiada de otros canales:** las «respuestas en vídeo» a comentarios de YouTube Shorts (el comentario aparece como pegatina en el Short que lo responde y al que comentó le llega un aviso). Lo que copiamos: cuando un episodio tenga un comentario que dé juego, el siguiente de esa serie lo enseña en pantalla en una tarjeta de comentario (sin el nombre del usuario si no es público) y Toni o la voz lo responde en una frase; así el que comenta ve que se le contesta. Las pegatinas de encuesta y de pregunta solo se ponen desde la app al subir (la API no lo permite), así que no las usamos de momento. Fuente: https://blog.youtube/creator-and-artist-stories/grow-youtube-channel-interactive-shorts/
+
+**Pendiente (Miguel):** el dato «Lo vieron / Lo pasaron» de YouTube Studio del Ep. 1 del central, del Toni n.º 8 (el crack) y del Ep. 2 del lateral (sale hoy); y su respuesta sobre el vídeo largo.
+
+### Tras cada vídeo (21-12)
+- **Las posiciones · Ep. 1 · El central** · 72 h: **1.517 vistas** (+22 % sobre la media de Toni a 72 h, 1.153), 43 likes = **28 por 1000** (Toni, 12), 1 comentario, **7 suscriptores = 4,6 por 1000**, se quedan 54 %, 44 s de media sobre 97 (45,6 %). Entre las 24 y las 72 h solo sumó ~100 vistas: vive el primer día, como todo el canal. Mejora para el Ep. 3: la de la decisión de la semana (frases ≤ 7 s y pregunta de nombres fija desde los tipos).
+- **Míster Toni n.º 8 · El crack** · 33 h: **1.040 vistas** (1.031 a ~24 h: −17 % frente a la media de Toni, 1.242), 11 likes = 11 por 1000, 0 comentarios. Analytics aún parcial (13,9 % visto con muy pocas vistas registradas: no vale todavía). Salió a la vez que el largo n.º 2. Mejora: ya aplicada desde el n.º 9 (pregunta de una palabra).
+- **Míster Toni n.º 9 · El primer día del nuevo** · ~9 h: **874 vistas** (el n.º 8 llevaba ~1.005 a las 8 h: −13 %), **15 likes = 17 por 1000** (el mejor de Toni desde la grada) y **1 comentario**, el primero en un Toni desde el n.º 4. Es el primero con pregunta de una palabra («¿titular o suplente?»): buena señal para el experimento. Suscriptores del canal: 35 → 35. Mejora para el siguiente: ninguna nueva (no se cambian dos cosas en la semana del experimento); el n.º 11 mantiene la pregunta de una palabra («¿Bruno o Leo?»).
+- **Vídeo largo n.º 2 · Los sistemas** · 33 h: **3 vistas**, 0 likes. Ver la decisión de la semana.
