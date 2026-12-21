@@ -139,7 +139,7 @@
     const tex = new T3.CanvasTexture(c); tex.anisotropy = 4;
     const grass = new T3.Mesh(new T3.PlaneGeometry(Wd + 10, L + 10), new T3.MeshStandardMaterial({ map: tex, roughness: 1 }));
     grass.rotation.x = -Math.PI / 2; grass.receiveShadow = true; g.add(grass);
-    const outer = new T3.Mesh(new T3.PlaneGeometry(400, 400), mat(0x2f6a36)); outer.rotation.x = -Math.PI / 2; outer.position.y = -.02; outer.receiveShadow = true; g.add(outer);
+    const outer = new T3.Mesh(new T3.PlaneGeometry(400, 400), mat(0x2f6a36)); outer.rotation.x = -Math.PI / 2; outer.position.y = -.25; outer.receiveShadow = true; g.add(outer);
     const lm = basic(0xf2f2f2); const line = (x0, z0, x1, z1) => { const len = Math.hypot(x1 - x0, z1 - z0); const m = new T3.Mesh(new T3.PlaneGeometry(.12, len), lm); m.rotation.x = -Math.PI / 2; m.rotation.z = -Math.atan2(x1 - x0, z1 - z0); m.position.set((x0 + x1) / 2, .01, (z0 + z1) / 2); g.add(m); };
     const hx = Wd / 2, hz = L / 2;
     line(-hx, -hz, hx, -hz); line(-hx, hz, hx, hz); line(-hx, -hz, -hx, hz); line(hx, -hz, hx, hz); line(-hx, 0, hx, 0);
@@ -196,7 +196,7 @@
 
   // ---------------------------------------------------------------- escena, luz y cámara
   W.makeWorld = function (w, h) {
-    const r = new T3.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(w, h); r.setPixelRatio(1);
+    const r = new T3.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true }); r.setSize(w, h); r.setPixelRatio(1);   // v2.1 (21-12): profundidad logarítmica, sin parpadeo del césped en planos altos
     r.shadowMap.enabled = true; r.shadowMap.type = T3.PCFSoftShadowMap; r.outputColorSpace = T3.SRGBColorSpace; r.toneMapping = T3.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
     document.body.appendChild(r.domElement);
     const scene = new T3.Scene(); const cam = new T3.PerspectiveCamera(40, w / h, .05, 900);
