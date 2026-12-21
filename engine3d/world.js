@@ -139,7 +139,11 @@
     const tex = new T3.CanvasTexture(c); tex.anisotropy = 4;
     const grass = new T3.Mesh(new T3.PlaneGeometry(Wd + 10, L + 10), new T3.MeshStandardMaterial({ map: tex, roughness: 1 }));
     grass.rotation.x = -Math.PI / 2; grass.receiveShadow = true; g.add(grass);
-    const outer = new T3.Mesh(new T3.PlaneGeometry(400, 400), mat(0x2f6a36)); outer.rotation.x = -Math.PI / 2; outer.position.y = -.25; outer.receiveShadow = true; g.add(outer);
+    // hierba de fuera: cuatro franjas alrededor del césped, sin pisarlo (v2.1, 21-12: un plano grande debajo del césped se
+    // colaba por encima en los planos altos del render de GitHub y daba fotogramas oscuros sueltos)
+    { const om = mat(0x2f6a36), ex = (Wd + 10) / 2, ez = (L + 10) / 2, R = 200;
+      for (const [x0, x1, z0, z1] of [[-R, -ex, -R, R], [ex, R, -R, R], [-ex, ex, ez, R], [-ex, ex, -R, -ez]]) {
+        const o = new T3.Mesh(new T3.PlaneGeometry(x1 - x0, z1 - z0), om); o.rotation.x = -Math.PI / 2; o.position.set((x0 + x1) / 2, -.02, (z0 + z1) / 2); o.receiveShadow = true; g.add(o); } }
     const lm = basic(0xf2f2f2); const line = (x0, z0, x1, z1) => { const len = Math.hypot(x1 - x0, z1 - z0); const m = new T3.Mesh(new T3.PlaneGeometry(.12, len), lm); m.rotation.x = -Math.PI / 2; m.rotation.z = -Math.atan2(x1 - x0, z1 - z0); m.position.set((x0 + x1) / 2, .01, (z0 + z1) / 2); g.add(m); };
     const hx = Wd / 2, hz = L / 2;
     line(-hx, -hz, hx, -hz); line(-hx, hz, hx, hz); line(-hx, -hz, -hx, hz); line(hx, -hz, hx, hz); line(-hx, 0, hx, 0);
