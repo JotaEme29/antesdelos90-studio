@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:55:15+00:00",
+  "updated": "2026-12-21T06:15:56+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -212,13 +212,13 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 12702,
-      "estimatedMinutesWatched": 2848
+      "views": 12696,
+      "estimatedMinutesWatched": 2803
     },
     {
       "deviceType": "TV",
-      "views": 4257,
-      "estimatedMinutesWatched": 2241
+      "views": 4254,
+      "estimatedMinutesWatched": 2240
     },
     {
       "deviceType": "TABLET",
@@ -234,9 +234,9 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 18788,
-      "estimatedMinutesWatched": 5639,
-      "averageViewPercentage": 54.85
+      "views": 18779,
+      "estimatedMinutesWatched": 5593,
+      "averageViewPercentage": 54.35
     },
     {
       "subscribedStatus": "SUBSCRIBED",
@@ -248,14 +248,14 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 16839,
-      "estimatedMinutesWatched": 4829,
+      "views": 16819,
+      "estimatedMinutesWatched": 4777,
       "averageViewDuration": 29
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1386,
-      "estimatedMinutesWatched": 528,
+      "views": 1397,
+      "estimatedMinutesWatched": 535,
       "averageViewDuration": 44
     },
     {
@@ -394,6 +394,11 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "benja calero",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
       "insightTrafficSourceDetail": "cancion del medellin",
       "views": 2,
       "estimatedMinutesWatched": 1
@@ -404,9 +409,19 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "cdv vs los leones",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
       "insightTrafficSourceDetail": "como cebar una bomba de agua",
       "views": 2,
       "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "cristiano ronaldo prime",
+      "views": 2,
+      "estimatedMinutesWatched": 2
     },
     {
       "insightTrafficSourceDetail": "defensas de futbol",
@@ -417,21 +432,6 @@
       "insightTrafficSourceDetail": "dibujos de navidad",
       "views": 2,
       "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "edits de cruz azul",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "fagundez",
-      "views": 2,
-      "estimatedMinutesWatched": 1
-    },
-    {
-      "insightTrafficSourceDetail": "fortnite",
-      "views": 2,
-      "estimatedMinutesWatched": 1
     }
   ],
   "sugeridos": [
