@@ -18,7 +18,12 @@ const Wd = +(opt('w') || 1080), Hd = +(opt('h') || 1920), FPS = +(opt('fps') || 
   const tj = JSON.parse(fs.readFileSync(timings, 'utf8'));
   await p.evaluate(([T, w, h]) => window.setupStory(T, w, h), [tj.T, Wd, Hd]);
   const cv = p.locator('canvas');
-  const shot = async (t, file) => { await p.evaluate(t => window.renderAt(t), t); await cv.screenshot({ path: file, type: 'jpeg', quality: 92 }); };
+  // v2.1 (21-12): el fotograma se lee del propio lienzo justo después de dibujarlo (gl.finish + toDataURL), no con una captura de
+  // pantalla: en GitHub la captura a veces llegaba con el dibujo a medias (bandas oscuras = parpadeo en los planos altos).
+  const shot = async (t, file) => {
+    const b64 = await p.evaluate(t => { window.renderAt(t); const c = document.querySelector('canvas'); const gl = c.getContext('webgl2') || c.getContext('webgl'); if (gl) gl.finish(); return c.toDataURL('image/jpeg', .92).split(',')[1]; }, t);
+    fs.writeFileSync(file, Buffer.from(b64, 'base64'));
+  };
   const times = opt('times');
   if (times) { for (const t of times.split(',').map(Number)) await shot(t, path.join(out, `t${t.toFixed(2)}.jpg`)); }
   else {

@@ -1,0 +1,22 @@
+# Prueba del motor 3D en el mismo entorno que Publicar (Chromium de Playwright 1.49.1 con SwiftShader):
+# renderiza el tramo del Ep. 2 del lateral donde salía el parpadeo (planos altos de «Al perder») y falla si hay fotogramas oscuros sueltos.
+name: Prueba del motor 3D
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["engine3d/world.js", "engine3d/render3d.cjs", "engine3d/prueba/**"]
+jobs:
+  parpadeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: cd engine3d && npm ci && npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: pip install pillow
+      - name: Renderizar el tramo del parpadeo (Ep. 2, 30–40 s)
+        run: cd engine3d && node render3d.cjs ../queue/2026-12-21-posiciones-ep02-lateral/story3d.js prueba/ep02-timings.json /tmp/f --range 890 1200
+      - name: Contar fotogramas oscuros
+        run: python3 engine3d/prueba/parpadeo.py /tmp/f
