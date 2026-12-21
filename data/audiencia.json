@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:15:56+00:00",
+  "updated": "2026-12-21T16:09:18+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -399,17 +399,7 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "cancion del medellin",
-      "views": 2,
-      "estimatedMinutesWatched": 1
-    },
-    {
       "insightTrafficSourceDetail": "canciones infantiles para dormir",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "cdv vs los leones",
       "views": 2,
       "estimatedMinutesWatched": 0
     },
@@ -424,14 +414,24 @@
       "estimatedMinutesWatched": 2
     },
     {
-      "insightTrafficSourceDetail": "defensas de futbol",
+      "insightTrafficSourceDetail": "futbol",
       "views": 2,
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "dibujos de navidad",
+      "insightTrafficSourceDetail": "giosbr",
       "views": 2,
       "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "meta futbol",
+      "views": 2,
+      "estimatedMinutesWatched": 2
+    },
+    {
+      "insightTrafficSourceDetail": "minecraft",
+      "views": 2,
+      "estimatedMinutesWatched": 1
     }
   ],
   "sugeridos": [

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T06:15:43+00:00",
+  "updated": "2026-12-21T16:09:05+00:00",
   "channel": {
-    "viewCount": "19744",
+    "viewCount": "19759",
     "subscriberCount": "35",
     "hiddenSubscriberCount": false,
     "videoCount": "33"
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 4,
-      "live_views": 1064,
+      "live_views": 1065,
       "live_likes": 21,
       "live_comments": 0,
       "retention": [
@@ -1768,7 +1768,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 3,
-      "live_views": 352,
+      "live_views": 353,
       "live_likes": 15,
       "live_comments": 0,
       "retention": [
@@ -6393,20 +6393,12 @@
           0.0513
         ]
       ],
-      "sources": {
-        "NO_LINK_OTHER": 0,
-        "YT_CHANNEL": 1,
-        "YT_SEARCH": 11,
-        "YT_OTHER_PAGE": 4,
-        "SHORTS": 148
-      },
       "stay": 23.8,
       "r3": 100,
       "r50": 28.0,
       "r100": 8.0,
       "drop_s": 15.5,
       "rel": 0.13,
-      "feed": 90,
       "spk": 0.0,
       "dur": 42
     },
@@ -9917,7 +9909,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 1,
-      "live_views": 104,
+      "live_views": 105,
       "live_likes": 2,
       "live_comments": 0,
       "retention": [
@@ -11663,7 +11655,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 7,
-      "live_views": 1517,
+      "live_views": 1524,
       "live_likes": 43,
       "live_comments": 1,
       "retention": [
@@ -12101,7 +12093,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 1,
-      "live_views": 1062,
+      "live_views": 1064,
       "live_likes": 13,
       "live_comments": 0,
       "retention": [
@@ -12552,7 +12544,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1040,
+      "live_views": 1041,
       "live_likes": 11,
       "live_comments": 0,
       "sources": {
@@ -12569,8 +12561,8 @@
       "title": "El primer día del nuevo: nadie le pasa el balón. ¿Qué haces? · Míster Toni #shorts",
       "published_at": "2026-12-20T21:54:49+00:00",
       "series": "toni",
-      "live_views": 874,
-      "live_likes": 15,
+      "live_views": 896,
+      "live_likes": 16,
       "live_comments": 1,
       "sources": {},
       "feed": 0,
