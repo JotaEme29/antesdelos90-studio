@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "approved",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -28,8 +28,6 @@
   ],
   "music": "music/mixkit/148-mixkit.mp3",
   "error": null,
-  "notes": "Las posiciones · Ep. 2 (formato 3D del 14-12, modelo Ep. 1). Hugo, el 3, lateral izquierdo del equipo de Toni. Lun 21-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 18-12). 19-12: tras la retención del Ep. 1 (caída fuerte en los segundos 4–9 y solo ~12 % llega a la pregunta final; 0 comentarios), se quita la frase de relleno «Si entiendes estos cinco…» y la pregunta final pasa a elegir un nombre. Voz regenerada. 21-12: el primero subido (bfg1vMJdyUM) tenía fotogramas oscuros (parpadeo del motor 3D); Miguel lo borró y se vuelve a renderizar con el motor v2.1.",
-  "replaced_video_id": "bfg1vMJdyUM",
-  "video_id": "5w82pSpq1nk",
-  "uploaded_at": "2026-12-21T11:45:52+00:00"
+  "notes": "Las posiciones · Ep. 2 (formato 3D del 14-12, modelo Ep. 1). Hugo, el 3, lateral izquierdo del equipo de Toni. Lun 21-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 18-12). 19-12: tras la retención del Ep. 1 (caída fuerte en los segundos 4–9 y solo ~12 % llega a la pregunta final; 0 comentarios), se quita la frase de relleno «Si entiendes estos cinco…» y la pregunta final pasa a elegir un nombre. Voz regenerada. 21-12: el primero subido (bfg1vMJdyUM) tenía fotogramas oscuros (parpadeo del motor 3D); Miguel lo borró y se vuelve a renderizar con el motor v2.1. El segundo (5w82pSpq1nk) aún tenía 13 fotogramas oscuros; Miguel lo borró y se renderiza con la hierba de fuera en franjas (prueba en GitHub: 0 oscuros).",
+  "replaced_video_id": "bfg1vMJdyUM 5w82pSpq1nk"
 }
