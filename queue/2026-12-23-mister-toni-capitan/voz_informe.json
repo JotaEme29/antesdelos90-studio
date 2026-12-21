@@ -1,0 +1,74 @@
+[
+ {
+  "p": "Bruno es el mejor del equipo. Leo casi no habla. ¿A quién le das el brazalete de capitán?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Bruno es el mejor del equipo.  Leo casi no habla.  ¿A quién le das el brazalete de capitán?"
+ },
+ {
+  "p": "Toca elegir capitán para lo que queda de temporada. En la charla, Bruno se pone el brazalete, de broma. Todos se ríen. Nadie dice nada.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Toca elegir capitán para lo que queda de temporada.  En la charla Bruno se pone el brazalete, de broma.  Todos se ríen.  Nadie dice nada."
+ },
+ {
+  "p": "Toni casi lo tiene decidido: Bruno. Desde que pasa más el balón, está mejorando. Y con el brazalete, piensa, se motivará del todo. Ese es su error: usar el brazalete como premio.",
+  "score": 0.969,
+  "ok_dur": true,
+  "oido": " Tony casi lo tiene decidido, Bruno, desde que pasa más el balón, está mejorando,  y con el brazalete piensa se motivará del todo.  Ese es su error usar el brazalete como premio."
+ },
+ {
+  "p": "El sábado les marcan un gol. Bruno abre los brazos y le reprocha el gol a Hugo. Leo recoge el balón y lo lleva al centro.",
+  "score": 0.962,
+  "ok_dur": true,
+  "oido": " El sábado les marca un gol. Bruno abre los brazos y le reprocha el gol a Hugo. Leo recoge  el balón y lo lleva al centro."
+ },
+ {
+  "p": "Junta a tres compañeros y les dice: tranquilos, a lo nuestro. Toni lo ve desde el banco.",
+  "score": 0.97,
+  "ok_dur": true,
+  "oido": " Junta tres compañeros y les dice, tranquilos a lo nuestro.  Toni lo ve desde el banco."
+ },
+ {
+  "p": "El lunes, Toni no da ningún nombre. Antes de votar, explica qué hace un capitán. Habla con el árbitro sin protestar. Junta al equipo cuando va mal. Y se fija en el que está triste.",
+  "score": 0.943,
+  "ok_dur": true,
+  "oido": " El lunes Tony no da ningún nombre. Antes de votar explica que hace un capitán. Habla  con el árbitro sin protestar. Junta al equipo cuando va mal y se fija en el que está triste."
+ },
+ {
+  "p": "Votan en papelitos: un nombre y por qué. Toni tiene la última palabra, pero no le hace falta. Sale Leo. Bruno se queda serio.",
+  "score": 0.958,
+  "ok_dur": true,
+  "oido": " votan en papelitos, un nombre y por qué. Tony tiene la última palabra, pero no le hace  falta. Sale Leo, Bruno se queda serio."
+ },
+ {
+  "p": "A solas, Toni le dice: eres el mejor con el balón. Eso no cambia. El brazalete es otra cosa: cuidar a los demás.",
+  "score": 0.957,
+  "ok_dur": true,
+  "oido": " A solas Tony le dice, eres el mejor con el balón, eso no cambia.  El brazalete es otra cosa, cuidar a los demás."
+ },
+ {
+  "p": "Bruno responde: entonces, ¿para qué me esfuerzo? Toni no tiene una respuesta perfecta. Le dice: para ser mejor jugador. Bruno se va sin contestar.",
+  "score": 0.958,
+  "ok_dur": true,
+  "oido": " Bruno responde, entonces, ¿para qué me esfuerzo? Tony no tiene una respuesta perfecta, le dice,  para ser mejor jugador. Bruno se va sin contestar."
+ },
+ {
+  "p": "El sábado, antes del partido, Leo no sabe qué decir. Mira a Bruno y le dice: Bruno, di tú algo. Bruno duda. Y dice: vamos, todos juntos. Leo acaba de hacer de capitán.",
+  "score": 0.954,
+  "ok_dur": true,
+  "oido": " El sábado, antes del partido, Leo no sabe qué decir.  Mira a Bruno y le dice, Bruno dito algo.  Bruno duda y dice, vamos, todos juntos.  Leo acaba de hacer de capitán."
+ },
+ {
+  "p": "El brazalete no es un premio. Es una tarea.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El brazalete no es un premio, es una tarea."
+ },
+ {
+  "p": "Mañana, en Las posiciones: Álex, el pivote. Tu capitán: ¿Bruno o Leo?",
+  "score": 0.917,
+  "ok_dur": true,
+  "oido": " Mañana en las posiciones, Alex el Pivote, tu capitán Bruno o Leo."
+ }
+]
