@@ -218,7 +218,8 @@
     let a = keys[0], b = keys[0];
     for (let i = 0; i < keys.length - 1; i++) if (t >= keys[i][0] && t <= keys[i + 1][0]) { a = keys[i]; b = keys[i + 1]; break; }
     if (t > keys[keys.length - 1][0]) a = b = keys[keys.length - 1];
-    const u = a === b ? 0 : ease((t - a[0]) / Math.max(1e-6, b[0] - a[0]));
+    const cut = b[0] - a[0] < .1;                                    // v2.1 (21-12): tramo corto = corte seco, sin fotograma a medio camino
+    const u = a === b ? 0 : cut ? (t < b[0] ? 0 : 1) : ease((t - a[0]) / Math.max(1e-6, b[0] - a[0]));
     cam.position.set(lerp(a[1][0], b[1][0], u), lerp(a[1][1], b[1][1], u), lerp(a[1][2], b[1][2], u));
     cam.lookAt(lerp(a[2][0], b[2][0], u), lerp(a[2][1], b[2][1], u), lerp(a[2][2], b[2][2], u));
     const f = lerp(a[3] || 40, b[3] || 40, u); if (cam.fov !== f) { cam.fov = f; cam.updateProjectionMatrix(); }
