@@ -7,7 +7,7 @@ Cada vídeo de la cola (Shorts; el largo horizontal, no) se publica en TikTok, I
 - Puesta en marcha (Miguel, una vez, ~15 min):
   1. developers.tiktok.com → entrar con la cuenta de TikTok del canal → *Manage apps* → *Connect an app* (nombre: antesdelos90 studio).
   2. Web, privacidad y condiciones: la web del canal (`site/`, en Vercel): `/`, `/privacidad.html`, `/condiciones.html`.
-  3. Productos: *Login Kit* y *Content Posting API* (activar *Direct Post*). Permisos: `user.info.basic`, `video.upload`, `video.publish`. *Redirect URI*: `https://<la web>/tiktok.html`.
+  3. Productos: *Login Kit* y *Content Posting API* (activar *Direct Post*). Permisos: `user.info.basic` y `video.upload` (21-12: se empieza sin `video.publish` para que la revisión sea más sencilla; para pedirlo después, activar *Direct Post* y conectar con `TIKTOK_SCOPES=user.info.basic,video.upload,video.publish`). *Redirect URI*: `https://<la web>/tiktok.html`.
   4. Enviar la app a revisión (o usar *Sandbox* con su cuenta como usuario de prueba mientras tanto).
   5. En su ordenador: `python pipeline/tiktok_token.py CLIENT_KEY CLIENT_SECRET https://<la web>/tiktok.html` → guarda en GitHub (Settings → Secrets and variables → Actions) `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN` y `STATE_KEY`.
 - TikTok renueva el *refresh token* cada vez: el nuevo se guarda cifrado (con `STATE_KEY`) en `data/tokens/tiktok.enc`.
