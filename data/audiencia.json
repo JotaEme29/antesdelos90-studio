@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:59:58+00:00",
+  "updated": "2026-12-22T14:35:41+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -219,17 +219,17 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 13348,
+      "views": 13347,
       "estimatedMinutesWatched": 2987
     },
     {
       "deviceType": "TV",
-      "views": 4686,
-      "estimatedMinutesWatched": 2748
+      "views": 4684,
+      "estimatedMinutesWatched": 2746
     },
     {
       "deviceType": "TABLET",
-      "views": 1241,
+      "views": 1239,
       "estimatedMinutesWatched": 257
     },
     {
@@ -241,8 +241,8 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 19937,
-      "estimatedMinutesWatched": 6308,
+      "views": 19932,
+      "estimatedMinutesWatched": 6305,
       "averageViewPercentage": 54.56999999999999
     },
     {
@@ -255,8 +255,8 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 17941,
-      "estimatedMinutesWatched": 5469,
+      "views": 17936,
+      "estimatedMinutesWatched": 5466,
       "averageViewDuration": 30
     },
     {
