@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>antesdelos90 studio · Publicar en TikTok</title>
+<style>
+:root{--bg:#0b0d0f;--fg:#f4f6f8;--muted:#9aa3ab;--acc:#ffcc00;--card:#151a1f;--ok:#3ecf8e;--err:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Inter,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px}
+.k{color:var(--acc);font-weight:700;letter-spacing:.08em;font-size:13px;text-transform:uppercase}
+h1{font-size:34px;line-height:1.15;margin:8px 0 10px}p{color:var(--muted)}a{color:var(--acc)}
+.card{background:var(--card);border-radius:14px;padding:20px 22px;margin:22px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#111;border:0;border-radius:10px;padding:12px 20px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+.btn[disabled]{opacity:.5;cursor:default}.btn.ghost{background:transparent;color:var(--muted);border:1px solid #2a3138;padding:8px 14px;font-size:14px}
+.user{display:flex;align-items:center;gap:14px}.user img{width:56px;height:56px;border-radius:50%;background:#222}
+.user b{font-size:19px}.pill{display:inline-block;background:#0f2a1f;color:var(--ok);border-radius:99px;padding:2px 10px;font-size:13px}
+.vid{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #222a31}
+.vid:first-child{border-top:0}.vid span{font-size:15px;word-break:break-all}
+.msg{margin-top:14px;font-weight:600}.msg.ok{color:var(--ok)}.msg.err{color:var(--err)}
+footer{margin-top:40px;font-size:14px;color:var(--muted)}
+</style></head><body><main>
+<div class="k">antesdelos90 studio</div>
+<h1>Publicar los vídeos del canal en TikTok</h1>
+<p>Herramienta interna del canal Antes de los 90. Conecta la cuenta de TikTok del canal, elige uno de nuestros vídeos y se envía a tu bandeja de TikTok como borrador. Desde la app de TikTok lo revisas, escribes el texto y lo publicas tú.</p>
+
+<div class="card" id="step1">
+  <strong>1 · Cuenta de TikTok</strong>
+  <div id="login" style="margin-top:14px">
+    <a class="btn" href="/api/tiktok/login">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.3 1.9 3.9 4.2 4.1v3.3c-1.5.1-2.9-.4-4.2-1.2v6.3c0 3.9-3.3 6.5-6.9 5.9-4.6-.8-5.8-6.8-2-9.2 1.2-.8 2.6-1 4-.8v3.4c-.4-.1-.8-.2-1.2-.1-1.7.2-2.5 2.3-1.3 3.5 1.4 1.4 3.9.4 3.9-1.8V3h3.5z"/></svg>
+      Conectar con TikTok</a>
+  </div>
+  <div id="me" style="display:none;margin-top:14px">
+    <div class="user"><img id="avatar" alt=""><div><b id="name"></b><br><span class="pill">Conectado</span></div></div>
+    <p style="margin:12px 0 0"><a class="btn ghost" href="/api/tiktok/logout">Desconectar</a></p>
+  </div>
+  <div class="msg err" id="err1"></div>
+</div>
+
+<div class="card" id="step2" style="display:none">
+  <strong>2 · Enviar un vídeo a tu bandeja de TikTok</strong>
+  <p style="margin:6px 0 10px">Vídeos ya publicados en nuestro canal de YouTube, listos en formato vertical.</p>
+  <div id="list">Cargando vídeos…</div>
+  <div class="msg" id="msg2"></div>
+</div>
+
+<footer>antesdelos90 studio · <a href="/">Inicio</a> · <a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const err=new URLSearchParams(location.search).get('error'); if(err) $('err1').textContent='No se pudo conectar: '+err;
+function pretty(n){return n.replace(/\.mp4$/,'').replace(/^(\d{4})-(\d\d)-(\d\d)-/,'$3/$2 · ').replace(/-/g,' ');}
+async function poll(id){
+  for(let i=0;i<20;i++){
+    await new Promise(r=>setTimeout(r,3000));
+    const s=await (await fetch('/api/tiktok/status?id='+encodeURIComponent(id))).json();
+    if(s.status==='SEND_TO_USER_INBOX'||s.status==='PUBLISH_COMPLETE'){$('msg2').className='msg ok';$('msg2').textContent='✓ Enviado. Abre la app de TikTok: tienes el vídeo en la notificación de tu bandeja, como borrador.';return;}
+    if(s.status==='FAILED'){$('msg2').className='msg err';$('msg2').textContent='TikTok no pudo procesarlo: '+(s.fail_reason||'');return;}
+    $('msg2').textContent='TikTok está procesando el vídeo… ('+(s.status||'…')+')';
+  }
+}
+async function send(name,btn){
+  document.querySelectorAll('.vid .btn').forEach(b=>b.disabled=true);
+  $('msg2').className='msg';$('msg2').textContent='Enviando «'+pretty(name)+'» a TikTok…';
+  try{
+    const r=await fetch('/api/tiktok/upload',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name})});
+    const d=await r.json(); if(!d.ok) throw new Error(d.error||r.status);
+    await poll(d.publish_id);
+  }catch(e){$('msg2').className='msg err';$('msg2').textContent='Error: '+e.message;}
+  document.querySelectorAll('.vid .btn').forEach(b=>b.disabled=false);
+}
+(async()=>{
+  const me=await (await fetch('/api/tiktok/me')).json();
+  if(!me.connected){ if(me.error) $('err1').textContent=me.error; return; }
+  $('login').style.display='none';$('me').style.display='block';$('step2').style.display='block';
+  $('name').textContent=me.user.display_name; if(me.user.avatar_url) $('avatar').src=me.user.avatar_url;
+  const v=await (await fetch('/api/tiktok/videos')).json();
+  if(!v.videos){$('list').textContent=v.error||'No hay vídeos';return;}
+  $('list').innerHTML='';
+  v.videos.forEach(x=>{const row=document.createElement('div');row.className='vid';
+    const s=document.createElement('span');s.textContent=pretty(x.name)+' · '+(x.size/1048576).toFixed(0)+' MB';
+    const b=document.createElement('button');b.className='btn';b.textContent='Enviar a TikTok';b.onclick=()=>send(x.name,b);
+    row.append(s,b);$('list').append(row);});
+})();
+</script>
+</body></html>
