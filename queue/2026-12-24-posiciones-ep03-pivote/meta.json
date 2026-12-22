@@ -1,0 +1,24 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 3,
+  "publish_at": "2026-12-24T22:00:00+01:00",
+  "title": "El pivote, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 3 #shorts",
+  "hook": "El pivote, ¿qué hace?",
+  "description": "Las posiciones, episodio 3: el pivote (en Argentina, el cinco; en México, el de contención).\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. Con balón, el pivote no tiene que tocar todos los balones: a veces su mejor jugada es moverse, llevarse al rival y dejar libre al interior. Tres tipos de pivote (el que ordena y da pausa, el que recupera balones y el que rompe líneas con un pase) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Rodri, Caicedo o Paredes? Elige uno en comentarios.\n\nEpisodio 4: el interior.\n\n(Álex, el 6, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #pivote #posiciones #tactica #entrenador",
+  "tags": ["pivote", "mediocentro", "volante de contención", "el cinco", "posiciones del fútbol", "qué hace un pivote", "táctica", "fútbol base", "Las posiciones", "antesdelos90"],
+  "sources": [
+    "https://www.espn.com/story/_/id/49648232",
+    "https://www.fcbarcelona.es/es/noticias/4620063/rodri-se-reencuentra-con-el-manchester-city",
+    "https://www.skysports.com/football/news/11668/13445937/moises-caicedo-is-there-a-better-midfielder-than-the-chelsea-star-in-the-premier-league",
+    "https://www.elcomercio.com/deportes/futbol/moises-caicedo-jugador-mas-intercepciones-premier-league/",
+    "https://espndeportes.espn.com/futbol/argentina/nota/_/id/16035582/leandro-paredes-transformo-boca-lider-faro-figura-futbol-argentino",
+    "https://www.tiempoar.com.ar/ta_article/pisala-de-nuevo-paredes-el-as-que-ilumina-el-juego-de-boca/"
+  ],
+  "music": "music/mixkit/140-mixkit.mp3",
+  "error": null,
+  "notes": "Las posiciones · Ep. 3 (formato 3D del 14-12, modelo Ep. 2). Álex, el 6, pivote del equipo de Toni (lo anuncia el Toni n.º 11 del 23-12). Jue 24-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 22-12). Revisión B del especialista (22-12): «no recibir» (concordancia), flecha del giro, rótulos y encuadres. Mejoras de la decisión del 21-12: frases de ≤ 7 s por idea y la pregunta de nombres fija en pantalla desde el tercer tipo. Experimento de la semana: pregunta final de una palabra (un nombre)."
+}
