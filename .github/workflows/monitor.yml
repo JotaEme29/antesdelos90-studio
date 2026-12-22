@@ -29,6 +29,7 @@ jobs:
         run: python pipeline/analytics.py
       - name: Comentarios
         continue-on-error: true
+        env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}" }
         run: python pipeline/comments.py
       - name: Análisis con Gemini (vídeos propios y referencias)
         continue-on-error: true

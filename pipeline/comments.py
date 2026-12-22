@@ -6,9 +6,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, now
 
 def main(yt=None):
+    # La autorización del canal no incluye leer comentarios (falta el permiso youtube.force-ssl): se leen con una clave de
+    # la API de YouTube (secreto YT_API_KEY, los comentarios son públicos). Ver data/gemini.md → «Comentarios».
+    from googleapiclient.discovery import build
     if yt is None:
         from yt import youtube; yt = youtube()
     ch = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    if not os.environ.get("YT_API_KEY"): print("Sin YT_API_KEY: no se leen los comentarios."); return
+    yt = build("youtube", "v3", developerKey=os.environ["YT_API_KEY"], cache_discovery=False)
     p = os.path.join(DATA, "comentarios.json")
     old = {c["id"]: c for c in json.load(open(p))} if os.path.isfile(p) else {}
     tok, n = None, 0
