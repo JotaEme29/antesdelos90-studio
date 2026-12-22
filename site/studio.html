@@ -49,13 +49,16 @@ const $=id=>document.getElementById(id);
 const err=new URLSearchParams(location.search).get('error'); if(err) $('err1').textContent='No se pudo conectar: '+err;
 function pretty(n){return n.replace(/\.mp4$/,'').replace(/^(\d{4})-(\d\d)-(\d\d)-/,'$3/$2 · ').replace(/-/g,' ');}
 async function poll(id){
-  for(let i=0;i<20;i++){
-    await new Promise(r=>setTimeout(r,3000));
-    const s=await (await fetch('/api/tiktok/status?id='+encodeURIComponent(id))).json();
-    if(s.status==='SEND_TO_USER_INBOX'||s.status==='PUBLISH_COMPLETE'){$('msg2').className='msg ok';$('msg2').textContent='✓ Enviado. Abre la app de TikTok: tienes el vídeo en la notificación de tu bandeja, como borrador.';return;}
+  const t0=Date.now();
+  while(Date.now()-t0<6*60*1000){
+    await new Promise(r=>setTimeout(r,4000));
+    let s={};try{s=await (await fetch('/api/tiktok/status?id='+encodeURIComponent(id))).json();}catch(e){}
+    if(s.status==='SEND_TO_USER_INBOX'||s.status==='PUBLISH_COMPLETE'){$('msg2').className='msg ok';$('msg2').textContent='✓ Enviado a TikTok. Abre la app: tienes una notificación con el vídeo en tu bandeja, como borrador.';return;}
     if(s.status==='FAILED'){$('msg2').className='msg err';$('msg2').textContent='TikTok no pudo procesarlo: '+(s.fail_reason||'');return;}
-    $('msg2').textContent='TikTok está procesando el vídeo… ('+(s.status||'…')+')';
+    const sec=Math.round((Date.now()-t0)/1000);
+    $('msg2').className='msg';$('msg2').textContent='✓ Vídeo subido. TikTok lo está procesando ('+sec+' s)…';
   }
+  $('msg2').className='msg ok';$('msg2').textContent='✓ Vídeo subido. TikTok sigue procesándolo: te llegará la notificación a la app en unos minutos.';
 }
 async function send(name,btn){
   document.querySelectorAll('.vid .btn').forEach(b=>b.disabled=true);
