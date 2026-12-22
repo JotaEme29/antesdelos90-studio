@@ -167,3 +167,9 @@ Suscriptores: **35** (20 el 14-12, **+15**: la mejor semana del canal; la anteri
 - **Míster Toni n.º 8 · El crack** · 51 h: 1.042 vistas, 11 likes, 0 comentarios; se quedan y % visto aún parciales.
 - **Míster Toni n.º 7 · El descanso** · 75 h: **1.065 vistas** (media de Toni a 72 h, 1.153: −8 %), se quedan/visto 49 % (Analytics), 1 suscriptor.
 - Experimento 21–27 (pregunta de una palabra), primer dato: comentarios por 1000 vistas **3,4 en el Ep. 2 y 1,1 en el Toni n.º 9**, frente a 0,2 de Toni n.º 1–8 y 0,7 del Ep. 1.
+
+### Demanda (23-12, a petición de Miguel: «ir leyendo esto para pegarnos a la demanda del público»)
+- Suscriptores del canal: 35 (21-12, 16:09 UTC) → 39 (22-12, 01:00) → 44 (14:35) → **48 (23:31)**: +13 en ~31 h, casi todo tras Las posiciones Ep. 2 (1.353 vistas, 49 likes, 3 comentarios). Estimación ≈ 9–10 suscriptores por 1000 vistas; Analytics lo confirmará en 1–3 días. Ep. 1: 5,3 por 1000. Míster Toni: 0–1,4 por 1000. Vídeo largo n.º 2: 9 vistas.
+- Lectura: el público se suscribe por la guía que explica el juego (las posiciones, una a una); Toni da alcance diario pero casi no suscribe. El objetivo de 50 para el 03-01 se alcanzará antes de tiempo.
+- Propuesta a Miguel (pendiente de su decisión): un tercer episodio de Las posiciones a la semana, el sábado en lugar del vídeo largo, y mantener a Toni los demás días.
+- Desde hoy: comentarios en `data/comentarios.md` (cuando esté `YT_API_KEY`) y análisis de Gemini por vídeo en `data/analisis/` (cuando esté `GEMINI_API_KEY`).
