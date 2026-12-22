@@ -2,7 +2,7 @@ name: Vigilar y medir
 on:
   push:
     branches: [main]
-    paths: ["pipeline/analytics.py", "pipeline/check.py", ".github/workflows/monitor.yml"]
+    paths: ["pipeline/analytics.py", "pipeline/check.py", "pipeline/comments.py", "pipeline/video_insights.py", "data/referencias.txt", ".github/workflows/monitor.yml"]
   schedule:
     - cron: "43 */6 * * *"      # cada 6 horas
   workflow_dispatch: {}
@@ -27,6 +27,16 @@ jobs:
         run: python pipeline/check.py
       - name: Estadísticas
         run: python pipeline/analytics.py
+      - name: Comentarios
+        continue-on-error: true
+        run: python pipeline/comments.py
+      - name: Análisis con Gemini (vídeos propios y referencias)
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python pipeline/video_insights.py
       - name: Guardar
         run: |
           git config user.name "antesdelos90-bot"; git config user.email "actions@users.noreply.github.com"

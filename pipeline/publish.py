@@ -77,6 +77,17 @@ def main():
         print("→", slug)
         try:
             path = os.path.join(d, "video.mp4") if m.get("format") in ("long", "file") else render(slug, d, voice=bool(m.get("voice")), fmt=m.get("format", "short"))
+            # 23-12: Gemini ve el vídeo terminado; un fallo grave (parpadeo, texto cortado, voz cortada…) frena la subida.
+            # Si Gemini no está configurado o falla, se sube igual (la revisión ayuda, no bloquea por sí sola).
+            if os.environ.get("GEMINI_API_KEY") and m.get("format") != "long":
+                try:
+                    import review_video
+                    rv = review_video.review(d, path)
+                    print(f"  revisión Gemini ({rv.get('modelo')}): nota {rv.get('nota')}, {len(rv.get('problemas', []))} problemas, {len(rv['graves'])} graves")
+                    if rv["graves"] and not m.get("review_override"):
+                        m.update(status="failed", error="Revisión de vídeo (Gemini), fallos graves: " + review_video.resumen(rv)); fails += 1
+                        print("  FRENADO:", m["error"]); save_meta(d, m); continue
+                except Exception as e: print("  revisión Gemini no disponible:", str(e)[:300])
             # 17-12: el 3D tarda ~40 min y la conexión abierta antes caducaba («Broken pipe» al subir el Ep. 1).
             # Conexión nueva después de renderizar y hasta 3 intentos si se corta (sin vídeo creado no hay duplicado).
             for intento in range(3):

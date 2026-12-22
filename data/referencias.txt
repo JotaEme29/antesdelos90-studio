@@ -1,0 +1,3 @@
+# Shorts de otros canales que funcionan, para que Gemini los analice (una URL de YouTube por línea, opcional « | nota»).
+# Cada semana la rutina añade 2–3 (táctica, entrenamiento, historias de vestuario, «todas las posiciones explicadas»).
+# Ejemplo: https://www.youtube.com/shorts/XXXXXXXXXXX | gancho muy bueno en el primer segundo
