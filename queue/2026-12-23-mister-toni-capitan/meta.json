@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -24,5 +24,7 @@
   ],
   "music": "music/mixkit/282-mixkit.mp3",
   "error": null,
-  "notes": "Míster Toni n.º 11 (3D, voz clonada). Mié 23-12, 22:00. Bruno (el 10, del n.º 8), Leo (el 4, central, capitán), Hugo (el 3). Cierre: «Mañana, en Las posiciones: Álex, el pivote» (Ep. 3, jue 24-12; Álex, el 6, nuevo). Pregunta final de una palabra (Bruno / Leo), igual en voz, pantalla y comentario fijado."
+  "notes": "Míster Toni n.º 11 (3D, voz clonada). Mié 23-12, 22:00. Bruno (el 10, del n.º 8), Leo (el 4, central, capitán), Hugo (el 3). Cierre: «Mañana, en Las posiciones: Álex, el pivote» (Ep. 3, jue 24-12; Álex, el 6, nuevo). Pregunta final de una palabra (Bruno / Leo), igual en voz, pantalla y comentario fijado.",
+  "video_id": "ZNVtRWAZRK4",
+  "uploaded_at": "2026-12-22T22:14:42+00:00"
 }
