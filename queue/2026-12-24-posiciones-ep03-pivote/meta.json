@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "approved",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -9,7 +9,18 @@
   "title": "El pivote, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 3 #shorts",
   "hook": "El pivote, ¿qué hace?",
   "description": "Las posiciones, episodio 3: el pivote (en Argentina, el cinco; en México, el de contención).\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. Con balón, el pivote no tiene que tocar todos los balones: a veces su mejor jugada es moverse, llevarse al rival y dejar libre al interior. Tres tipos de pivote (el que ordena y da pausa, el que recupera balones y el que rompe líneas con un pase) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Rodri, Caicedo o Paredes? Elige uno en comentarios.\n\nEpisodio 4: el interior.\n\n(Álex, el 6, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #pivote #posiciones #tactica #entrenador",
-  "tags": ["pivote", "mediocentro", "volante de contención", "el cinco", "posiciones del fútbol", "qué hace un pivote", "táctica", "fútbol base", "Las posiciones", "antesdelos90"],
+  "tags": [
+    "pivote",
+    "mediocentro",
+    "volante de contención",
+    "el cinco",
+    "posiciones del fútbol",
+    "qué hace un pivote",
+    "táctica",
+    "fútbol base",
+    "Las posiciones",
+    "antesdelos90"
+  ],
   "sources": [
     "https://www.espn.com/story/_/id/49648232",
     "https://www.fcbarcelona.es/es/noticias/4620063/rodri-se-reencuentra-con-el-manchester-city",
