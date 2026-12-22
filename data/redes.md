@@ -10,6 +10,7 @@ Cada vídeo de la cola (Shorts; el largo horizontal, no) se publica en TikTok, I
   3. Productos: *Login Kit* y *Content Posting API* (activar *Direct Post*). Permisos: `user.info.basic` y `video.upload` (21-12: se empieza sin `video.publish` para que la revisión sea más sencilla; para pedirlo después, activar *Direct Post* y conectar con `TIKTOK_SCOPES=user.info.basic,video.upload,video.publish`). *Redirect URI*: `https://<la web>/tiktok.html`.
   4. Enviar la app a revisión (o usar *Sandbox* con su cuenta como usuario de prueba mientras tanto).
   5. En su ordenador: `python pipeline/tiktok_token.py CLIENT_KEY CLIENT_SECRET https://<la web>/tiktok.html` → guarda en GitHub (Settings → Secrets and variables → Actions) `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN` y `STATE_KEY`.
+- **22-12-2026: funciona con las claves del Sandbox.** TikTok rechazó la app en Production («Applications intended strictly for personal, testing, or internal company use are not eligible»): es interna, así que no se vuelve a enviar. La cuenta antesdelos90 es *target user* del Sandbox; los secretos de GitHub y las variables de Vercel llevan las claves del Sandbox. Solo modo `inbox` (borrador); `direct` no está disponible. Primera prueba OK: Ep. 2 lateral → bandeja (SEND_TO_USER_INBOX).
 - TikTok renueva el *refresh token* cada vez: el nuevo se guarda cifrado (con `STATE_KEY`) en `data/tokens/tiktok.enc`.
 
 ## Meta (Instagram y Facebook)
