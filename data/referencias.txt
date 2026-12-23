@@ -1,5 +1,6 @@
 # Shorts de otros canales que funcionan, para que Gemini los analice (una URL de YouTube por línea, opcional « | nota»).
 # Cada semana la rutina añade 2–3 (táctica, entrenamiento, historias de vestuario, «todas las posiciones explicadas»).
+# Desde el 23-12 (14:20), con GEMINI_API_KEY y YT_API_KEY puestas por Miguel.
 # Ejemplo: https://www.youtube.com/shorts/XXXXXXXXXXX | gancho muy bueno en el primer segundo
 https://www.youtube.com/shorts/c3pNlyqV3_Y | todas las posiciones en 40 s: ritmo y cómo cambia de puesto (Las posiciones)
 https://www.youtube.com/shorts/xEQ8qsWUqN4 | posiciones explicadas en inglés: gancho y rótulos (Las posiciones)
