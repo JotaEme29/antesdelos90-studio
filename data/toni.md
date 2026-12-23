@@ -25,3 +25,5 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 
 ## Próximos (en orden; se pueden cambiar si Miguel trae una idea)
 - El árbitro de 16 años y la grada (padres)
+- El que llega siempre tarde: ¿castigo o conversación? (jugadores)
+- El grupo de mensajes de los padres después de una derrota (padres)
