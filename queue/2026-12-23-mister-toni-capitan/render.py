@@ -135,6 +135,6 @@ if __name__ == "__main__":
                 list(ex.map(render3d, [[FR, "--range", "0", str(half)], [FR, "--range", str(half), str(n + 1)]]))
         sfx = out + ".sfx.wav"
         C.sfx_track(sfx, TOTAL, whooshes=[T[k] - .1 for k in ("TOCA", "DECIDE", "SAB", "LUN", "SOLAS", "SAB2", "SIG")], hits=[T["ERROR"], T["SALE"]])
-        music = os.environ.get("MUSIC", os.path.join(ROOT, "music", "mixkit", "282-mixkit.mp3"))
+        music = os.environ.get("MUSIC", os.path.join(ROOT, "music", "mixkit", "738-mixkit.mp3"))
         C.encode(lambda t: scene(min(t, TOTAL - 1 / FPS)), TOTAL, out, music, sfx, gain=-14 if V.wav else -8, voice=V.wav)
         os.path.exists(sfx) and os.remove(sfx)
