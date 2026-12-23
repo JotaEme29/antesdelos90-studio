@@ -13,6 +13,7 @@ const Wd = +(opt('w') || 1080), Hd = +(opt('h') || 1920), FPS = +(opt('fps') || 
   p.on('pageerror', e => { console.error('ERROR en la historia:', e.message); process.exit(1); });
   await p.setContent('<html><body style="margin:0;background:#000"></body></html>');
   await p.addScriptTag({ path: path.join(__dirname, 'node_modules/three/build/three.min.js') });
+  await p.addScriptTag({ content: `window.MOTOR3D = ${JSON.stringify(process.env.MOTOR3D || 'v2')};` });   // v3 (23-12): MOTOR3D=v3
   await p.addScriptTag({ path: path.join(__dirname, 'world.js') });
   await p.addScriptTag({ path: path.resolve(story) });
   const tj = JSON.parse(fs.readFileSync(timings, 'utf8'));
