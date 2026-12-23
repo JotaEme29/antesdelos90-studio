@@ -1,6 +1,6 @@
 # Informe @antesdelos90 · 2026-12-23
 
-Suscriptores: 49 · Vistas totales: 22531 · Vídeos: 35
+Suscriptores: 50 · Vistas totales: 22531 · Vídeos: 35
 
 Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va 1-3 días por detrás.
 
@@ -15,7 +15,7 @@ Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va
 | [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 931 h | 1105 | 359 | 21 | 0 | 411 | 43 | 57.8 | 4 |
 | [¿Cuántas horas trabaja un entrenador de fútbol base? · Míster Toni #shorts](https://youtu.be/_64Xiw5I_rs) | 208 h | 1098 | 1036 | 13 | 1 | 393 | 29 | 56.0 | 0 |
 | [El crack que no pasa el balón: ¿lo dejas jugar o le pides que pase? · Míster Toni #shorts](https://youtu.be/5i0dy8sjKk4) | 88 h | 1091 | 1031 | 14 | 0 | 510 | 37 | 49.6 | 0 |
-| [Perdiendo 0-2 al descanso: ¿gritar o una sola idea? · Míster Toni #shorts](https://youtu.be/VqKB3Zai150) | 112 h | 1079 | 988 | 14 | 0 | 532 | 39 | 49.5 | 1 |
+| [Perdiendo 0-2 al descanso: ¿gritar o una sola idea? · Míster Toni #shorts](https://youtu.be/VqKB3Zai150) | 112 h | 1080 | 988 | 14 | 0 | 532 | 39 | 49.5 | 1 |
 | [¿El entrenador tiene algo contra ti? · Míster Toni #shorts](https://youtu.be/YyW6frezLuc) | 184 h | 1053 | 1027 | 13 | 0 | 326 | 30 | 60.2 | 0 |
 | [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 576 h | 1016 | 948 | 14 | 0 | 182 | 19 | 50.7 | 4 |
 | [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 499 h | 990 | – | 8 | 0 | 451 | 39 | 58.3 | 1 |
@@ -27,7 +27,7 @@ Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va
 | [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 913 h | 504 | 431 | 5 | 0 | 59 | 18 | 55.6 | 2 |
 | [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 648 h | 488 | 221 | 1 | 0 | 48 | 13 | 31.4 | 0 |
 | [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 937 h | 457 | 204 | 5 | 0 | 52 | 15 | 48.0 | 0 |
-| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 883 h | 366 | 26 | 15 | 0 | 168 | 57 | 71.7 | 3 |
+| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 883 h | 369 | 26 | 15 | 0 | 168 | 57 | 71.7 | 3 |
 | [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 696 h | 259 | 95 | 2 | 0 | 14 | 11 | 25.7 | 1 |
 | [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 907 h | 252 | 228 | 7 | 0 | 96 | 43 | 59.0 | 0 |
 | [De 1.ª Federación y tumbó al Levante: así se castiga un mal despeje #shorts](https://youtu.be/-WuyzmcZ7DU) | 496 h | 220 | 136 | 2 | 0 | 48 | 31 | 76.1 | 0 |
@@ -39,7 +39,7 @@ Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va
 | [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 720 h | 103 | 98 | 1 | 0 | 6 | 15 | 29.2 | 0 |
 | [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 793 h | 100 | 32 | 3 | 0 | 24 | 27 | 87.3 | 0 |
 | [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 835 h | 50 | 23 | 1 | 0 | 62 | 175 | 548.2 | 1 |
-| [El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados](https://youtu.be/wXRuh25S5a8) | 979 h | 45 | – | 3 | 1 | 38 | 87 | 40.7 | 0 |
+| [El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados](https://youtu.be/wXRuh25S5a8) | 980 h | 45 | – | 3 | 1 | 38 | 87 | 40.7 | 0 |
 | [4-4-2, 4-3-3, 4-2-3-1 y 3-5-2: los sistemas de juego explicados por un entrenador](https://youtu.be/Y-5GmGGCRvE) | 90 h | 11 | 3 | 0 | 0 | 9 | 192 | 47.0 | 0 |
 
 ## En el canal pero fuera de la cola

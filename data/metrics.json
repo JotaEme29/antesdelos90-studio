@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T13:30:02+00:00",
+  "updated": "2026-12-23T13:40:36+00:00",
   "channel": {
     "viewCount": "22531",
-    "subscriberCount": "49",
+    "subscriberCount": "50",
     "hiddenSubscriberCount": false,
     "videoCount": "35"
   },
@@ -1768,7 +1768,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 3,
-      "live_views": 366,
+      "live_views": 369,
       "live_likes": 15,
       "live_comments": 0,
       "retention": [
@@ -12102,7 +12102,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 1,
-      "live_views": 1079,
+      "live_views": 1080,
       "live_likes": 14,
       "live_comments": 0,
       "retention": [
