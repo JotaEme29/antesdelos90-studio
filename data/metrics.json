@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T06:30:51+00:00",
+  "updated": "2026-12-23T12:59:08+00:00",
   "channel": {
-    "viewCount": "22222",
+    "viewCount": "22531",
     "subscriberCount": "49",
     "hiddenSubscriberCount": false,
     "videoCount": "35"
@@ -21,7 +21,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 456,
+      "live_views": 457,
       "live_likes": 5,
       "live_comments": 0,
       "retention": [
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 4,
-      "live_views": 1095,
+      "live_views": 1105,
       "live_likes": 21,
       "live_comments": 0,
       "retention": [
@@ -1768,7 +1768,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 3,
-      "live_views": 366,
+      "live_views": 369,
       "live_likes": 15,
       "live_comments": 0,
       "retention": [
@@ -11226,7 +11226,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 2,
-      "live_views": 1438,
+      "live_views": 1439,
       "live_likes": 18,
       "live_comments": 0,
       "retention": [
@@ -11664,7 +11664,7 @@
       "comments": 1,
       "shares": 3,
       "subscribersGained": 8,
-      "live_views": 1537,
+      "live_views": 1538,
       "live_likes": 43,
       "live_comments": 1,
       "retention": [
@@ -12097,12 +12097,12 @@
       "views": 1061,
       "estimatedMinutesWatched": 532,
       "averageViewDuration": 39,
-      "averageViewPercentage": 49.52,
+      "averageViewPercentage": 49.51,
       "likes": 13,
       "comments": 0,
       "shares": 0,
       "subscribersGained": 1,
-      "live_views": 1079,
+      "live_views": 1080,
       "live_likes": 14,
       "live_comments": 0,
       "retention": [
@@ -12566,7 +12566,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1085,
+      "live_views": 1091,
       "live_likes": 14,
       "live_comments": 0,
       "retention": [
@@ -13003,7 +13003,7 @@
       "comments": 1,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1211,
+      "live_views": 1217,
       "live_likes": 20,
       "live_comments": 1,
       "retention": [
@@ -13432,8 +13432,8 @@
       "title": "El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts",
       "published_at": "2026-12-22T00:59:44+00:00",
       "series": "posiciones",
-      "live_views": 1496,
-      "live_likes": 53,
+      "live_views": 1559,
+      "live_likes": 54,
       "live_comments": 3,
       "sources": {},
       "feed": 0,
@@ -13446,7 +13446,7 @@
       "title": "Su hijo jugó 10 minutos y el padre te espera a la salida: ¿qué le dices? · Míster Toni #shorts",
       "published_at": "2026-12-22T23:31:39+00:00",
       "series": "toni",
-      "live_views": 561,
+      "live_views": 596,
       "live_likes": 8,
       "live_comments": 0,
       "sources": {},
