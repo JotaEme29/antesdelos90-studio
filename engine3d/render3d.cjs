@@ -13,7 +13,13 @@ const Wd = +(opt('w') || 1080), Hd = +(opt('h') || 1920), FPS = +(opt('fps') || 
   p.on('pageerror', e => { console.error('ERROR en la historia:', e.message); process.exit(1); });
   await p.setContent('<html><body style="margin:0;background:#000"></body></html>');
   await p.addScriptTag({ path: path.join(__dirname, 'node_modules/three/build/three.min.js') });
-  await p.addScriptTag({ content: `window.MOTOR3D = ${JSON.stringify(process.env.MOTOR3D || 'v2')};` });   // v3 (23-12): MOTOR3D=v3
+  // motor: MOTOR3D (variable de entorno) > "motor3d" en meta.json > v3 para lo que sale desde el 28-12-2026 (Miguel, 23-12: «activamos
+  // el v3 a partir del interior») > v2
+  let motor = process.env.MOTOR3D;
+  if (!motor) { try { const m = JSON.parse(fs.readFileSync(path.join(path.dirname(path.resolve(story)), 'meta.json'), 'utf8'));
+    motor = m.motor3d || ((m.publish_at || '') >= '2026-12-28' ? 'v3' : 'v2'); } catch (e) { motor = 'v2'; } }
+  console.log('motor 3D:', motor);
+  await p.addScriptTag({ content: `window.MOTOR3D = ${JSON.stringify(motor)};` });
   await p.addScriptTag({ path: path.join(__dirname, 'world.js') });
   await p.addScriptTag({ path: path.resolve(story) });
   const tj = JSON.parse(fs.readFileSync(timings, 'utf8'));
