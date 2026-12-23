@@ -19,6 +19,7 @@ def _req(url, data=None, headers=None, method=None, timeout=600):
         raise RuntimeError(f"Gemini {e.code}: {e.read().decode(errors='replace')[:400]}")
 
 _MODEL = None
+_ALT = None
 def model():
     """GEMINI_MODEL o el más nuevo de la familia pro (después flash) que tenga generateContent."""
     global _MODEL
@@ -30,9 +31,14 @@ def model():
     def ver(m):
         try: return float(m.split("-")[1])
         except ValueError: return 0.0
-    for fam in ("pro", "flash"):
+    global _ALT
+    best = {}
+    for fam in ("flash", "pro"):
         c = sorted([m for m in ms if f"-{fam}" in m], key=lambda m: (ver(m), "preview" not in m, m))
-        if c: _MODEL = c[-1]; return _MODEL
+        if c: best[fam] = c[-1]
+    if best:
+        _MODEL = best.get("flash") or best["pro"]; _ALT = best.get("pro") if _MODEL != best.get("pro") else None
+        print("Gemini: modelo", _MODEL, "(alternativa:", _ALT, ")", flush=True); return _MODEL
     raise RuntimeError("No hay ningún modelo Gemini disponible con esta clave")
 
 def upload(path, mime="video/mp4"):
@@ -55,7 +61,7 @@ def delete(name):
     try: _req(f"{API}/v1beta/{name}", method="DELETE")
     except Exception: pass
 
-def ask_json(prompt, video_uri=None, mime="video/mp4", youtube_url=None, retries=2):
+def ask_json(prompt, video_uri=None, mime="video/mp4", youtube_url=None, retries=1, timeout=240):
     """Pregunta con un vídeo (archivo subido o enlace de YouTube público) y devuelve el JSON de la respuesta."""
     parts = []
     if video_uri: parts.append({"file_data": {"mime_type": mime, "file_uri": video_uri}})
@@ -65,9 +71,12 @@ def ask_json(prompt, video_uri=None, mime="video/mp4", youtube_url=None, retries
     last = None
     for i in range(retries + 1):
         try:
-            body, _ = _req(f"{API}/v1beta/models/{model()}:generateContent", data=req, timeout=900)
+            m = model() if i == 0 or not _ALT else _ALT
+            print(f"Gemini: pregunta a {m} (intento {i + 1})", flush=True); t0 = time.time()
+            body, _ = _req(f"{API}/v1beta/models/{m}:generateContent", data=req, timeout=timeout)
+            print(f"Gemini: respuesta en {time.time() - t0:.0f} s", flush=True)
             r = json.loads(body); txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
             return json.loads(txt)
         except (RuntimeError, KeyError, json.JSONDecodeError, OSError) as e:
-            last = e; time.sleep(10 * (i + 1))
+            last = e; print("Gemini: fallo:", str(e)[:300], flush=True); time.sleep(10 * (i + 1))
     raise RuntimeError(f"Gemini no respondió bien: {last}")

@@ -67,7 +67,7 @@ def md(title, url, r, extra=""):
 
 def main():
     if not gemini.key(): print("Sin GEMINI_API_KEY: no hay análisis con Gemini."); return
-    os.makedirs(OUT, exist_ok=True); maxn = int(os.environ.get("ANALISIS_MAX", "3")); done = 0
+    os.makedirs(OUT, exist_ok=True); maxn = int(os.environ.get("ANALISIS_MAX", "3")); print("Gemini: hasta", maxn, "análisis en esta pasada", flush=True); done = 0
     met = json.load(open(os.path.join(DATA, "metrics.json")))
     vs = met["videos"]; st = [v["stay"] for v in vs if v.get("stay")]; sp = [v.get("spk", 0) for v in vs if v.get("views")]
     avg_stay = round(sum(st) / len(st), 1) if st else "–"; avg_spk = round(sum(sp) / len(sp), 1) if sp else "–"
@@ -76,7 +76,7 @@ def main():
         f = os.path.join(OUT, v["slug"] + ".md")
         if os.path.isfile(f) or not v.get("retention") or not v.get("dur") or not v.get("published_at"): continue
         if now() - dt.datetime.fromisoformat(v["published_at"].replace("Z", "+00:00")) < dt.timedelta(hours=48): continue
-        url = f"https://www.youtube.com/watch?v={v['id']}"
+        url = f"https://www.youtube.com/watch?v={v['id']}"; print("análisis de", v["slug"], url, flush=True)
         try:
             r = gemini.ask_json(PROPIO.format(title=v["title"], series=v.get("series") or "–", dur=v["dur"], views=v.get("views") or v.get("live_views"),
                                               stay=v.get("stay", "–"), spk=v.get("spk", "–"), avg_stay=avg_stay, avg_spk=avg_spk,
