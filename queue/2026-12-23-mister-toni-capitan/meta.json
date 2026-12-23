@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -25,5 +25,7 @@
   "music": "music/mixkit/738-mixkit.mp3",
   "error": null,
   "notes": "Míster Toni n.º 11 (3D, voz clonada). Mié 23-12, 22:00. Bruno (el 10, del n.º 8), Leo (el 4, central, capitán), Hugo (el 3). Cierre: «Mañana, en Las posiciones: Álex, el pivote» (Ep. 3, jue 24-12; Álex, el 6, nuevo). Pregunta final de una palabra (Bruno / Leo), igual en voz, pantalla y comentario fijado. 23-12: la música apenas se oía en YouTube (tema 282 con pausas, 21 dB bajo la voz); Miguel borra el programado (ZNVtRWAZRK4) y se rehace con la mezcla nueva del motor (música igualada, ~13 dB bajo la voz) y el tema 738.",
-  "replaced_video_id": "ZNVtRWAZRK4"
+  "replaced_video_id": "ZNVtRWAZRK4",
+  "video_id": "ziqgYDNY3aM",
+  "uploaded_at": "2026-12-23T11:29:59+00:00"
 }
