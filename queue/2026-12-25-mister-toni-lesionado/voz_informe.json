@@ -1,0 +1,86 @@
+[
+ {
+  "p": "Nico se lesiona y deja de venir. ¿Es cosa suya o de su entrenador?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Nico se lesiona y deja de venir, ¿es cosa suya o de su entrenador?"
+ },
+ {
+  "p": "Es jueves. Nico se tuerce el tobillo en un rondo. Un esguince: varias semanas sin jugar.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " es jueves, Nico se tuerce el tobillo en un rondo, un esguince varias semanas sin jugar."
+ },
+ {
+  "p": "Toni le manda un mensaje: mejórate, ya volverás. Y se olvida.",
+  "score": 0.909,
+  "ok_dur": true,
+  "oido": " Toni le manda un mensaje, mejorate ya volverás y se olvida."
+ },
+ {
+  "p": "La primera semana, todos preguntan por él. Luego otro juega en su banda. Y ya nadie pregunta.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " La primera semana todos preguntan por él, luego otro juega en su banda y ya nadie pregunta."
+ },
+ {
+  "p": "Tres semanas después, en la charla antes del partido, Toni cuenta cuántos son. Falta uno. Nadie lo había notado. Ni Toni.",
+  "score": 0.857,
+  "ok_dur": true,
+  "oido": " Tres semanas después, en la charla antes del partido, Tony cuenta cuánto son.  Falta uno, nadie lo había notado ni Tony."
+ },
+ {
+  "p": "Ese es su error: para él, el equipo eran los que juegan.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ese es su error, para él el equipo eran los que juegan."
+ },
+ {
+  "p": "Esa tarde llama a casa y habla con Nico. No le pregunta cuándo vuelve. Le pregunta: ¿cómo estás?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Esa tarde llama a casa y habla con Nico.  No le pregunta cuándo vuelve.  Le pregunta, ¿cómo estás?"
+ },
+ {
+  "p": "Nico le dice: pensé que si no podía jugar, no tenía que venir.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Nico le dice, pensé que si no podía jugar, no tenía que venir."
+ },
+ {
+  "p": "Toni responde: puedes venir cuando quieras, si el médico y tu familia lo ven bien.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Toni responde, puedes venir cuando quieras si el médico y tu familia lo ven bien."
+ },
+ {
+  "p": "El jueves, Nico se sienta junto a Toni. Toni le da una tarea: mira la banda izquierda y luego me cuentas.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El jueves, Nico se sienta junto a Toni, Toni le da una tarea, mira la banda izquierda y luego me cuentas."
+ },
+ {
+  "p": "El sábado, Nico está con el equipo, con su ropa del club. En el descanso, Toni le pregunta: ¿qué ves?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El sábado Nico está con el equipo con su ropa del club.  En el descanso Toni le pregunta qué ves."
+ },
+ {
+  "p": "Nico dice: Hugo sube y nadie le cubre la espalda. Toni se lo dice a Álex. Y Álex se queda a cubrirla.",
+  "score": 0.864,
+  "ok_dur": true,
+  "oido": " Nico dice Hugo sube y nadie le cubre la espalda. Tony se lo dice a Alex y Alex se queda a cubrirla."
+ },
+ {
+  "p": "Un lesionado no deja de ser del equipo.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Un lesionado no deja de ser del equipo."
+ },
+ {
+  "p": "Mañana, en Míster Toni: el árbitro de dieciséis años. Un chico lesionado, sin jugar: ¿al campo o a casa?",
+  "score": 0.842,
+  "ok_dur": true,
+  "oido": " Mañana en Mr. Tony, el árbitro de 16 años, un chico lesionado sin jugar, al campo o a casa."
+ }
+]
