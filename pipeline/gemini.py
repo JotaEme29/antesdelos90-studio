@@ -27,7 +27,7 @@ def model():
     if os.environ.get("GEMINI_MODEL"): _MODEL = os.environ["GEMINI_MODEL"]; return _MODEL
     body, _ = _req(f"{API}/v1beta/models?pageSize=200")
     ms = [m["name"].split("/", 1)[1] for m in json.loads(body).get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
-    ms = [m for m in ms if m.startswith("gemini-") and not any(x in m for x in ("tts", "image", "embedding", "live", "audio", "lite", "exp", "learnlm", "robotics", "computer"))]
+    ms = [m for m in ms if m.startswith("gemini-") and not any(x in m for x in ("tts", "image", "embedding", "live", "audio", "lite", "exp", "learnlm", "robotics", "computer", "customtools"))]
     def ver(m):
         try: return float(m.split("-")[1])
         except ValueError: return 0.0
@@ -37,7 +37,7 @@ def model():
         c = sorted([m for m in ms if f"-{fam}" in m], key=lambda m: (ver(m), "preview" not in m, m))
         if c: best[fam] = c[-1]
     if best:
-        _MODEL = best.get("flash") or best["pro"]; _ALT = best.get("pro") if _MODEL != best.get("pro") else None
+        _MODEL = best.get("flash") or best["pro"]; _ALT = None   # el «pro» no tiene cuota gratuita (429): si falla, se reintenta el mismo
         print("Gemini: modelo", _MODEL, "(alternativa:", _ALT, ")", flush=True); return _MODEL
     raise RuntimeError("No hay ningún modelo Gemini disponible con esta clave")
 
@@ -78,5 +78,5 @@ def ask_json(prompt, video_uri=None, mime="video/mp4", youtube_url=None, retries
             r = json.loads(body); txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
             return json.loads(txt)
         except (RuntimeError, KeyError, json.JSONDecodeError, OSError) as e:
-            last = e; print("Gemini: fallo:", str(e)[:300], flush=True); time.sleep(10 * (i + 1))
+            last = e; print("Gemini: fallo:", str(e)[:300], flush=True); time.sleep(30 * (i + 1))
     raise RuntimeError(f"Gemini no respondió bien: {last}")

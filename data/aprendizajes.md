@@ -181,3 +181,12 @@ Suscriptores: **35** (20 el 14-12, **+15**: la mejor semana del canal; la anteri
 - **Míster Toni n.º 8 · El crack** · 81 h (cierre a 72 h): **1.085 vistas** (media de Toni a 72 h, 1.153: −6 %), 14 likes, 0 comentarios, se quedan 54,9 %, retención final 7 %, mayor caída en el segundo 6, 0 suscriptores.
 - **Vídeo largo n.º 2 · Los sistemas** · 83 h: **11 vistas**. Sin respuesta de Miguel a la propuesta de pausar el largo: se prepara el n.º 3 (sáb 26-12, «Las fases del juego»), como se acordó el 21-12.
 - Experimento 21–27 (pregunta de una palabra), comentarios por 1000 vistas: Ep. 2, 2,0; Toni n.º 9, 0,8; Toni n.º 10, 0 (a 9 h). Frente a 0,2 de Toni n.º 1–8.
+
+### Gemini · primeros análisis (23-12, con la curva de retención)
+Funciona desde hoy (claves puestas por Miguel a las 14:20). Analizados: Las posiciones Ep. 1 (central), Toni n.º 7 (descanso) y Toni n.º 9 (el nuevo) → `data/analisis/`. El Toni n.º 8 quedó para la siguiente pasada (Gemini saturado, 503). Lo que se repite en los tres:
+- **La caída grande es en el segundo 6–9, al pasar del gancho a la primera escena** (Ep. 1: de 105 a 78 %; Toni n.º 7: de 113 a 78 %; Toni n.º 9: de 91 a 71 %). En los tres, esa escena empieza lenta (Nico entra caminando, la pizarra arranca despacio, se explican los goles). → Mejora para todas las series: en el segundo 4 ya pasa algo (un movimiento, un balón, un conflicto), sin plano de presentación.
+- **Al final se van antes de la pantalla final**: la despedida (anuncio del siguiente + pregunta + 4 s de logo) dura demasiado. → Mejora: la pregunta, justo después de la lección, y la pantalla final, más corta.
+- **No hay una frase de voz que pida seguir el canal.** Gemini lo relaciona con que Toni no suscriba (0–1 por 1000). → Propuesta para Miguel (sería el experimento de la semana del 28-12, un solo cambio): una frase corta al final de Las posiciones («Sígueme para el episodio cuatro: el interior»).
+- Toni n.º 9: la segunda historia (los días siguientes, del segundo 55 al 75) pierde 10 puntos; la historia acaba con la lección del rondo. Ep. 1: la carta del puesto en lista (segundo 66–84) pierde 10 puntos.
+- Gemini propone bajar todo a ≤ 60 s. **No se aplica:** choca con «Profundidad» (Miguel, 06-12: 1:30–3:00, el tema entero); lo que sí se aplica es cortar relleno y colas.
+- Demanda que ve Gemini: historias de grupo con una regla de entrenamiento aplicable el fin de semana (Toni) y guías por posición con comparativas de jugadores conocidos (Las posiciones).
