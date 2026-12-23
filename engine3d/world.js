@@ -329,6 +329,60 @@
     for (let i = 0; i < keys.length - 1; i++) { const [t0, a] = keys[i], [t1, b] = keys[i + 1]; if (t <= t1) { const u = ease((t - t0) / Math.max(1e-6, t1 - t0)); return [lerp(a[0], b[0], u), lerp(a[1], b[1], u)]; } }
     return keys[keys.length - 1][1];
   };
+  // ---------------------------------------------------------------- movimiento fluido (v3.1, 23-12; Miguel: «la fluidez, el balón
+  // como se mueve, los jugadores. Se siente muy fluido»). Todo sin estado: cada fotograma se calcula solo con t.
+  // trackSmooth: como track, pero la velocidad es continua (curva de Hermite con tangentes de Catmull-Rom); solo frena donde el
+  // jugador se para de verdad (dos claves seguidas en el mismo sitio, o el principio y el final).
+  W.trackSmooth = function (keys, t) {
+    const n = keys.length; if (t <= keys[0][0]) return keys[0][1]; if (t >= keys[n - 1][0]) return keys[n - 1][1];
+    let i = 0; while (i < n - 2 && t > keys[i + 1][0]) i++;
+    const [t1, p1] = keys[i], [t2, p2] = keys[i + 1]; const h = Math.max(1e-6, t2 - t1), s = (t - t1) / h;
+    const same = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < .05;
+    const tan = (j) => {                                               // tangente (m/s) en la clave j
+      if (j <= 0 || j >= n - 1) return [0, 0];
+      const [ta, pa] = keys[j - 1], [tb, pb] = keys[j], [tc, pc] = keys[j + 1];
+      if (same(pa, pb) || same(pb, pc)) return [0, 0];
+      const d = Math.max(1e-6, tc - ta); return [(pc[0] - pa[0]) / d, (pc[1] - pa[1]) / d];
+    };
+    const m1 = tan(i), m2 = tan(i + 1); const s2 = s * s, s3 = s2 * s;
+    const h00 = 2 * s3 - 3 * s2 + 1, h10 = s3 - 2 * s2 + s, h01 = -2 * s3 + 3 * s2, h11 = s3 - s2;
+    return [h00 * p1[0] + h10 * h * m1[0] + h01 * p2[0] + h11 * h * m2[0], h00 * p1[1] + h10 * h * m1[1] + h01 * p2[1] + h11 * h * m2[1]];
+  };
+  // distancia recorrida desde t0 hasta t (para que la zancada y el balón vayan al ritmo del suelo: sin patinar)
+  W.pathDist = function (fn, t0, t, step = .08) {
+    let d = 0, a = fn(t0); for (let u = t0 + step; u < t; u += step) { const b = fn(u); d += Math.hypot(b[0] - a[0], b[1] - a[1]); a = b; }
+    const b = fn(t); return d + Math.hypot(b[0] - a[0], b[1] - a[1]);
+  };
+  // velocidad suavizada (m/s y dirección) mirando ±w segundos
+  W.vel = function (fn, t, w = .2) { const a = fn(t - w), b = fn(t + w); const vx = (b[0] - a[0]) / (2 * w), vz = (b[1] - a[1]) / (2 * w); return [vx, vz, Math.hypot(vx, vz)]; };
+  // orientación sin saltos: hacia donde corre cuando corre, hacia el balón cuando está parado, y una mezcla entre medias
+  W.heading = function (fn, t, look) {
+    const [vx, vz, sp] = W.vel(fn, t, .25); const p = fn(t);
+    const aRun = Math.atan2(vx, vz), aLook = look ? Math.atan2(look[0] - p[0], look[1] - p[1]) : aRun;
+    const k = clamp((sp - .4) / 1.6); let d = aRun - aLook; d = Math.atan2(Math.sin(d), Math.cos(d)); return aLook + d * k;
+  };
+  // pose de carrera ligada a la distancia: zancada de ~2,6 m (a escala de los jugadores del motor), trote y paso según la velocidad
+  W.gait = function (fn, t, t0, stride = 2.6) {
+    const [, , sp] = W.vel(fn, t, .15); const d = W.pathDist(fn, t0, t);
+    return { run: clamp((sp - 1.2) / 5), walk: clamp(sp / 1.2) * (1 - clamp((sp - 1.2) / 3)), phase: d / stride * Math.PI * 2, sp };
+  };
+  // balón que rueda: el giro sale de dónde está (sin estado), así rueda cuando se mueve y se queda quieto cuando para
+  W.rollBall = function (ball, x, z, y = .25, r = .25) { ball.position.set(x, y, z); ball.rotation.set(z / r, 0, -x / r); };
+  // conducción: el balón va por delante, en la dirección de la carrera, y se aleja y vuelve con cada toque (cada ~2 zancadas)
+  W.dribble = function (fn, t, t0, heading) {
+    const p = fn(t); const g = W.gait(fn, t, t0); const fr = (W.pathDist(fn, t0, t) / 4.8) % 1;
+    const ahead = .75 + (g.sp > .5 ? .9 * Math.sin(Math.PI * fr) : 0);
+    return [p[0] + Math.sin(heading) * ahead, p[1] + Math.cos(heading) * ahead];
+  };
+  // pase: sale fuerte y frena (raso) o en parábola (por alto)
+  W.passU = function (u, lofted) { u = clamp(u); return lofted ? u : 1 - Math.pow(1 - u, 2.2); };
+  // el que no participa no está congelado: se balancea un poco, cambia el apoyo y mueve la cabeza hacia el balón
+  W.idle = function (p, t, seed, toBall) {
+    const u = p.userData; const k = Math.sin(t * 1.1 + seed) * .5 + .5;
+    u.body.rotation.z = .03 * Math.sin(t * .9 + seed); u.body.position.y += .01 * Math.sin(t * 2.2 + seed);
+    if (toBall !== undefined) { let d = toBall - p.rotation.y; d = Math.atan2(Math.sin(d), Math.cos(d)); u.head.rotation.y = clamp(d, -.9, .9); }
+    u.legs[0].knee.rotation.x += .08 * k; u.legs[1].knee.rotation.x += .08 * (1 - k);
+  };
   W.speed = function (fn, t) { const a = fn(t - .05), b = fn(t); return Math.hypot(b[0] - a[0], b[1] - a[1]) / .05; };
   W.face = function (obj, from, to) { if (Math.hypot(to[0] - from[0], to[1] - from[1]) > .01) obj.rotation.y = Math.atan2(to[0] - from[0], to[1] - from[1]); };
 })();

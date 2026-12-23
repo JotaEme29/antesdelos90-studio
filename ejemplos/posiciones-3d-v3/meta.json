@@ -1,0 +1,34 @@
+{
+  "status": "draft",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 2,
+  "publish_at": "2026-12-21T22:00:00+01:00",
+  "title": "El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts",
+  "hook": "El lateral, ¿qué hace?",
+  "description": "Las posiciones, episodio 2: el lateral.\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. En ataque, el lateral no siempre va por la banda: depende del extremo. Tres tipos de lateral (el que sube y centra, el que se mete por dentro como un centrocampista y el que defiende primero) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Nuno Mendes, Alexander-Arnold o Hincapié? Elige uno en comentarios.\n\nEpisodio 3: el pivote.\n\n(Hugo, el 3, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #lateral #posiciones #tactica #entrenador",
+  "tags": [
+    "lateral",
+    "lateral izquierdo",
+    "posiciones del fútbol",
+    "qué hace un lateral",
+    "táctica",
+    "fútbol base",
+    "Las posiciones",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.si.com/soccer/the-best-left-backs-in-world-soccer-ranked",
+    "https://www.espn.com/soccer/story/_/id/49515402",
+    "https://www.espn.com.sg/soccer/story/_/id/45545320/trent-alexander-arnold-evolution-brings-madrid",
+    "https://www.elgoldigital.com/futbol/opinion/trent-alexander-arnold-de-mc-y-fede-valverde-de-ltd-la-variante-tactica-de-xabi-alonso-para-adaptar-al-ingles/",
+    "https://www.eldiario.ec/deportes/mikel-arteta-destaca-solidez-de-hincapie-en-triunfo-clave-de-arsenal-en-premier-league-27102025/"
+  ],
+  "music": "music/mixkit/148-mixkit.mp3",
+  "error": null,
+  "notes": "MODELO (no se publica): Las posiciones en 3D con motor v3 y movimiento fluido v3.1, sobre el Ep. 2 del lateral. Base para el Ep. 4 en adelante.",
+  "replaced_video_id": "bfg1vMJdyUM 5w82pSpq1nk",
+  "motor3d": "v3"
+}
