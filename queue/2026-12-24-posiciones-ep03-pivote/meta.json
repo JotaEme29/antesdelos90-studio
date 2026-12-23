@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -31,5 +31,7 @@
   ],
   "music": "music/mixkit/140-mixkit.mp3",
   "error": null,
-  "notes": "Las posiciones · Ep. 3 (formato 3D del 14-12, modelo Ep. 2). Álex, el 6, pivote del equipo de Toni (lo anuncia el Toni n.º 11 del 23-12). Jue 24-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 22-12). Revisión B del especialista (22-12): «no recibir» (concordancia), flecha del giro, rótulos y encuadres. Mejoras de la decisión del 21-12: frases de ≤ 7 s por idea y la pregunta de nombres fija en pantalla desde el tercer tipo. Experimento de la semana: pregunta final de una palabra (un nombre)."
+  "notes": "Las posiciones · Ep. 3 (formato 3D del 14-12, modelo Ep. 2). Álex, el 6, pivote del equipo de Toni (lo anuncia el Toni n.º 11 del 23-12). Jue 24-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 22-12). Revisión B del especialista (22-12): «no recibir» (concordancia), flecha del giro, rótulos y encuadres. Mejoras de la decisión del 21-12: frases de ≤ 7 s por idea y la pregunta de nombres fija en pantalla desde el tercer tipo. Experimento de la semana: pregunta final de una palabra (un nombre).",
+  "video_id": "hX66000nkrg",
+  "uploaded_at": "2026-12-23T22:05:45+00:00"
 }
