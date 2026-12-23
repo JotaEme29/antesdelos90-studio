@@ -204,7 +204,7 @@ def encode(compose, total, out, music, gain=-5):
     af = f"atrim=0:{total:.2f},volume={gain}dB,afade=t=in:d=0.3,afade=t=out:st={total - 1.6:.2f}:d=1.6,aresample=44100,loudnorm=I=-15:TP=-1.5"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
                             "-i", music, "-map", "0:v", "-map", "1:a", "-af", af, "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p",
-                            "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", tmp], stdin=subprocess.PIPE)
+                            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-t", f"{total:.3f}", "-movflags", "+faststart", tmp], stdin=subprocess.PIPE)
     for k in range(n):
         enc.stdin.write(compose(k / FPS).tobytes())
         if k % 150 == 0: print("frame", k, "/", n, flush=True)

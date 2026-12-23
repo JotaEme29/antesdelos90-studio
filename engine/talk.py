@@ -164,7 +164,7 @@ def render(E, out):
           f"[m0][k]sidechaincompress=threshold=0.04:ratio=6:attack=15:release=250[m];[v][m]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
                             "-i", E["video"], "-stream_loop", "-1", "-i", E["music"], "-filter_complex", fc.replace("[0:a]", "[1:a]", 1).replace("[1:a]atrim", "[2:a]atrim"),
-                            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
                             "-t", f"{total:.3f}", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     last = None; n = 0
     for im in frames(E["video"]):

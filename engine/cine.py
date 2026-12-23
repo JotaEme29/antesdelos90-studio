@@ -209,20 +209,22 @@ def sfx_track(path, total, whooshes=(), hits=(), sr=44100):
     with wave.open(path, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
 
 def encode(compose, total, out, music, sfx, gain=-6, voice=None, voice_off=0.35):
-    """vídeo + música (+ voz con la música agachada debajo) + efectos."""
+    """vídeo + música (+ voz con la música agachada debajo) + efectos.
+    23-12: audio en estéreo a 48 kHz. loudnorm sube la muestra a 192 kHz por dentro y salía AAC mono a 96 kHz: YouTube lo
+    aceptaba, pero en el móvil y en TikTok el vídeo del capitán sonaba en silencio."""
     n = int(round(total * FPS)); tmp = out + ".part.mp4"
     ins = ["-i", music, "-i", sfx] + (["-i", voice] if voice else [])
     if voice:
         ms = int(voice_off * 1000)
         fc = (f"[1:a]atrim=0:{total:.2f},volume={gain - 4}dB,afade=t=in:d=0.2,afade=t=out:st={total - 1.5:.2f}:d=1.5[m0];"
               f"[3:a]adelay={ms}|{ms},apad,atrim=0:{total:.2f},asplit=2[v][k];[m0][k]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=300[m];"
-              f"[2:a]volume=1dB[s];[v][m][s]amix=inputs=3:normalize=0,aresample=44100,loudnorm=I=-14:TP=-1.5[a]")
+              f"[2:a]volume=1dB[s];[v][m][s]amix=inputs=3:normalize=0,aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1.5,aresample=48000[a]")
     else:
         fc = (f"[1:a]atrim=0:{total:.2f},volume={gain}dB,afade=t=in:d=0.2,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];"
-              f"[2:a]volume=3dB[s];[m][s]amix=inputs=2:normalize=0,aresample=44100,loudnorm=I=-14:TP=-1.5[a]")
+              f"[2:a]volume=3dB[s];[m][s]amix=inputs=2:normalize=0,aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1.5,aresample=48000[a]")
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-framerate", str(FPS), "-i", "-",
                             *ins, "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", tmp], stdin=subprocess.PIPE)
+                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-t", f"{total:.3f}", "-movflags", "+faststart", tmp], stdin=subprocess.PIPE)
     for k in range(n):
         enc.stdin.write(compose(k / FPS).tobytes())
         if k % 150 == 0: print("frame", k, "/", n, flush=True)

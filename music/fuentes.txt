@@ -4,3 +4,16 @@ https://mixkit.co/free-stock-music/mood/calm/ | 6
 https://mixkit.co/free-stock-music/hip-hop/ | 4
 https://mixkit.co/free-stock-music/lo-fi-beats/ | 2
 https://mixkit.co/free-stock-music/electronica/ | 4
+# 23-12 (Miguel: «captar más audios sin derechos de autor para ampliar»): más estilos para no repetir y que cada serie tenga su tono.
+https://mixkit.co/free-stock-music/mood/upbeat/ | 6
+https://mixkit.co/free-stock-music/mood/inspiring/ | 6
+https://mixkit.co/free-stock-music/mood/energetic/ | 6
+https://mixkit.co/free-stock-music/mood/dramatic/ | 4
+https://mixkit.co/free-stock-music/mood/happy/ | 4
+https://mixkit.co/free-stock-music/mood/sad/ | 3
+https://mixkit.co/free-stock-music/corporate/ | 5
+https://mixkit.co/free-stock-music/cinematic/ | 5
+https://mixkit.co/free-stock-music/tag/sport/ | 6
+https://mixkit.co/free-stock-music/hip-hop/ | 8
+https://mixkit.co/free-stock-music/lo-fi-beats/ | 6
+https://mixkit.co/free-stock-music/electronica/ | 8
