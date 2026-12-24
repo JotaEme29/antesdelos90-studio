@@ -1,0 +1,29 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 13,
+  "publish_at": "2026-12-26T22:00:00+01:00",
+  "title": "El árbitro tiene 16 años y la grada le grita: ¿quién lo defiende? · Míster Toni #shorts",
+  "hook": "El árbitro tiene dieciséis años. ¿Quién lo defiende de la grada?",
+  "description": "Míster Toni: el árbitro de dieciséis años.\n\nSábado, minuto cinco: el árbitro anula un gol de Bruno. Toni levanta los brazos y protesta. Detrás de él, la grada entera grita. Minuto veinte: cada vez que pita, gritos. El árbitro ya no mira el balón: antes de pitar, mira a la grada.\n\nToni se fija en él: es un chico, aprendiendo, como los suyos. Y se da cuenta de su error: la grada lo está copiando a él.\n\nLo que hace: se acerca a la línea («perdona, me pasé»), aplaude a sus jugadores («¡vamos, chicos! Decide el árbitro») y no le contesta al que sigue gritando. En el descanso, la norma de siempre, también para él: con el árbitro habla Leo, y sin protestar. En la segunda parte, Leo le pregunta «¿qué viste?», el árbitro se lo explica y el partido sigue. Al final, Toni y Leo le dan la mano: gracias por arbitrar.\n\nLa grada copia al entrenador.\n\nUn árbitro de dieciséis años se equivoca: ¿protestas o aplaudes? Una palabra en comentarios.\n\nMañana, en Míster Toni: el que llega siempre tarde.\n\n(Toni, Leo, Bruno y el árbitro son personajes inventados. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #arbitro #entrenador #futbol",
+  "tags": [
+    "fútbol base",
+    "árbitro joven",
+    "árbitro de fútbol",
+    "padres en la grada",
+    "entrenador de fútbol",
+    "respeto al árbitro",
+    "Míster Toni",
+    "antesdelos90"
+  ],
+  "sources_none": "Historia sin datos: Toni, Leo, Bruno y el árbitro son personajes inventados. Contenido de entrenador del especialista en fútbol del canal (encargo A, 24-12). Sin reglas del reglamento: «con el árbitro habla Leo» es norma del equipo de Toni.",
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: personajes inventados."
+  ],
+  "music": "music/mixkit/623-mixkit.mp3",
+  "error": null,
+  "notes": "Míster Toni n.º 13 (3D, motor v2 por fecha, voz clonada). Sáb 26-12, 22:00 (el largo n.º 3 sale a las 20:00: 2 h de separación). Leo (el 4, capitán, del n.º 11), Bruno (el 10), el árbitro (16 años). Cierre: «Mañana, en Míster Toni: el que llega siempre tarde» (n.º 14, dom 27-12). Pregunta de una palabra (protestas / aplaudes), igual en voz, pantalla y comentario fijado (experimento 21–27). Mejoras de Gemini: pasa algo antes del segundo 5 (el gol anulado), pantalla final 2,8 s (antes 3,6)."
+}
