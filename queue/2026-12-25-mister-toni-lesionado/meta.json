@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -24,5 +24,7 @@
   ],
   "music": "music/mixkit/184-mixkit.mp3",
   "error": null,
-  "notes": "Míster Toni n.º 12 (3D, voz clonada). Vie 25-12 (Navidad), 22:00. Nico (extremo izquierdo, el nuevo, del n.º 9), Hugo (el 3), Álex (el 6). Cierre: «Mañana, en Míster Toni: el árbitro de dieciséis años» (n.º 13, sáb 26-12). Pregunta de una palabra (campo / casa), igual en voz, pantalla y comentario fijado (experimento 21–27)."
+  "notes": "Míster Toni n.º 12 (3D, voz clonada). Vie 25-12 (Navidad), 22:00. Nico (extremo izquierdo, el nuevo, del n.º 9), Hugo (el 3), Álex (el 6). Cierre: «Mañana, en Míster Toni: el árbitro de dieciséis años» (n.º 13, sáb 26-12). Pregunta de una palabra (campo / casa), igual en voz, pantalla y comentario fijado (experimento 21–27).",
+  "video_id": "V7gL5wQJG8c",
+  "uploaded_at": "2026-12-24T21:55:13+00:00"
 }

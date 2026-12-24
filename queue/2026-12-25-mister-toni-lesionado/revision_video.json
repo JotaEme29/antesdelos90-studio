@@ -1,0 +1,12 @@
+{
+ "aprobado": true,
+ "nota": 10,
+ "problemas": [],
+ "gancho": "Plantea un dilema formativo y ético muy reconocible para entrenadores y familias desde el primer segundo.",
+ "lo_mejor": "La evolución paso a paso del caso con soluciones pedagógicas prácticas (integrar al lesionado con tareas de observación).",
+ "mejora_principal": "Añadir algún gesto o animación de dolor al torcerse el tobillo en el rondo para reforzar visualmente el momento de la lesión.",
+ "graves": [],
+ "modelo": "gemini-3.8-flash",
+ "fecha": "2026-12-24T21:55:10+00:00",
+ "video": "2026-12-25-mister-toni-lesionado.mp4"
+}
