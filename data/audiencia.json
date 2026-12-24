@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:30:15+00:00",
+  "updated": "2026-12-24T06:41:42+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -224,30 +224,30 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 14846,
+      "views": 14844,
       "estimatedMinutesWatched": 3692
     },
     {
       "deviceType": "TV",
-      "views": 5425,
+      "views": 5426,
       "estimatedMinutesWatched": 3130
     },
     {
       "deviceType": "TABLET",
-      "views": 1399,
+      "views": 1398,
       "estimatedMinutesWatched": 327
     },
     {
       "deviceType": "DESKTOP",
-      "views": 803,
-      "estimatedMinutesWatched": 352
+      "views": 802,
+      "estimatedMinutesWatched": 351
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 22392,
-      "estimatedMinutesWatched": 7483,
+      "views": 22389,
+      "estimatedMinutesWatched": 7482,
       "averageViewPercentage": 53.07999999999999
     },
     {
@@ -260,14 +260,14 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 20193,
-      "estimatedMinutesWatched": 6486,
+      "views": 20188,
+      "estimatedMinutesWatched": 6485,
       "averageViewDuration": 32
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1524,
-      "estimatedMinutesWatched": 611,
+      "views": 1526,
+      "estimatedMinutesWatched": 612,
       "averageViewDuration": 45
     },
     {
@@ -411,24 +411,9 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "abelito",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "benja calero",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
       "insightTrafficSourceDetail": "cancion del medellin",
       "views": 2,
       "estimatedMinutesWatched": 1
-    },
-    {
-      "insightTrafficSourceDetail": "canciones infantiles para dormir",
-      "views": 2,
-      "estimatedMinutesWatched": 0
     },
     {
       "insightTrafficSourceDetail": "cdv vs los leones",
@@ -436,14 +421,29 @@
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "como cebar una bomba de agua",
+      "insightTrafficSourceDetail": "cristiano ronaldo prime",
+      "views": 2,
+      "estimatedMinutesWatched": 2
+    },
+    {
+      "insightTrafficSourceDetail": "edits de cruz azul",
       "views": 2,
       "estimatedMinutesWatched": 0
     },
     {
-      "insightTrafficSourceDetail": "como ser un buen defensa de futbol",
+      "insightTrafficSourceDetail": "ese no es vinicius",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "fagundez",
       "views": 2,
       "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "giosbr",
+      "views": 2,
+      "estimatedMinutesWatched": 0
     }
   ],
   "sugeridos": [
@@ -853,8 +853,8 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 22354,
-      "estimatedMinutesWatched": 7541,
+      "views": 22343,
+      "estimatedMinutesWatched": 7384,
       "subscribersGained": 39
     },
     {
