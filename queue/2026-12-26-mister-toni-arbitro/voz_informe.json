@@ -1,0 +1,74 @@
+[
+ {
+  "p": "El árbitro tiene dieciséis años. ¿Quién lo defiende de la grada?",
+  "score": 0.909,
+  "ok_dur": true,
+  "oido": " El árbitro tiene 16 años. ¿Quién lo defiende de la grada?"
+ },
+ {
+  "p": "Sábado, minuto cinco. El árbitro anula un gol de Bruno. Toni levanta los brazos y protesta. Detrás de él, la grada entera grita.",
+  "score": 0.957,
+  "ok_dur": true,
+  "oido": " Sábado, minuto 5, el árbitro anula un gol de Bruno, Toni levanta los brazos y protesta.  Detrás de él, la grada entera grita."
+ },
+ {
+  "p": "Minuto veinte. Cada vez que pita, gritos. El árbitro ya no mira el balón: antes de pitar, mira a la grada.",
+  "score": 0.976,
+  "ok_dur": true,
+  "oido": " minuto veinte. Cada vez que pita gritos. El árbitro ya no mira el balón. Antes de  pitar, mira la grada."
+ },
+ {
+  "p": "Toni se fija en él: es un chico, aprendiendo, como los suyos. Y se da cuenta de su error: la grada lo está copiando a él.",
+  "score": 0.962,
+  "ok_dur": true,
+  "oido": " Tony se fija en él, es un chico aprendiendo como los suyos y se da cuenta de su error,  la grada lo está copiando a él."
+ },
+ {
+  "p": "Se acerca a la línea y le dice al árbitro: perdona, me pasé.",
+  "score": 0.96,
+  "ok_dur": true,
+  "oido": " Se acerca la línea y le dice al árbitro, perdona me pasé."
+ },
+ {
+  "p": "Luego se gira y aplaude a sus jugadores: ¡vamos, chicos! Decide el árbitro.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " luego se gira y aplaude a sus jugadores. Vamos chicos, decide el árbitro."
+ },
+ {
+  "p": "Muchos padres se ponen a aplaudir. Uno sigue gritando. Toni no le contesta.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Muchos padres se ponen a aplaudir.  Uno sigue gritando.  Toni no le contesta."
+ },
+ {
+  "p": "En el descanso, Toni le dice al equipo: la norma también es para mí. Con el árbitro habla Leo. Y sin protestar.",
+  "score": 0.955,
+  "ok_dur": true,
+  "oido": " En el descanso Tony le dice al equipo, la norma también es para mí, con el árbitro habla  leo y sin protestar."
+ },
+ {
+  "p": "Segunda parte: otra jugada dudosa. Leo se acerca tranquilo y le pregunta: ¿qué viste? El árbitro se lo explica. Y el partido sigue.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Segunda parte, otra jugada dudosa.  Leo se acerca tranquilo y le pregunta, ¿qué viste?  El árbitro se lo explica y el partido sigue."
+ },
+ {
+  "p": "Al final, Toni y Leo le dan la mano: gracias por arbitrar.",
+  "score": 0.917,
+  "ok_dur": true,
+  "oido": " Al final, Tony y Leo le dan la mano. Gracias por arbitrar."
+ },
+ {
+  "p": "La grada copia al entrenador.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " La grada copia al entrenador."
+ },
+ {
+  "p": "Mañana, en Míster Toni: el que llega siempre tarde. Un árbitro de dieciséis años se equivoca: ¿protestas o aplaudes?",
+  "score": 0.842,
+  "ok_dur": true,
+  "oido": " Mañana, en Mr. Tony, el que llega siempre tarde.  Un árbitro de 16 años se equivoca.  Protestas o aplaudes."
+ }
+]
