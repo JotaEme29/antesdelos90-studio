@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "awaiting_voice",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -32,6 +32,6 @@
   ],
   "error": null,
   "sources_none": "Sin datos ni nombres de equipos o jugadores: explicación de entrenador por momentos del juego (contenido del especialista en fútbol del canal, encargo A del 23-12, y revisión B).",
-  "notes": "Vídeo largo n.º 3 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Se prepara porque Miguel no respondió a la propuesta de pausar el largo (decisión del 21-12: si no contesta antes del mié 23, se hace). Tema: los momentos del juego que recorre Las posiciones (la serie que suscribe), más el balón parado. Sin tareas ni «en la tele». Música continua 400 → 443 enlazada. 25-12 (Miguel): fases por su nombre (ataque, transición ataque-defensa, defensa, transición defensa-ataque, ABP) y explicadas; preguntas una a una en un panel más pequeño; subtítulos como los Shorts. Voz rehecha; Miguel borra el programado z3FAAMlE_Hk. 25-12 16:15: en el ABP, «a favor» y «en contra» en vez de «en ataque» y «en defensa» (no confundir con las fases). En draft un momento para que la voz que se estaba generando con el texto anterior no se publique; se vuelve a awaiting_voice en cuanto termine.",
+  "notes": "Vídeo largo n.º 3 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Se prepara porque Miguel no respondió a la propuesta de pausar el largo (decisión del 21-12: si no contesta antes del mié 23, se hace). Tema: los momentos del juego que recorre Las posiciones (la serie que suscribe), más el balón parado. Sin tareas ni «en la tele». Música continua 400 → 443 enlazada. 25-12 (Miguel): fases por su nombre (ataque, transición ataque-defensa, defensa, transición defensa-ataque, ABP) y explicadas; preguntas una a una en un panel más pequeño; subtítulos como los Shorts. Voz rehecha; Miguel borra el programado z3FAAMlE_Hk. 25-12: en el ABP se queda «en ataque» y «en defensa» (Miguel: «está bien ABP en ataque y ABP en defensa»).",
   "replaced_video_id": "z3FAAMlE_Hk"
 }
