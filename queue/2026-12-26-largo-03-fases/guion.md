@@ -47,10 +47,10 @@ Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Por momentos, sin tar
 **TITULO.** Y fase cinco: acciones a balón parado.
 **QUE.** El juego se reinicia con el balón quieto: córner, falta, saque de banda, saque de meta, saque inicial o penalti. No es una fase como las otras: los dos equipos se colocan y la jugada se puede ensayar.
 **QUE.** Después, el partido vuelve a una de las otras cuatro fases.
-**ATA.** En ataque, cada uno tiene un papel: quién saca, quién remata, quién bloquea el paso a un defensor y quién espera el rebote. Los rematadores llegan en movimiento y a zonas distintas. Y siempre quedan jugadores fuera del área, vigilando.
-**DEF.** En defensa se marca de tres formas: al hombre, en zona o mixta. Sea cual sea, todo el equipo debe saberla. Alguien atento al rebote en la frontal del área. Y uno o dos arriba, para salir al recuperar.
-**ERR.** Dos errores típicos. Uno: en defensa, nadie sabe quién marca a quién. Dos defensores van con el mismo rival y otro remata solo.
-**ERR.** Dos: en ataque, todos suben al área. Un despeje, y el rival corre solo hacia nuestra portería.
+**ATA.** En un balón parado a favor, cada uno tiene un papel: quién saca, quién remata, quién bloquea el paso a un defensor y quién espera el rebote. Los rematadores llegan en movimiento y a zonas distintas. Y siempre quedan jugadores fuera del área, vigilando.
+**DEF.** En un balón parado en contra, se marca de tres formas: al hombre, en zona o mixta. Sea cual sea, todo el equipo debe saberla. Alguien atento al rebote en la frontal del área. Y uno o dos arriba, para salir al recuperar.
+**ERR.** Dos errores típicos. Uno: en contra, nadie sabe quién marca a quién. Dos defensores van con el mismo rival y otro remata solo.
+**ERR.** Dos: a favor, todos suben al área. Un despeje, y el rival corre solo hacia nuestra portería.
 **MIRA.** Mira esto. ¿Antes del saque, cada uno sabe dónde ir sin que se lo griten? En un córner a favor, ¿quién se queda atrás?
 **CIERRE.** En el campo no hay fases. Hay un balón que cambia de dueño. Jugar bien es estar listo para ese cambio.
 **CIERRE.** ¿En qué fase falla más tu equipo? Te leo en comentarios.
