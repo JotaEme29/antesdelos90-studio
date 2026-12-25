@@ -17,7 +17,7 @@ BLUE = (40, 90, 200); GREY = C.GREY; RED = (240, 56, 56); GREEN = (60, 190, 110)
 
 # ---------------------------------------------------------------- GUION (texto.txt): una línea = un párrafo de voz
 CAPS = ["intro", "m1", "m2", "m3", "m4", "m5", "end"]
-TITLES = {"m1": "CON BALÓN", "m2": "AL PERDER EL BALÓN", "m3": "EN DEFENSA", "m4": "AL RECUPERAR EL BALÓN", "m5": "BALÓN PARADO"}
+TITLES = {"m1": "ATAQUE", "m2": "TRANSICIÓN ATAQUE-DEFENSA", "m3": "DEFENSA", "m4": "TRANSICIÓN DEFENSA-ATAQUE", "m5": "ABP · BALÓN PARADO"}
 ACT = {"INTRO": "intro", "TITULO": "who", "QUE": "que", "OBJ": "obj", "SAL": "sal", "CRE": "cre", "FIN": "fin", "VIG": "vig",
        "PRIN": "pri", "BLOQUE": "blo", "DECIDE": "dec", "ATA": "ata", "DEF": "def", "ERR": "err", "MIRA": "mira", "CIERRE": "end"}
 LINES, ci = [], 0
@@ -38,6 +38,11 @@ CAPT = {}
 for b in BEATS: CAPT.setdefault(b[2], [b[0], b[1]])[1] = b[1]
 END = BEATS[-1][1]; TOTAL = END + 6.0
 def shown(s): return s
+WORDS = [(V.OFF + V.T[i][0], V.OFF + V.T[i][1], w) for i, w in enumerate(V.sw)]
+KEYS = ["ataque", "ataque.", "defensa", "defensa.", "ataque-defensa", "ataque-defensa.", "defensa-ataque", "defensa-ataque.", "transición",
+        "parado", "parado.", "fase", "fases", "objetivo:", "salida.", "creación.", "finalización.", "errores", "bloque", "alto:", "medio:",
+        "bajo:", "principios.", "contraataque", "pausa.", "córner,", "rebote.", "vigilando.", "ventaja", "espalda", "centro,", "portería",
+        "presionado,", "recuperar", "perder", "pérdida,", "rival", "solo.", "cambio."]
 
 # ---------------------------------------------------------------- el equipo (4-3-3) y el rival
 # z = profundidad (0 nuestra portería, 105 la rival); x = ancho (-34..34)
@@ -254,16 +259,22 @@ def shape_tag(b, t, t0, t1, txt, y=180):
     d = ImageDraw.Draw(b, "RGBA"); f = font(56, "Black"); tw = d.textlength(txt, font=f); x = 60 * SS
     d.rounded_rectangle((x, y * SS, x + tw + 60 * SS, (y + 84) * SS), radius=18 * SS, fill=(*WHT, int(240 * a)))
     d.text((x + 30 * SS, (y + 42) * SS), txt, font=f, fill=(*NAVY, int(255 * a)), anchor="lm")
-def panel(b, t, t0, t1, kicker, lines, y=170):
+def panel(b, t, t0, t1, kicker, lines, starts, y=170):
+    """«QUÉ MIRAR» (Miguel, 25-12): compacto, pegado arriba a la derecha, y las preguntas van entrando una a una
+    (starts = cuándo entra cada una), sin volver a pintarse todas en cada frase."""
     a = fade(t, t0, t1, .3)
     if a <= .02: return
-    d = ImageDraw.Draw(b, "RGBA"); x1 = W2 - 50 * SS; w = 860 * SS; x0 = x1 - w; h = (120 + 58 * len(lines)) * SS
+    d = ImageDraw.Draw(b, "RGBA"); fk, fl = font(28, "Black"), font(30, "Bold")
+    w = max([d.textlength(kicker, font=fk)] + [d.textlength(ln, font=fl) for ln in lines]) + 70 * SS
+    n = sum(1 for s0 in starts if t >= s0); x1 = W2 - 50 * SS; x0 = x1 - w; h = (70 + 48 * n) * SS
     dx = (1 - ease((t - t0) / .35)) * 60 * SS
-    d.rounded_rectangle((x0 + dx, y * SS, x1 + dx, y * SS + h), radius=26 * SS, fill=(10, 12, 16, int(225 * a)))
-    d.rectangle((x0 + dx, y * SS, x0 + dx + 10 * SS, y * SS + h), fill=(*YEL, int(255 * a)))
-    d.text((x0 + dx + 40 * SS, (y + 50) * SS), kicker, font=font(34, "Black"), fill=(*YEL, int(255 * a)), anchor="lm")
-    for j, ln in enumerate(lines):
-        d.text((x0 + dx + 40 * SS, (y + 114 + 58 * j) * SS), ln, font=font(36, "Bold"), fill=(*WHT, int(255 * a)), anchor="lm")
+    d.rounded_rectangle((x0 + dx, y * SS, x1 + dx, y * SS + h), radius=20 * SS, fill=(10, 12, 16, int(200 * a)))
+    d.rectangle((x0 + dx, y * SS, x0 + dx + 8 * SS, y * SS + h), fill=(*YEL, int(255 * a)))
+    d.text((x0 + dx + 32 * SS, (y + 36) * SS), kicker, font=fk, fill=(*YEL, int(255 * a)), anchor="lm")
+    for j, (ln, s0) in enumerate(zip(lines, starts)):
+        if t < s0: break
+        k = ease((t - s0) / .3)
+        d.text((x0 + dx + 32 * SS + (1 - k) * 30 * SS, (y + 84 + 48 * j) * SS), ln, font=fl, fill=(*WHT, int(255 * a * k)), anchor="lm")
 def phase_bar(b, t, act, t0, t1):
     a = fade(t, t0, t1, .3)
     if a <= .02: return
@@ -289,13 +300,13 @@ def endcard(b, u):
         b.paste(mm, (int(W2 / 2 - w / 2), int(250 * SS - h / 2)), mm)
     k = back((u - .1) / .4)
     if k > .05:
-        d.text((W2 / 2, 470 * SS), "¿Dónde falla más tu equipo?", font=font(76 * k, "Black"), fill=WHT, anchor="mm")
-        d.text((W2 / 2, 570 * SS), "¿Al perder o al recuperar?", font=font(76 * k, "Black"), fill=YEL, anchor="mm")
+        d.text((W2 / 2, 470 * SS), "¿En qué fase falla más tu equipo?", font=font(76 * k, "Black"), fill=WHT, anchor="mm")
+        d.text((W2 / 2, 570 * SS), "Te leo en comentarios", font=font(66 * k, "Black"), fill=YEL, anchor="mm")
     k2 = back((u - .35) / .4)
     if k2 > .05:
         w, h = 640 * SS * k2, 110 * SS * k2; d.rounded_rectangle((W2 / 2 - w / 2, 730 * SS - h / 2, W2 / 2 + w / 2, 730 * SS + h / 2), radius=h / 2, fill=YEL)
         d.text((W2 / 2, 730 * SS), "@antesdelos90", font=font(54 * k2, "Black"), fill=NAVY, anchor="mm")
-    d.text((W2 / 2, 860 * SS), "Las fases del juego, una a una · Te leo en comentarios",
+    d.text((W2 / 2, 860 * SS), "Ataque · Transición ataque-defensa · Defensa · Transición defensa-ataque · ABP",
            font=font(34, "SemiBold"), fill=(200, 206, 212, int(255 * ease((u - .6) / .4))), anchor="mm")
 def subs(t):
     i = bidx(t); b = BEATS[i]; words = b[4].split()
@@ -336,14 +347,17 @@ def scene(t, r=None):
         x, z = P[s["ring"]]; C.ring(img, cam, x, z, 3.0, YEL, fade(t, t0, t1) * .9)
     img.alpha_composite(VIG)
     if cap == "intro" and b is BEATS[[j for j, x in enumerate(BEATS) if x[2] == "intro"][-1]]:
-        big_center(img, t, t0 - .1, t1 - .1, "LAS FASES DEL JUEGO", "los cinco momentos del partido")
+        big_center(img, t, t0 - .1, t1 - .1, "LAS FASES DEL JUEGO", "ataque · transiciones · defensa · ABP")
     if cap in TITLES:
         chip_top(img, t, CAPT[cap][0], CAPT[cap][1], CAPS.index(cap), TITLES[cap])
         if act != "who": phase_bar(img, t, act, CAPT[cap][0] + .01, CAPT[cap][1])
     if s.get("shape"): shape_tag(img, t, t0, t1, s["shape"], y=(270 if s.get("pill") else 180) if cap in TITLES else 60)
     if s.get("pill"): pill(img, t, t0, t1, s["pill"][0], s["pill"][1])
-    if s.get("panel"): panel(img, t, t0, t1, *s["panel"])
-    if t < END: C.caption(img, t, subs(t), y=985, size=50, maxw=1640)
+    if s.get("panel") and act == "mira":                                      # todo el bloque «mira esto» con un solo panel
+        blk = [x for x in BEATS if x[2] == cap and x[3] == "mira"]
+        qs = [x[0] + .1 for x in blk if "?" in x[4]]
+        panel(img, t, blk[0][0], blk[-1][1], s["panel"][0], s["panel"][1], qs)
+    if t < END: C.caption_chunks(img, t, WORDS, KEYS, y=975, size=66, maxw=4)       # Miguel, 25-12: subtítulos como los de los Shorts
     if t >= END - .2: endcard(img, t - END + .2)
     return finish(img.convert("RGB"))
 

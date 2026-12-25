@@ -1,14 +1,14 @@
 {
-  "status": "scheduled",
+  "status": "awaiting_voice",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
   "series": "largo",
   "series_n": 3,
   "publish_at": "2026-12-26T20:00:00+01:00",
-  "title": "Las fases del juego en el fútbol: los 5 momentos del partido explicados por un entrenador",
+  "title": "Las fases del juego en el fútbol: ataque, defensa, transiciones y ABP, explicadas por un entrenador",
   "hook": "¿Tu equipo pierde los partidos con el balón, o justo después de perderlo?",
-  "description": "Las fases del juego explicadas por un entrenador: los cinco momentos del partido. Cuatro fases con el balón en juego (con balón, al perder el balón, en defensa y al recuperar) y un quinto momento: el balón parado. De cada uno: qué es, qué busca el equipo, cómo se hace, dos errores típicos y qué mirar si eres padre o jugador.\n\nEn el campo no hay fases. Hay un balón que cambia de dueño. Jugar bien es estar listo para ese cambio.\n\nEn este vídeo\n1/5 Con balón: salida, creación y finalización\n2/5 Al perder el balón\n3/5 En defensa: bloque alto, medio y bajo\n4/5 Al recuperar el balón\n5/5 El balón parado\n\nEn la serie «Las posiciones», en Shorts, verás qué hace cada puesto en estos momentos.\n\nVoz sintética clonada de la de Miguel, con su permiso.\n\n¿Dónde falla más tu equipo: al perder o al recuperar? Te leo en comentarios.\n\n#futbol #tactica #fasesdeljuego #futbolbase #entrenador",
+  "description": "Las fases del juego explicadas por un entrenador: ataque, transición ataque-defensa, defensa, transición defensa-ataque y acciones a balón parado (ABP). De cada una: qué es, qué busca el equipo, cómo se hace, dos errores típicos y qué mirar si eres padre o jugador.\n\nEn el campo no hay fases. Hay un balón que cambia de dueño. Jugar bien es estar listo para ese cambio.\n\nEn este vídeo\n1/5 Ataque: salida, creación y finalización\n2/5 Transición ataque-defensa\n3/5 Defensa: bloque alto, medio y bajo\n4/5 Transición defensa-ataque\n5/5 Acciones a balón parado (ABP)\n\nEn la serie «Las posiciones», en Shorts, verás qué hace cada puesto en estas fases.\n\nVoz sintética clonada de la de Miguel, con su permiso.\n\n¿En qué fase falla más tu equipo? Te leo en comentarios.\n\n#futbol #tactica #fasesdeljuego #futbolbase #entrenador",
   "tags": [
     "fases del juego",
     "momentos del partido",
@@ -32,7 +32,6 @@
   ],
   "error": null,
   "sources_none": "Sin datos ni nombres de equipos o jugadores: explicación de entrenador por momentos del juego (contenido del especialista en fútbol del canal, encargo A del 23-12, y revisión B).",
-  "notes": "Vídeo largo n.º 3 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Se prepara porque Miguel no respondió a la propuesta de pausar el largo (decisión del 21-12: si no contesta antes del mié 23, se hace). Tema: los momentos del juego que recorre Las posiciones (la serie que suscribe), más el balón parado. Sin tareas ni «en la tele». Música continua 400 → 443 enlazada.",
-  "video_id": "z3FAAMlE_Hk",
-  "uploaded_at": "2026-12-25T14:45:49+00:00"
+  "notes": "Vídeo largo n.º 3 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Se prepara porque Miguel no respondió a la propuesta de pausar el largo (decisión del 21-12: si no contesta antes del mié 23, se hace). Tema: los momentos del juego que recorre Las posiciones (la serie que suscribe), más el balón parado. Sin tareas ni «en la tele». Música continua 400 → 443 enlazada. 25-12 (Miguel): fases por su nombre (ataque, transición ataque-defensa, defensa, transición defensa-ataque, ABP) y explicadas; preguntas una a una en un panel más pequeño; subtítulos como los Shorts. Voz rehecha; Miguel borra el programado z3FAAMlE_Hk.",
+  "replaced_video_id": "z3FAAMlE_Hk"
 }
