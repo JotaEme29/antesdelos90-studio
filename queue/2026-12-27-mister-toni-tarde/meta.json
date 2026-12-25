@@ -1,0 +1,28 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 14,
+  "publish_at": "2026-12-27T22:00:00+01:00",
+  "title": "Llega tarde por tercera semana seguida: ¿castigo o conversación? · Míster Toni #shorts",
+  "hook": "Marcos llega tarde por tercera semana seguida. ¿Castigo o conversación?",
+  "description": "Míster Toni: el que llega siempre tarde.\n\nMartes, quince minutos de entrenamiento: el rondo ya empezó y Marcos entra corriendo, con la mochila. Es la tercera semana seguida. Bruno lo dice en voz alta: «si llego tarde yo, no juego». Toni ya tiene el castigo en la boca… y se frena: no sabe por qué llega tarde, y eso no se pregunta delante de todos.\n\nLo que hace: «calienta cinco minutos y entra en la siguiente pausa». Al terminar, aparte: «¿qué pasa los martes?». Marcos recoge a su hermana en la escuela y la cuida hasta que su madre llega a casa. Esa noche, Toni llama a la madre: «¿cómo lo hacemos?». La norma no cambia (si vas a llegar tarde, se avisa antes); cambia el camino: las familias se ponen de acuerdo y, los martes, el padre de Hugo lo recoge en casa en cuanto llega su madre.\n\nEl jueves, Bruno llega tarde sin avisar («me quedé dormido»): calienta solo y entra en la siguiente pausa, igual que Marcos. Preguntar no es perdonar.\n\nAntes de castigar, pregunta por qué.\n\n¿Tú qué harías: castigo o conversación? Una palabra en comentarios.\n\nMañana, en Las posiciones: Marcos, el interior.\n\n(Toni, Marcos, Bruno y Hugo son personajes inventados. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #futbol #puntualidad",
+  "tags": [
+    "fútbol base",
+    "entrenador de fútbol",
+    "llegar tarde al entrenamiento",
+    "normas del equipo",
+    "castigos en fútbol base",
+    "Míster Toni",
+    "antesdelos90"
+  ],
+  "sources_none": "Historia sin datos: personajes inventados. Contenido de entrenador del especialista en fútbol del canal (encargo A, 25-12).",
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: personajes inventados."
+  ],
+  "music": "music/mixkit/552-mixkit.mp3",
+  "error": null,
+  "notes": "Míster Toni n.º 14 (3D, motor v2 por fecha, voz clonada). Dom 27-12, 22:00. Marcos (el 8, interior izquierdo, personaje nuevo) protagoniza mañana Las posiciones Ep. 4; el cierre lo anuncia (decisión del 21-12). Variante del especialista: Toni no se equivoca, frena un impulso; contraste con Bruno (preguntar no es perdonar). Pregunta de una palabra que pide una acción (castigo / conversación), igual en voz, pantalla y comentario fijado (experimento 21–27 y mejora del n.º 11). Mejoras de Gemini: algo pasa en el segundo 0 (Marcos entra corriendo), la pregunta va justo después de la lección y la pantalla final dura 2,8 s. Revisión B del especialista (25-12): el hueco de la hermana (la cuida hasta que llega la madre; el padre de Hugo lo recoge en casa), «desde el primer minuto» (no «antes que nadie»), «preguntar no es perdonar» en voz, «tercera semana seguida», «llevamos quince minutos de entrenamiento», la charla aparte con compañeros a la vista y Toni de lado, el rondo visible el martes siguiente."
+}

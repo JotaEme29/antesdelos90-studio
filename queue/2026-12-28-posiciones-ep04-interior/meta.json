@@ -1,0 +1,38 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "posiciones",
+  "series_n": 4,
+  "publish_at": "2026-12-28T22:00:00+01:00",
+  "title": "El interior (volante), ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 4 #shorts",
+  "hook": "El interior, ¿qué hace?",
+  "description": "Las posiciones, episodio 4: el interior (volante interno, volante mixto, el 8, box to box).\n\nCinco momentos del partido: con balón, en ataque, al perder el balón, en defensa y al recuperar. En ataque, el interior no espera en el área: llega desde atrás, en el último momento; si llega antes, lo marcan. Tres tipos de interior (el que organiza y marca el ritmo, el de ida y vuelta y el que llega al área y marca) y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Pedri, Valverde o McTominay? Elige uno en comentarios.\n\nSígueme para el episodio 5: el mediapunta.\n\n(Marcos, el 8, es un personaje inventado del equipo de Míster Toni. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #interior #posiciones #tactica #entrenador",
+  "tags": [
+    "interior",
+    "volante",
+    "volante mixto",
+    "box to box",
+    "el 8",
+    "mediocampista",
+    "qué hace un interior",
+    "posiciones del fútbol",
+    "4-3-3",
+    "Las posiciones",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.flashscore.es/noticias/futbol-campeonato-del-mundo-pedri-el-jugador-clave-de-espana-para-domar-a-los-bleus/SlyVtWZO/",
+    "https://es.soccerway.com/noticias/futbol-champions-league-pedri-el-rey-del-mediocampo-del-barcelona/dK12kpr9",
+    "https://espndeportes.espn.com/futbol/mundial/nota/_/id/16402520/mundial-2026-valverde-uruguay-heredero-cinta-capitan-espiritu",
+    "https://www.goal.com/en/lists/federico-valverde-has-gone-from-real-madrid-s-unsung-hero-to-uruguay-s-undeniable-talisman/bltb41f2f7dc710e15f",
+    "https://espndeportes.espn.com/futbol/italia/nota/_/id/15222474/napoli-mctominay-revelacion-campeon-serie-a",
+    "https://www.beinsports.com/es-us/football/serie-a/articles-video/scott-mctominay-de-la-crisis-con-el-manchester-united-a-ser-el-mvp-y-campe%C3%B3n-con-el-napoli-2025-05-23",
+    "https://global.espn.com/football/story/_/id/45287905/napoli-scott-mctominay-serie-mvp-award"
+  ],
+  "music": "music/mixkit/682-mixkit.mp3",
+  "error": null,
+  "motor3d": "v3",
+  "notes": "Las posiciones · Ep. 4 (formato 3D del 14-12; modelo ejemplos/posiciones-3d-v3, motor v3 + movimiento fluido v3.1). Marcos, el 8, interior izquierdo del equipo de Toni (lo presenta el Toni n.º 14 del dom 27-12). Lun 28-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 25-12). Experimento de la semana 28-12: frase de voz final «Sígueme para el episodio cinco: el mediapunta», también en pantalla. Mejoras: cada momento empieza en movimiento (caída del segundo 6-7 en Ep. 1 y 2), frases ≤ 7 s, pregunta de nombres fija desde el tercer tipo, despedida corta (pantalla final 2,8 s). Revisión B del especialista (25-12): «es el primero en presionar», «el lateral rival y su central», «a un lado» (no es el mediapunta), «cierra el centro» (no «línea de tres»: depende del modelo), «quedarse con el pivote por si se pierde el balón» (no «cubrir al pivote»), fuente de TNT cambiada por beIN y ESPN, «volante» en el título."
+}
