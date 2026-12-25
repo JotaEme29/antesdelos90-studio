@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -32,5 +32,7 @@
   ],
   "error": null,
   "sources_none": "Sin datos ni nombres de equipos o jugadores: explicación de entrenador por momentos del juego (contenido del especialista en fútbol del canal, encargo A del 23-12, y revisión B).",
-  "notes": "Vídeo largo n.º 3 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Se prepara porque Miguel no respondió a la propuesta de pausar el largo (decisión del 21-12: si no contesta antes del mié 23, se hace). Tema: los momentos del juego que recorre Las posiciones (la serie que suscribe), más el balón parado. Sin tareas ni «en la tele». Música continua 400 → 443 enlazada."
+  "notes": "Vídeo largo n.º 3 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 26-12, 20:00 Madrid (13:00 México, 16:00 Argentina). Se prepara porque Miguel no respondió a la propuesta de pausar el largo (decisión del 21-12: si no contesta antes del mié 23, se hace). Tema: los momentos del juego que recorre Las posiciones (la serie que suscribe), más el balón parado. Sin tareas ni «en la tele». Música continua 400 → 443 enlazada.",
+  "video_id": "z3FAAMlE_Hk",
+  "uploaded_at": "2026-12-25T14:45:49+00:00"
 }
