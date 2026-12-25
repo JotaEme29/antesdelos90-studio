@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:14:55+00:00",
+  "updated": "2026-12-25T06:56:21+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -229,17 +229,17 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 15735,
-      "estimatedMinutesWatched": 4145
+      "views": 15733,
+      "estimatedMinutesWatched": 4146
     },
     {
       "deviceType": "TV",
-      "views": 5606,
+      "views": 5607,
       "estimatedMinutesWatched": 3290
     },
     {
       "deviceType": "TABLET",
-      "views": 1438,
+      "views": 1437,
       "estimatedMinutesWatched": 341
     },
     {
@@ -251,28 +251,28 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 23546,
+      "views": 23544,
       "estimatedMinutesWatched": 8151,
       "averageViewPercentage": 53.790000000000006
     },
     {
       "subscribedStatus": "SUBSCRIBED",
       "views": 126,
-      "estimatedMinutesWatched": 50,
-      "averageViewPercentage": 53.5
+      "estimatedMinutesWatched": 51,
+      "averageViewPercentage": 53.37
     }
   ],
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 21171,
-      "estimatedMinutesWatched": 7090,
+      "views": 21156,
+      "estimatedMinutesWatched": 7087,
       "averageViewDuration": 33
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1576,
-      "estimatedMinutesWatched": 634,
+      "views": 1577,
+      "estimatedMinutesWatched": 635,
       "averageViewDuration": 45
     },
     {
@@ -283,14 +283,14 @@
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 246,
-      "estimatedMinutesWatched": 101,
-      "averageViewDuration": 41
+      "views": 259,
+      "estimatedMinutesWatched": 104,
+      "averageViewDuration": 39
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 109,
-      "estimatedMinutesWatched": 92,
+      "views": 108,
+      "estimatedMinutesWatched": 91,
       "averageViewDuration": 88
     },
     {
@@ -872,8 +872,8 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 23510,
-      "estimatedMinutesWatched": 8054,
+      "views": 23507,
+      "estimatedMinutesWatched": 8053,
       "subscribersGained": 46
     },
     {
