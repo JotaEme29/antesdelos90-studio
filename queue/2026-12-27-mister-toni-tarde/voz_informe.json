@@ -1,0 +1,56 @@
+[
+ {
+  "p": "Marcos llega tarde por tercera semana seguida. ¿Castigo o conversación?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Marcos llega tarde por tercera semana seguida, castigo o conversación."
+ },
+ {
+  "p": "Martes. Llevamos quince minutos de entrenamiento. El rondo ya empezó y Marcos entra corriendo, con la mochila.",
+  "score": 0.941,
+  "ok_dur": true,
+  "oido": " Martes. Llevamos 15 minutos de entrenamiento, el rondo ya empezó y Marcos entra corriendo  con la mochila."
+ },
+ {
+  "p": "Bruno lo dice en voz alta: si llego tarde yo, no juego. Toni ya tiene el castigo en la boca: el sábado no juegas. Pero se frena. No sabe por qué llega tarde. Y eso no se pregunta delante de todos.",
+  "score": 0.951,
+  "ok_dur": true,
+  "oido": " Bruno lo dice en voz alta si llegó tarde yo no juego Tony ya tiene el castigo en la boca el sábado  no juegas pero se frena no sabe por qué llega tarde y eso no se pregunta delante de todos"
+ },
+ {
+  "p": "Solo le dice: calienta cinco minutos y entra en la siguiente pausa. Al terminar, aparte: ¿qué pasa los martes?",
+  "score": 0.923,
+  "ok_dur": true,
+  "oido": " Solo le dice calienta 5 minutos y entra en la siguiente pausa.  Al terminar, aparte, ¿Qué pasa a los martes?"
+ },
+ {
+  "p": "Marcos recoge a su hermana en la escuela y la cuida hasta que su madre llega a casa. Y el autobús no llega antes.",
+  "score": 0.958,
+  "ok_dur": true,
+  "oido": " Marcos recoge a su hermana en la escuela y la cuida hasta que su madre llegue a casa y el autobús no llega antes."
+ },
+ {
+  "p": "Esa noche, Toni llama a la madre: ¿cómo lo hacemos? La norma no cambia: si vas a llegar tarde, se avisa antes. Lo que cambia es el camino: las familias se ponen de acuerdo y, los martes, el padre de Hugo lo recoge en casa en cuanto llega su madre.",
+  "score": 0.99,
+  "ok_dur": true,
+  "oido": " Esa noche Toni llama a la madre. ¿Cómo lo hacemos?  La norma no cambia. Si vas a llegar tarde, se avisa antes.  Lo que cambia es el camino. Las familias se ponen de acuerdo y los martes, el padre  de Hugo lo recoge en casa en cuanto llega a su madre."
+ },
+ {
+  "p": "Jueves. Bruno llega diez minutos tarde, sin avisar. ¿Qué pasó? Me quedé dormido. Calienta solo y entra en la siguiente pausa. Igual que Marcos. Preguntar no es perdonar.",
+  "score": 0.964,
+  "ok_dur": true,
+  "oido": " Jueves. Bruno llega 10 minutos tarde, sin avisar. ¿Qué pasó? Me quedé dormido, calienta  solo y entra en la siguiente pausa. Igual que Marcos, preguntar no es perdonar."
+ },
+ {
+  "p": "El martes siguiente, Marcos está en el rondo desde el primer minuto.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El martes siguiente, Marcos está en el rondo desde el primer minuto."
+ },
+ {
+  "p": "Antes de castigar, pregunta por qué. ¿Tú qué harías: castigo o conversación? Mañana, en Las posiciones: Marcos, el interior.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Antes de castigar pregunta por qué.  ¿Tú qué harías?  Castigo o conversación.  Mañana en las posiciones marcos el interior."
+ }
+]
