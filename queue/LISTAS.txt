@@ -1,1 +1,2 @@
 26-12: nuevo permiso de listas (Miguel). Este archivo solo sirve para lanzar Publicar y meter en su lista los vídeos ya subidos.
+26-12 (2): segunda comprobación del permiso de listas.
