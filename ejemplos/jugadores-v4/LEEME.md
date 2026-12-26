@@ -8,3 +8,9 @@ Miguel (26-12), tras ver un Short de @futbolesperado con jugadores «casi reales
 - Escena: Bruno (el 10, peto naranja) conduce; Leo (el 4) le alcanza, hombro con hombro, y le roba con la derecha (cámara lenta del 5,3 al 7,8 s). 10,5 s, 1080x1920, ~2 min de render (como el v3).
 - Render: `cd engine3d && MOTOR3D=v3 node render3d.cjs ../ejemplos/jugadores-v4/story3d.js ../ejemplos/jugadores-v4/timings.json <salida>`.
 - Pendiente si Miguel lo aprueba: caras con más detalle, más animaciones de fútbol (golpeo, control, portero), y pasar Las posiciones y Míster Toni a `makeAthlete` (niños: `height` ~1,60).
+
+## Segunda versión (26-12, tras Miguel: «Se ve muy mal. Movimientos poco naturales, lageados, poco fluidos. El número le va saltando en la espalda»)
+- **Saltos de piernas**: la fase de la zancada se dividía por un ciclo que cambiaba con la velocidad; ahora se integra (`athleteGait`). Ciclos medidos en la propia animación.
+- **Dorsal**: pintado en la tela desde el shader (se dobla con ella); ya no es una placa pegada a un hueso.
+- **Gestos a mano fuera**: el despeje es una captura real (CMU 10_03) pasada al maniquí; la carga con el hombro se quitó (no hay captura). Velocidades de partido para que la cadencia sea la de la captura.
+- Jugada nueva: Bruno conduce y se la deja larga; Leo sale en diagonal, llega antes, frena y despeja. 7,5 s.

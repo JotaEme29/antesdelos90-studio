@@ -33,11 +33,11 @@
     // ropa por zonas, en la postura de reposo (coordenadas del maniquí: y hacia arriba, 0 a 1,83 m; brazos en cruz). Se decide en
     // cada píxel con la posición de reposo (no por vértice): bordes limpios aunque la malla sea de pocos polígonos.
     const mat = new T3.MeshStandardMaterial({ roughness: .78, metalness: 0 });
-    const U = { cShirt: { value: C.shirt }, cShorts: { value: C.shorts }, cSocks: { value: C.socks }, cBoots: { value: C.boots }, cSkin: { value: C.skin }, cCuff: { value: C.cuff }, cHair: { value: new T3.Color(HAIR[(o.hair || 0) % HAIR.length]) } };
+    const U = { cShirt: { value: C.shirt }, cShorts: { value: C.shorts }, cSocks: { value: C.socks }, cBoots: { value: C.boots }, cSkin: { value: C.skin }, cCuff: { value: C.cuff }, cHair: { value: new T3.Color(HAIR[(o.hair || 0) % HAIR.length]) }, tBack: { value: label(o.name, o.num ?? '') }, tFront: { value: label('', o.num ?? '') } };
     mat.onBeforeCompile = sh => {
       Object.assign(sh.uniforms, U);
       sh.vertexShader = 'attribute vec3 rest;\nvarying vec3 vRest;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvRest = rest;');
-      sh.fragmentShader = 'uniform vec3 cShirt, cShorts, cSocks, cBoots, cSkin, cCuff, cHair;\nvarying vec3 vRest;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      sh.fragmentShader = 'uniform vec3 cShirt, cShorts, cSocks, cBoots, cSkin, cCuff, cHair;\nuniform sampler2D tBack, tFront;\nvarying vec3 vRest;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
         { vec3 p = vRest; float ax = abs(p.x); vec3 c;
           if (p.y > 1.535 && ax < .115) {                                                      // cuello y cabeza, con el pelo pintado
             float hy = 1.772 - .12 * clamp((.07 - p.z) / .17, 0., 1.) + .012 * sin(p.x * 160.0);
@@ -49,7 +49,10 @@
           else if (p.y > .115) c = p.y > .465 ? cCuff : cSocks;                                // medias con vuelta
           else c = cBoots;                                                                     // botas
           float fab = .96 + .04 * sin(p.y * 900.0 + p.x * 300.0);                              // trama muy leve de la tela
-          diffuseColor.rgb = c * ((c == cSkin || c == cBoots || p.y > 1.535) ? 1.0 : fab); }`);
+          diffuseColor.rgb = c * ((c == cSkin || c == cBoots || p.y > 1.535) ? 1.0 : fab);
+          // dorsal y número del pecho pintados sobre la propia tela: se doblan con ella y no se despegan
+          if (p.z < -.03 && ax < .16 && p.y > 1.10 && p.y < 1.49) { vec4 d = texture2D(tBack, vec2(.5 - p.x / .30, (p.y - 1.11) / .375)); diffuseColor.rgb = mix(diffuseColor.rgb, d.rgb, d.a); }
+          if (p.z > .06 && p.x > .02 && p.x < .12 && p.y > 1.30 && p.y < 1.42) { vec4 d = texture2D(tFront, vec2((p.x - .025) / .09, (p.y - 1.305) / .11)); diffuseColor.rgb = mix(diffuseColor.rgb, d.rgb, d.a); } }`);
     };
     root.traverse(n => {
       if (!n.isSkinnedMesh) return;
@@ -66,34 +69,38 @@
       const brow = new T3.Mesh(new T3.BoxGeometry(.036, .008, .008), hairM); brow.rotation.z = -sx * .12; stick(brow, bones.head, new T3.Vector3(sx * .035, 1.734, .106));
       const ear = new T3.Mesh(new T3.SphereGeometry(.024, 8, 6), skinM); ear.scale.set(.45, 1, .75); stick(ear, bones.head, new T3.Vector3(sx * .086, 1.70, -.005));
     }
-    const back = new T3.Mesh(new T3.PlaneGeometry(.30, .375), new T3.MeshBasicMaterial({ map: label(o.name, o.num ?? ''), transparent: true, depthWrite: false, toneMapped: false }));
-    back.rotation.y = Math.PI; stick(back, bones.spine003 || bones.spine002, new T3.Vector3(0, 1.30, -.135));
-    const front = new T3.Mesh(new T3.PlaneGeometry(.09, .11), new T3.MeshBasicMaterial({ map: label('', o.num ?? ''), transparent: true, depthWrite: false, toneMapped: false }));
-    stick(front, bones.spine003 || bones.spine002, new T3.Vector3(.07, 1.36, .135));
     root.add(W.blob(.6));
     // animaciones: todas suenan a la vez y se mezclan por peso (sin estado: el tiempo de cada una se fija en cada fotograma)
     const mixer = new T3.AnimationMixer(root); const A = {};
-    for (const n of ['Idle_Loop', 'Walk_Loop', 'Jog_Fwd_Loop', 'Sprint_Loop', 'Hit_Chest']) { const a = mixer.clipAction(G.clip(n)); a.play(); a.setEffectiveWeight(0); A[n] = a; }
+    for (const n of ['Idle_Loop', 'Walk_Loop', 'Jog_Fwd_Loop', 'Sprint_Loop']) { const a = mixer.clipAction(G.clip(n)); a.play(); a.setEffectiveWeight(0); A[n] = a; }
     root.userData = { mixer, A, bones, H, rest: {} };
     for (const k of ['thighR', 'shinR', 'footR', 'thighL', 'shinL', 'spine001', 'spine002', 'spine003', 'neck', 'head', 'upperarmL', 'upperarmR', 'hips']) if (bones[k]) root.userData.rest[k] = bones[k].quaternion.clone();
     return root;
   };
-  // ciclos: metros por ciclo completo de cada animación (dos zancadas), a 1,78 m de altura
-  const CYC = { Walk_Loop: 1.75, Jog_Fwd_Loop: 3.1, Sprint_Loop: 4.6 };
+  // ciclos medidos en la propia animación (velocidad del pie de apoyo × duración; 26-12): metros por ciclo de dos zancadas
+  // a 1,83 m. Los tres empiezan con el apoyo del pie izquierdo, así que se pueden mezclar a la misma fase.
+  const CYC = { Walk_Loop: 1.36, Jog_Fwd_Loop: 4.8, Sprint_Loop: 4.35 };
+  const weights = sp => { const wI = clamp(1 - sp / .5), wW = clamp(sp / .5) * clamp((2.4 - sp) / 1.0), wJ = clamp((sp - 1.4) / 1.0) * clamp((6.6 - sp) / 1.2), wS = clamp((sp - 5.4) / 1.2);
+    return [wI, wW, wJ, wS]; };
+  const cycOf = (sp, H) => { const [, wW, wJ, wS] = weights(sp); const m = wW + wJ + wS; return m < 1e-6 ? 1e9 : (wW * CYC.Walk_Loop + wJ * CYC.Jog_Fwd_Loop + wS * CYC.Sprint_Loop) / m * H; };
+  // fase de la zancada SIN saltos: se integra la cadencia (velocidad / metros por ciclo) desde t0. Antes se dividía la distancia
+  // total por un ciclo que cambiaba con la velocidad, y las piernas pegaban saltos al acelerar o frenar (Miguel, 26-12: «lageados»).
+  W.athleteGait = function (p, fn, t0, t, step = .033) {
+    const H = p.userData.H; let ph = 0, a = fn(t0);
+    for (let u = t0 + step; u <= t + 1e-9; u += step) { const b = fn(u); const sp = Math.hypot(b[0] - a[0], b[1] - a[1]) / step; ph += sp * step / cycOf(sp, H); a = b; }
+    const [, , sp] = W.vel(fn, t, .12); return { sp, phase: ph };
+  };
   const QA = new T3.Quaternion(), EA = new T3.Euler();
   const turn = (b, x, y, z) => { if (!b) return; EA.set(x, y, z); QA.setFromEuler(EA); b.quaternion.multiply(QA); };
-  // q: sp (m/s), dist (m recorridos), t (s), kick (0..1, pierna derecha), shoulder (-1..1: carga con el hombro izq./dcho.),
-  //    lean (-1..1: inclinación en curva), look (rad, cabeza), hit (0..1: recibe un golpe)
+  // q: sp (m/s), phase (ciclos, de athleteGait), t (s), kick (0..1, pierna derecha), shoulder (-1..1: carga con el hombro),
+  //    lean (-1..1: inclinación en curva), look (rad, cabeza), hit (0..1: encaja un golpe, solo el tronco)
   W.poseAthlete = function (p, q) {
     const u = p.userData, sp = q.sp || 0;
-    const wI = clamp(1 - sp / .9), wW = clamp(sp / .9) * clamp((2.6 - sp) / 1.2), wJ = clamp((sp - 1.4) / 1.2) * clamp((6 - sp) / 1.4), wS = clamp((sp - 4.6) / 1.4);
-    const tot = wI + wW + wJ + wS || 1;
-    const cyc = (wW * CYC.Walk_Loop + wJ * CYC.Jog_Fwd_Loop + wS * CYC.Sprint_Loop) / Math.max(1e-6, wW + wJ + wS) * u.H;
-    const ph = ((q.dist || 0) / (cyc || 1)) % 1;                 // misma fase en las tres: los apoyos coinciden y no patina
+    const [wI, wW, wJ, wS] = weights(sp); const tot = wI + wW + wJ + wS || 1;
+    const ph = ((q.phase || 0) % 1 + 1) % 1;
     const set = (n, w, time) => { const a = u.A[n]; a.setEffectiveWeight(w / tot); a.time = time; };
     set('Idle_Loop', wI, ((q.t || 0) + (q.seed || 0)) % u.A.Idle_Loop.getClip().duration);
-    for (const n of ['Walk_Loop', 'Jog_Fwd_Loop', 'Sprint_Loop']) set(n, n === 'Walk_Loop' ? wW : n === 'Jog_Fwd_Loop' ? wJ : wS, ph * u.A[n].getClip().duration);
-    const hit = clamp(q.hit || 0); set('Hit_Chest', hit * tot * .6, .12 + hit * .15);
+    set('Walk_Loop', wW, ph * u.A.Walk_Loop.getClip().duration); set('Jog_Fwd_Loop', wJ, ph * u.A.Jog_Fwd_Loop.getClip().duration); set('Sprint_Loop', wS, ph * u.A.Sprint_Loop.getClip().duration);
     u.mixer.update(0);
     const B = u.bones;
     // capas por encima de la animación (giros locales de cada hueso)
@@ -104,7 +111,62 @@
       turn(B.thighR, (-0.9 * back + 1.15 * fwd) * W.KICKX, 0, 0); turn(B.shinR, (1.2 * back + .3 * fwd) * W.KICKS, 0, 0);
       turn(B.spine001, -.12 * fwd * W.KICKX, 0, 0);
     }
+    if (q.hit) { turn(B.spine002, -.10 * q.hit, 0, 0); turn(B.neck, .08 * q.hit, 0, 0); }
     if (q.look) turn(B.head, 0, q.look, 0);
   };
   W.KICKX = 1; W.KICKS = 1;                                          // signo de los ejes (se ajusta en la prueba)
+
+  // ---------------------------------------------------------------- capturas reales de fútbol (CMU, uso libre también comercial)
+  // Un BVH de la base de datos de captura de movimiento de Carnegie Mellon (assets/cmu) se pasa al maniquí: para cada hueso se toma
+  // el giro respecto a la T del primer fotograma de la captura y se aplica sobre la T del maniquí (mismo frente +Z, y arriba).
+  const MAP = { hips: 'Hips', spine001: 'LowerBack', spine002: 'Spine', spine003: 'Spine1', neck: 'Neck', head: 'Head',
+    shoulderL: 'LeftShoulder', upperarmL: 'LeftArm', forearmL: 'LeftForeArm', handL: 'LeftHand',
+    shoulderR: 'RightShoulder', upperarmR: 'RightArm', forearmR: 'RightForeArm', handR: 'RightHand',
+    thighL: 'LeftUpLeg', shinL: 'LeftLeg', footL: 'LeftFoot', toeL: 'LeftToeBase', thighR: 'RightUpLeg', shinR: 'RightLeg', footR: 'RightFoot', toeR: 'RightToeBase' };
+  const MOC = {};
+  // devuelve la captura «horneada» a 60 fps: por fotograma, el giro local de cada hueso del maniquí y la posición de la cadera
+  W.loadMocap = async function (name, ref) {
+    if (MOC[name]) return MOC[name];
+    const txt = atob(await W.loadAsset3d('cmu/' + name + '.bvh'));
+    const bvh = new W.BVHLoader().parse(txt);
+    const sRoot = new T3.Group(); sRoot.add(bvh.skeleton.bones[0]);
+    const sb = {}; bvh.skeleton.bones.forEach(b => sb[b.name] = b);
+    const mx = new T3.AnimationMixer(sRoot); const act = mx.clipAction(bvh.clip); act.play();
+    const sample = t => { act.time = t; mx.update(0); sRoot.updateMatrixWorld(true); };
+    // referencia: la T del primer fotograma (captura) y la postura de reposo del maniquí
+    sample(0); const QS0 = {}; for (const k in MAP) QS0[k] = sb[MAP[k]].getWorldQuaternion(new T3.Quaternion());
+    const hip0 = sb.Hips.getWorldPosition(new T3.Vector3()); const foot0 = sb.LeftFoot.getWorldPosition(new T3.Vector3());
+    const tb = ref.userData.bones; ref.updateMatrixWorld(true);
+    const keyOf = new Map(); for (const k in tb) keyOf.set(tb[k], k);
+    const QT0 = {}, restL = {}; for (const k in tb) { QT0[k] = tb[k].getWorldQuaternion(new T3.Quaternion()).premultiply(ref.getWorldQuaternion(new T3.Quaternion()).invert()); restL[k] = tb[k].quaternion.clone(); }
+    const top = tb.root || tb.hips; const parentW0 = top.parent.getWorldQuaternion(new T3.Quaternion()).premultiply(ref.getWorldQuaternion(new T3.Quaternion()).invert());
+    const hipT = tb.hips.getWorldPosition(new T3.Vector3()); ref.worldToLocal(hipT);          // altura de la cadera del maniquí (sin escala)
+    const sc = (hipT.y) / (hip0.y - foot0.y + .0001);
+    const dur = bvh.clip.duration, n = Math.floor(dur * 60); const F = [];
+    const D = new T3.Quaternion(), tmp = new T3.Quaternion();
+    for (let i = 1; i <= n; i++) {
+      sample(Math.min(dur, i / 60));
+      const NW = new Map(), L = {};
+      const walk = (b, pW) => {
+        const k = keyOf.get(b); let w;
+        if (k && MAP[k] && sb[MAP[k]]) { D.copy(sb[MAP[k]].getWorldQuaternion(tmp)).multiply(QS0[k].clone().invert()); w = D.clone().multiply(QT0[k]); }
+        else w = pW.clone().multiply(k ? restL[k] : b.quaternion);
+        if (k) L[k] = pW.clone().invert().multiply(w);
+        for (const c of b.children) if (c.isBone) walk(c, w);
+      };
+      walk(top, parentW0);
+      const hp = sb.Hips.getWorldPosition(new T3.Vector3());
+      F.push({ L, hip: [(hp.x - hip0.x) * sc, (hp.y - foot0.y) * sc, (hp.z - hip0.z) * sc] });
+    }
+    return MOC[name] = { F, dur: n / 60, n, hipY: hipT.y };
+  };
+  // pone la captura en el jugador (por encima de lo que haya: w = 0..1 de mezcla). t en segundos de la captura (con interpolación).
+  // Devuelve la posición de la cadera en el suelo (x, z) de la captura, en metros del maniquí, para mover al jugador con ella.
+  W.applyMocap = function (p, m, t, w = 1, keepHipXZ = true) {
+    const u = p.userData, f = clamp(t * 60, 0, m.n - 1.001), i = Math.floor(f), a = f - i, A = m.F[i], B = m.F[i + 1];
+    const q = new T3.Quaternion();
+    for (const k in A.L) { if (!u.bones[k] || !B.L[k]) continue; q.copy(A.L[k]).slerp(B.L[k], a); u.bones[k].quaternion.slerp(q, w); }
+    const hx = lerp(A.hip[0], B.hip[0], a), hy = lerp(A.hip[1], B.hip[1], a), hz = lerp(A.hip[2], B.hip[2], a);
+    return [hx, hy, hz];
+  };
 })();
