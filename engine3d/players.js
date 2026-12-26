@@ -149,7 +149,7 @@
     if (W.GEST) { const wm = clamp(sp / .6); const gn = q.gesture || (W.GEST.esperar ? 'esperar' : null);
       if (gn && W.GEST[gn] && wm < 1) { const g = W.GEST[gn], gt = q.gesture ? (q.gt || 0) : (q.t || 0) + u.seed * 3.1;
         const hy = W.applyCycle(p, g, gt / g.sec, (q.gw ?? 1) * (1 - wm)); p.position.y = lerp(p.position.y, (hy - g.hipY) * u.H, (q.gw ?? 1) * (1 - wm)); } }
-    if (u.mouth) u.mouth.scale.y = .22 + (q.talk ? .5 * Math.abs(Math.sin(q.t * 11) * Math.sin(q.t * 4.3 + 1)) * q.talk : 0);
+    if (u.mouth) u.mouth.scale.y = .22 + (q.talk && W.TALK ? .5 * Math.abs(Math.sin(q.t * 11) * Math.sin(q.t * 4.3 + 1)) * q.talk : 0);
     const B = u.bones;
     // capas por encima de la animación (giros locales de cada hueso)
     if (q.lean) { turn(B.spine001, 0, 0, .10 * q.lean); turn(B.hips, 0, 0, .06 * q.lean); }
@@ -162,6 +162,7 @@
     if (q.hit) { turn(B.spine002, -.10 * q.hit, 0, 0); turn(B.neck, .08 * q.hit, 0, 0); }
     if (q.look) turn(B.head, 0, q.look, 0);
   };
+  W.TALK = false;                                                     // boca que habla: apagada (Miguel, 26-12: «parece que está balbuceando»)
   W.KICKX = 1; W.KICKS = 1;                                          // signo de los ejes (se ajusta en la prueba)
 
   // ---------------------------------------------------------------- capturas reales de fútbol (CMU, uso libre también comercial)
