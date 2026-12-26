@@ -43,6 +43,21 @@ def upload(yt, path, m):
         if st: print(f"  subiendo… {int(st.progress() * 100)} %", flush=True)
     return resp["id"]
 
+# 26-12 (Miguel crea una lista por serie): cada vídeo se añade solo a la lista de su serie, buscada por palabra del título.
+# Hace falta el permiso youtube.force-ssl (repetir get_token.py una vez); sin él, se avisa y el vídeo se sube igual.
+LISTA = {"toni": "toni", "posiciones": "posiciones", "explicado": "explicado", "largo": "explicad"}
+def add_to_playlist(yt, vid, m):
+    key = LISTA.get(m.get("series") or "")
+    if not key: return None
+    pls = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", [])
+    pl = next((x for x in pls if key in x["snippet"]["title"].lower()), None)
+    if not pl: return "sin lista"
+    try:
+        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pl["id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        return pl["snippet"]["title"]
+    except HttpError as e:
+        return "pendiente: falta el permiso para listas (repetir get_token.py)" if e.resp.status in (401, 403) else f"error {e.resp.status}"
+
 from zoneinfo import ZoneInfo
 MAD = ZoneInfo("Europe/Madrid")
 WINDOW_H = 30   # solo se sube lo que se publica en las próximas 30 h: hasta entonces se puede frenar
@@ -99,6 +114,9 @@ def main():
             thumb = os.path.join(d, "thumbnail.jpg")
             if m.get("format") == "long" and os.path.isfile(thumb):
                 yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb, mimetype="image/jpeg")).execute()
+            try: m["playlist"] = add_to_playlist(yt, vid, m)
+            except Exception as e: m["playlist"] = "error: " + str(e)[:120]
+            if m.get("playlist"): print("  lista:", m["playlist"])
             m.update(video_id=vid, status="scheduled", uploaded_at=now().isoformat(timespec="seconds"), error=None)
             print(f"  OK https://youtu.be/{vid} · se publica {m['publish_at']}")
         except (HttpError, subprocess.CalledProcessError, OSError) as e:

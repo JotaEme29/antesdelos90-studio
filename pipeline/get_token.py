@@ -15,7 +15,8 @@ sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from yt import SCOPES
 
 if len(sys.argv) < 2: raise SystemExit(__doc__)
-flow = InstalledAppFlow.from_client_secrets_file(sys.argv[1], SCOPES)
+# 26-12: + youtube.force-ssl para añadir cada vídeo a la lista de su serie (y leer y responder comentarios)
+flow = InstalledAppFlow.from_client_secrets_file(sys.argv[1], SCOPES + ["https://www.googleapis.com/auth/youtube.force-ssl"])
 cred = flow.run_local_server(port=0, access_type="offline", prompt="consent")
 info = json.load(open(sys.argv[1])); c = info.get("installed") or info.get("web")
 print("\nGuarda estos 3 secretos en GitHub:\n")
