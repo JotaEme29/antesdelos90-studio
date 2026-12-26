@@ -4,3 +4,4 @@
 - Movimiento: las mismas capturas reales (CMU) que el maniquí, horneadas para el esqueleto de las personas (`loadRunCycles(toni)`, `loadGestures(toni)` antes de posar a nadie).
 - Planos: abiertos, de perfil o de espalda (Miguel). Render: ~3 min por 10 s a 1080x1920.
 - Pendiente: más caras para los jugadores (solo hay dos futbolistas en la biblioteca) y el chándal de Toni (lleva su propia ropa).
+- Comprobado en GitHub (workflow «Prueba del motor 3D»).
