@@ -5,7 +5,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["engine3d/world.js", "engine3d/render3d.cjs", "engine3d/players.js", "engine3d/prueba/**", "ejemplos/mister-toni-v4/**"]
+    paths: ["engine3d/world.js", "engine3d/render3d.cjs", "engine3d/players.js", "engine3d/humans.js", "engine3d/prueba/**", "ejemplos/mister-toni-v4/**", "ejemplos/mister-toni-v5/**"]
 jobs:
   parpadeo:
     runs-on: ubuntu-latest
@@ -20,7 +20,7 @@ jobs:
         run: cd engine3d && node render3d.cjs ../queue/2026-12-21-posiciones-ep02-lateral/story3d.js prueba/ep02-timings.json /tmp/f --range 890 1200
       - name: Contar fotogramas oscuros
         run: python3 engine3d/prueba/parpadeo.py /tmp/f
-      - name: Jugadores v4 (Míster Toni desde el n.º 15) · renderizar 2 s del modelo
-        run: cd engine3d && node render3d.cjs ../ejemplos/mister-toni-v4/story3d.js ../ejemplos/mister-toni-v4/timings.json /tmp/v4 --range 100 160
+      - name: Personas v5 (Míster Toni desde el n.º 15) · renderizar 2 s del modelo
+        run: cd engine3d && node render3d.cjs ../ejemplos/mister-toni-v5/story3d.js ../ejemplos/mister-toni-v5/timings.json /tmp/v4 --range 100 160
       - name: Jugadores v4 · fotogramas oscuros
         run: python3 engine3d/prueba/parpadeo.py /tmp/v4
