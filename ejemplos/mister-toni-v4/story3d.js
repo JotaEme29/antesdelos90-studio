@@ -1,0 +1,48 @@
+// MODELO de Míster Toni con el motor de jugadores v4 (26-12-2026; Miguel: «haz todas esas mejoras y ese motor lo usamos primero
+// en Míster Toni»). Todo lo que se mueve sale de capturas reales (CMU): carreras (loadRunCycles) y gestos (loadGestures: esperar,
+// escuchar, hablar, protestar, señalar, saludar, brazosarriba, celebrar, sentado, consolar, calentar, darlamano). Jugadores cadetes (kid, 1,62–1,72 m)
+// con la equipación del equipo de Toni; Toni, adulto, con chándal. Nada hecho a mano.
+// Escena de muestra: Toni explica una regla a cinco jugadores (primer plano), señala los conos y salen trotando; Bruno lo celebra.
+(function () {
+  const { ease, lerp, clamp } = U;
+  let S;
+  const BLUE = 0x2460ce, NAVY = 0x10182c;
+  window.setupStory = async function (T, w, h) {
+    const Wd = makeWorld(w, h); const { scene, sun, hemi, r } = Wd; S = window.STORY = { T, ...Wd };
+    scene.add(makePitch());
+    sun.intensity = 1.6; sun.color.set(0xffc590); sun.position.set(-60, 34, -10); hemi.intensity = 1.05; hemi.color.set(0xb0c6ff); r.toneMappingExposure = 1.05;
+    setSky(scene, '#24345e', '#f0a060');
+    await loadAthletes();
+    S.toni = makeAthlete({ tracksuit: true, shirt: 0x2b3d6e, shorts: 0x2b3d6e, stripe: 0xffffff, boots: 0xe8e8e8, skin: 1, hair: 1, height: 1.80 });
+    await loadRunCycles(S.toni); await loadGestures(S.toni);          // las capturas se pasan con el maniquí en reposo
+    const kids = [['Leo', 4, 1.72, 2, 2], ['Hugo', 3, 1.66, 0, 1], ['Álex', 6, 1.64, 3, 4], ['Marcos', 8, 1.68, 1, 3], ['Bruno', 10, 1.70, 0, 0]];
+    S.kids = kids.map(([name, num, hgt, sk, hr], i) => { const p = makeAthlete({ kid: true, name, num, height: hgt, skin: sk, hair: hr, shirt: BLUE, shorts: NAVY, socks: BLUE }); scene.add(p); return p; });
+    scene.add(S.toni);
+    S.cones = []; for (let i = 0; i < 6; i++) { const c = makeCone(); c.position.set(-6 + i * 2.4, 0, -14); scene.add(c); S.cones.push(c); }
+    S.ball = makeBall(); S.ball.position.set(1.2, .11, -1.2); scene.add(S.ball);
+    // corro: Toni en (0, 0) mirando a +z; los cinco en semicírculo delante
+    S.home = S.kids.map((_, i) => { const a = (i - 2) * .42; return [Math.sin(a) * 3.4, Math.cos(a) * 3.4]; });
+    S.dest = S.kids.map((_, i) => [-6 + i * 2.4 + .8, -12.6]);
+  };
+  window.renderAt = function (t) {
+    const { cam, r, scene } = S;
+    // Toni: habla (0–4,2), indica los conos (4,2–6) y vuelve a esperar
+    S.toni.position.set(0, 0, 0); S.toni.rotation.y = t < 4.2 ? 0 : lerp(0, Math.PI * .85, ease(clamp((t - 4.2) / .8)));
+    const tg = t < 4.2 ? 'hablar' : t < 7.0 ? 'señalar' : 'esperar';
+    poseAthlete(S.toni, { sp: 0, t, gesture: tg, gt: t < 4.2 ? t : t - 4.2, talk: t < 4.0 ? 1 : 0 });
+    S.kids.forEach((p, i) => {
+      const go = 4.9 + i * .18;                                       // salen trotando hacia los conos
+      const fn = u => { const k = ease(clamp((u - go) / 3.4)); const a = S.home[i], b = S.dest[i]; return [lerp(a[0], b[0], k), lerp(a[1], b[1], k)]; };
+      const xz = fn(t); p.position.set(xz[0], 0, xz[1]);
+      const g = athleteGait(p, fn, 0, t);
+      p.rotation.y = t < go ? Math.atan2(-xz[0], -xz[1]) : heading(fn, t, null);
+      const cele = i === 4 && t > 7.6;
+      poseAthlete(p, { sp: g.sp, phase: g.phase, t, gesture: cele ? 'celebrar' : (t < go ? (i % 2 ? 'escuchar' : 'esperar') : null), gt: cele ? t - 7.6 : t + i * 2.3 });
+    });
+    // cámara: primer plano de Toni por encima del hombro de los chicos, luego plano abierto
+    if (t < 4.2) { const u = t / 4.2; cam.position.set(.8 - .2 * u, 1.55, 3.0 - .4 * u); cam.lookAt(0, 1.55, 0); cam.fov = 30; }
+    else { const u = ease(clamp((t - 4.2) / 4.8)); cam.position.set(6.5 - 1.5 * u, 3.2 + 1.2 * u, 7.5 - 1.0 * u); cam.lookAt(-1.5 * u, .9, -5 * u); cam.fov = 44; }
+    cam.position.x += .012 * Math.sin(t * 1.3); cam.position.y += .008 * Math.sin(t * 1.7 + 1);
+    cam.updateProjectionMatrix(); r.render(scene, cam);
+  };
+})();

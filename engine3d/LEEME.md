@@ -15,3 +15,9 @@ personajes con cara (niños y adultos), conos, balón y cámara de cine. Lo dibu
 - `players.js`: jugadores con esqueleto y animaciones capturadas (maniquí CC0 de Quaternius en `assets/ual/`). `await loadAthletes()` en `setupStory` (que puede ser `async`), `makeAthlete({shirt, shorts, socks, num, name, skin, hair, height})` y en cada fotograma `poseAthlete(p, {sp, dist, t, lean, shoulder, kick, hit, look})`.
 - `vendor/gltf.js`: GLTFLoader y SkeletonUtils de three@0.160 empaquetados con esbuild (orden en `vendor/src.js`). `render3d.cjs` los carga siempre; las historias v2/v3 no cambian.
 - Ejemplo: `ejemplos/jugadores-v4/`.
+
+## Jugadores v4 en Míster Toni (desde el n.º 15, 29-12-2026)
+- En `setupStory` (async): `await loadAthletes()`, crear a Toni, y ANTES de posar a nadie `await loadRunCycles(toni); await loadGestures(toni)`.
+- Jugadores: `makeAthlete({ kid: true, name, num, height: 1.62–1.72, skin, hair, shirt, shorts, socks })`; Toni: `makeAthlete({ tracksuit: true, shirt, shorts, height: 1.80 })`.
+- Cada fotograma: posición y `rotation.y` a mano; `athleteGait(p, fn, 0, t)` si se mueve; `poseAthlete(p, { sp, phase, t, gesture, gt, gw, talk, look })`. Parado y sin gesto, hace «esperar» con su propio desfase.
+- Modelo: `ejemplos/mister-toni-v4/story3d.js`. Capturas y licencias: `assets/cmu/CREDITOS.md`, `assets/ual/CREDITOS.md`.

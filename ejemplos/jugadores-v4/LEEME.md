@@ -19,3 +19,8 @@ Miguel (26-12), tras ver un Short de @futbolesperado con jugadores «casi reales
 - Las carreras del maniquí (de videojuego: brazos rígidos y puños cerrados) se sustituyen por **carreras reales de la CMU** (andar 02_01, trote 16_35, carrera 09_01): ciclos sacados por autocorrelación del pie, girados hacia +Z y con la costura suavizada (`makeCycle`, `loadRunCycles`, `applyCycle`).
 - Cadencia limitada a 1,7 ciclos/s: a más velocidad el pie patina un poco, pero las piernas no se aceleran.
 - Leo corre a ~5,5 m/s (antes ~7): a esa velocidad las capturas se ven naturales.
+
+## Para Míster Toni (26-12, Miguel: «haz todas esas mejoras y ese motor lo usamos primero en Míster Toni»)
+- Cadetes (`kid`: cabeza algo mayor; alturas 1,62–1,72), Toni con chándal de manga y pantalón largos, cara con ojos (blanco, iris, brillo), cejas, nariz, orejas y boca que se abre al hablar (`talk`).
+- Gestos reales de la CMU en `W.GESTOS` (tramo de cada toma) y carreras reales; parado, cada uno «espera» con su desfase (nadie congelado).
+- Modelo de historia: `ejemplos/mister-toni-v4/` (muestra en `build/muestra-mister-toni-v4.mp4` al renderizarla).
