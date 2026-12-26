@@ -58,6 +58,33 @@ def formas(words, n, fps):
     return out
 
 
+# visemas de la cara Rocketbox (orden de engine3d/humans.js: sil, PP, FF, TH, DD, kk, CH, SS, nn, RR, aa, E, I, O, U)
+LETRA_VIS = {'a': 10, 'á': 10, 'e': 11, 'é': 11, 'i': 12, 'í': 12, 'y': 12, 'o': 13, 'ó': 13, 'u': 14, 'ú': 14, 'ü': 14,
+             'p': 1, 'b': 1, 'm': 1, 'v': 1, 'f': 2, 'z': 3, 'c': 3, 't': 4, 'd': 4, 'k': 5, 'g': 5, 'j': 5, 'q': 5,
+             'h': 0, 's': 7, 'x': 7, 'n': 8, 'ñ': 8, 'l': 8, 'r': 9}
+
+
+def visemas(words, n, fps):
+    out = np.zeros((n, 15)); out[:, 0] = 1
+    for w in words:
+        txt = ''.join(ch for ch in w['w'].lower() if ch.isalpha())
+        if not txt:
+            continue
+        txt = txt.replace('ch', '§').replace('ll', '¶')
+        s, e = w['s'], max(w['e'], w['s'] + .06)
+        units = [(ch, 2 if ch in VOC else 1) for ch in txt]
+        tot = sum(u[1] for u in units)
+        t = s
+        for ch, wgt in units:
+            d = (e - s) * wgt / tot
+            i0, i1 = int(t * fps), max(int(t * fps) + 1, int((t + d) * fps))
+            v = 6 if ch in '§¶' else LETRA_VIS.get(ch, 8)
+            out[i0:min(i1, n)] = 0
+            out[i0:min(i1, n), v] = 1
+            t += d
+    return out
+
+
 def suavizar(a, k=.45):
     """filtro exponencial hacia delante y hacia atrás (fase cero)"""
     b = a.copy()
@@ -77,7 +104,14 @@ def lipsync(wav, words, fps=30, desde=0.0, hasta=None):
     lips = np.stack([suavizar(np.clip(abrir, 0, 1)), suavizar(f[:, 1], .35), suavizar(f[:, 2], .35)], 1)
     i0 = int(desde * fps)
     i1 = n if hasta is None else min(n, int(hasta * fps))
-    return {'fps': fps, 't0': desde, 'lips': [[round(float(v), 3) for v in row] for row in lips[i0:i1]]}
+    vis = visemas(words, n, fps)
+    act = np.clip(.35 + .8 * en, 0, 1)                                 # la energía escala lo que se mueve la boca
+    vis[:, 1:] *= act[:, None]
+    vis[:, 0] = np.where(en < .08, 1, vis[:, 0])
+    vis[en < .08, 1:] = 0
+    vis = np.stack([suavizar(vis[:, j], .5) for j in range(15)], 1)
+    return {'fps': fps, 't0': desde, 'lips': [[round(float(v), 3) for v in row] for row in lips[i0:i1]],
+            'vis': [[round(float(v), 3) for v in row] for row in vis[i0:i1]]}
 
 
 if __name__ == '__main__':

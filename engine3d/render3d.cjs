@@ -25,6 +25,7 @@ const Wd = +(opt('w') || 1080), Hd = +(opt('h') || 1920), FPS = +(opt('fps') || 
   await p.exposeFunction('loadAsset3d', rel => fs.readFileSync(path.join(__dirname, 'assets', rel)).toString('base64'));
   await p.addScriptTag({ path: path.join(__dirname, 'vendor/gltf.js') });
   await p.addScriptTag({ path: path.join(__dirname, 'players.js') });
+  await p.addScriptTag({ path: path.join(__dirname, 'humans.js') });   // personas Rocketbox (caras v3)
   await p.addScriptTag({ path: path.resolve(story) });
   const tj = JSON.parse(fs.readFileSync(timings, 'utf8'));
   await p.evaluate(([T, w, h]) => window.setupStory(T, w, h), [tj.T, Wd, Hd]);

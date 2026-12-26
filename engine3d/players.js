@@ -120,9 +120,12 @@
   };
   W.loadRunCycles = async function (ref, names = ['02_01', '16_35', '09_01']) {
     const out = []; for (const n of names) out.push(W.makeCycle(await W.loadMocap(n, ref)));
-    W.CYCLES = out.sort((x, y) => x.speed - y.speed); return W.CYCLES;
+    W.CYCLES = out.sort((x, y) => x.speed - y.speed); (W.CYCLESBY = W.CYCLESBY || {})[ref.userData.skel || 'ual'] = W.CYCLES; return W.CYCLES;
   };
+  // cada esqueleto (maniquí 'ual', personas Rocketbox 'rb') tiene sus propias capturas horneadas
+  W.useSkel = function (p) { const k = p.userData.skel || 'ual'; if (W.CYCLESBY) W.CYCLES = W.CYCLESBY[k]; if (W.GESTBY) W.GEST = W.GESTBY[k] || W.GEST; };
   W.athleteGait = function (p, fn, t0, t, step = .033) {
+    W.useSkel(p);
     const H = p.userData.H; let ph = 0, a = fn(t0);
     for (let u = t0 + step; u <= t + 1e-9; u += step) { const b = fn(u); const sp = Math.hypot(b[0] - a[0], b[1] - a[1]) / step; ph += step * W.cadence(sp, H); a = b; }
     const [, , sp] = W.vel(fn, t, .12); return { sp, phase: ph };
@@ -132,14 +135,16 @@
   // q: sp (m/s), phase (ciclos, de athleteGait), t (s), kick (0..1, pierna derecha), shoulder (-1..1: carga con el hombro),
   //    lean (-1..1: inclinación en curva), look (rad, cabeza), hit (0..1: encaja un golpe, solo el tronco)
   W.poseAthlete = function (p, q) {
+    W.useSkel(p);
     const u = p.userData, sp = q.sp || 0;
     const [wI, wW, wJ, wS] = weights(sp); const tot = wI + wW + wJ + wS || 1;
     const ph = ((q.phase || 0) % 1 + 1) % 1;
     const set = (n, w, time) => { const a = u.A[n]; a.setEffectiveWeight(w / tot); a.time = time; };
+    if (u.mixer) {
     set('Idle_Loop', wI, ((q.t || 0) + (q.seed || 0)) % u.A.Idle_Loop.getClip().duration);
     set('Walk_Loop', wW, ph * u.A.Walk_Loop.getClip().duration); set('Jog_Fwd_Loop', wJ, ph * u.A.Jog_Fwd_Loop.getClip().duration); set('Sprint_Loop', wS, ph * u.A.Sprint_Loop.getClip().duration);
     if (W.CYCLES) { u.A.Walk_Loop.setEffectiveWeight(0); u.A.Jog_Fwd_Loop.setEffectiveWeight(0); u.A.Sprint_Loop.setEffectiveWeight(0); u.A.Idle_Loop.setEffectiveWeight(1); }
-    u.mixer.update(0);
+    u.mixer.update(0); } else if (u.restQ) u.restQ.forEach(([b, q0]) => b.quaternion.copy(q0));   // personas: se parte del reposo
     if (W.CYCLES) {                                                   // carreras reales encima del reposo
       const c = W.cycleMix(sp), wm = clamp(sp / .6);
       if (c && wm > 0) { const hy1 = W.applyCycle(p, c.a, ph, wm); let hy = hy1; if (c.k > 0) { const hy2 = W.applyCycle(p, c.b, ph, c.k * wm); hy = lerp(hy1, hy2, c.k); }
@@ -149,7 +154,7 @@
     if (W.GEST) { const wm = clamp(sp / .6); const gn = q.gesture || (W.GEST.esperar ? 'esperar' : null);
       if (gn && W.GEST[gn] && wm < 1) { const g = W.GEST[gn], gt = q.gesture ? (q.gt || 0) : (q.t || 0) + u.seed * 3.1;
         const hy = W.applyCycle(p, g, gt / g.sec, (q.gw ?? 1) * (1 - wm)); p.position.y = lerp(p.position.y, (hy - g.hipY) * u.H, (q.gw ?? 1) * (1 - wm)); } }
-    if (u.face) W.animateFace(p, q);
+    if (u.face) W.animateFace(p, q); else if (u.morph) W.faceHuman(p, q);
     const B = u.bones;
     // capas por encima de la animación (giros locales de cada hueso)
     if (q.lean) { turn(B.spine001, 0, 0, .10 * q.lean); turn(B.hips, 0, 0, .06 * q.lean); }
@@ -176,7 +181,7 @@
   const MOC = {};
   // devuelve la captura «horneada» a 60 fps: por fotograma, el giro local de cada hueso del maniquí y la posición de la cadera
   W.loadMocap = async function (name, ref, range) {               // range = [desde, hasta] en segundos (solo se hornea ese tramo)
-    const key = name + (range ? '@' + range.join('-') : ''); if (MOC[key]) return MOC[key];
+    const key = (ref.userData.skel || 'ual') + ':' + name + (range ? '@' + range.join('-') : ''); if (MOC[key]) return MOC[key];
     const txt = atob(await W.loadAsset3d('cmu/' + name + '.bvh'));
     const bvh = new W.BVHLoader().parse(txt);
     const sRoot = new T3.Group(); sRoot.add(bvh.skeleton.bones[0]);
@@ -288,8 +293,9 @@
   };
   W.GEST = {};
   W.loadGestures = async function (ref, names = Object.keys(W.GESTOS)) {
-    for (const n of names) { const [c, a, b, once] = W.GESTOS[n]; W.GEST[n] = W.makeLoop(await W.loadMocap(c, ref, [a, b]), !!once); }
-    return W.GEST;
+    const k = ref.userData.skel || 'ual'; W.GESTBY = W.GESTBY || {}; const G = W.GESTBY[k] = W.GESTBY[k] || {};
+    for (const n of names) { const [c, a, b, once] = W.GESTOS[n]; G[n] = W.makeLoop(await W.loadMocap(c, ref, [a, b]), !!once); }
+    W.GEST = G; return G;
   };
 })();
 

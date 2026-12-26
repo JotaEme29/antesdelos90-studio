@@ -7,3 +7,5 @@ import { BVHLoader } from '../node_modules/three/examples/jsm/loaders/BVHLoader.
 window.BVHLoader = BVHLoader;
 import * as BufferGeometryUtils from '../node_modules/three/examples/jsm/utils/BufferGeometryUtils.js';
 window.BufferGeometryUtils = BufferGeometryUtils;
+import { FBXLoader } from '../node_modules/three/examples/jsm/loaders/FBXLoader.js';
+window.FBXLoader = FBXLoader;
