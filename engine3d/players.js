@@ -33,26 +33,32 @@
     // ropa por zonas, en la postura de reposo (coordenadas del maniquí: y hacia arriba, 0 a 1,83 m; brazos en cruz). Se decide en
     // cada píxel con la posición de reposo (no por vértice): bordes limpios aunque la malla sea de pocos polígonos.
     const mat = new T3.MeshStandardMaterial({ roughness: .78, metalness: 0 });
-    const U = { cShirt: { value: C.shirt }, cShorts: { value: C.shorts }, cSocks: { value: C.socks }, cBoots: { value: C.boots }, cSkin: { value: C.skin }, cCuff: { value: C.cuff }, cHair: { value: new T3.Color(HAIR[(o.hair || 0) % HAIR.length]) }, tBack: { value: label(o.name, o.num ?? '') }, tFront: { value: label('', o.num ?? '') }, uTrack: { value: o.tracksuit ? 1 : 0 }, uBeard: { value: o.beard || 0 }, uBald: { value: o.bald || 0 } };
+    const U = { cShirt: { value: C.shirt }, cShorts: { value: C.shorts }, cSocks: { value: C.socks }, cBoots: { value: C.boots }, cSkin: { value: C.skin }, cCuff: { value: C.cuff }, cHair: { value: new T3.Color(HAIR[(o.hair || 0) % HAIR.length]) }, tBack: { value: label(o.name, o.num ?? '') }, tFront: { value: label('', o.num ?? '') }, uTrack: { value: o.tracksuit ? 1 : 0 }, uBeard: { value: o.beard || 0 }, uBald: { value: o.bald || 0 }, uHairLow: { value: o.kid ? .018 : 0 } };
     mat.onBeforeCompile = sh => {
       Object.assign(sh.uniforms, U);
       sh.vertexShader = 'attribute vec3 rest;\nvarying vec3 vRest;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvRest = rest;');
-      sh.fragmentShader = 'uniform vec3 cShirt, cShorts, cSocks, cBoots, cSkin, cCuff, cHair;\nuniform sampler2D tBack, tFront;\nuniform float uTrack, uBeard, uBald;\nvarying vec3 vRest;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      sh.fragmentShader = 'uniform vec3 cShirt, cShorts, cSocks, cBoots, cSkin, cCuff, cHair;\nuniform sampler2D tBack, tFront;\nuniform float uTrack, uBeard, uBald, uHairLow;\nvarying vec3 vRest;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
         { vec3 p = vRest; float ax = abs(p.x); vec3 c;
           if (p.y > 1.535 && ax < .115) {                                                      // cuello y cabeza, con el pelo pintado
-            float hy = 1.772 - .12 * clamp((.07 - p.z) / .17, 0., 1.) + .012 * sin(p.x * 160.0);
+            float hy = 1.772 - uHairLow - .12 * clamp((.07 - p.z) / .17, 0., 1.) + .012 * sin(p.x * 160.0);
             hy += .035 * uBald * smoothstep(-.02, .08, p.z);                                   // poco pelo (o.bald): entradas
             bool crown = uBald > .5 && p.y > 1.795 - .05 * clamp((.02 - p.z) / .12, 0., 1.) && ax < .07;   // coronilla sin pelo
             c = (p.y > hy && p.y > 1.60 && !crown) ? mix(cSkin, cHair, 1. - .45 * uBald) * (.9 + .1 * sin(p.x * 520.0 + p.z * 300.0)) : cSkin;
             // barba corta (o.beard 0..1): mandíbula, mentón y bigote, con poro de vello; sin tocar labios ni mejillas altas
             if (uBeard > 0. && c == cSkin && p.y > 1.58 && p.y < 1.69 && p.z > -.01) {
               float jaw = (1. - smoothstep(1.632 - .012 * smoothstep(.04, .085, ax), 1.656 - .01 * smoothstep(.04, .085, ax), p.y)) * (1. - smoothstep(.080, .092, ax)) * smoothstep(-.015, .01, p.z);   // mandíbula y mentón
-              float big = smoothstep(1.660, 1.664, p.y) * (1. - smoothstep(1.672, 1.678, p.y)) * (1. - smoothstep(.026, .034, ax)) * step(.085, p.z);   // bigote
+              float big = .7 * smoothstep(1.657, 1.661, p.y) * (1. - smoothstep(1.666, 1.671, p.y)) * (1. - smoothstep(.018, .026, ax)) * step(.085, p.z);   // bigote
               float pat = .8 * (1. - smoothstep(1.685, 1.70, p.y)) * smoothstep(.078, .084, ax) * smoothstep(-.012, -.002, p.z) * (1. - smoothstep(.018, .03, p.z));   // patillas
               float mou = (abs(p.y - 1.655) < .006 && ax < .022 && p.z > .09) ? 0. : 1.;          // labios
               jaw = max(jaw, max(big, pat));
               float hilo = .75 + .25 * fract(sin(dot(p.xy * 900.0, vec2(12.9898, 78.233))) * 43758.5453);
-              c = mix(cSkin, cHair * .9, clamp(jaw * mou * uBeard * hilo, 0., .85)); } }
+              c = mix(cSkin, cHair * .9, clamp(jaw * mou * uBeard * hilo, 0., .85)); }
+            // relieve pintado (caras 2): cuencas de los ojos, sombra bajo la ceja, surcos junto a la nariz y bajo el labio
+            if (p.z > .06 && p.y > 1.6 && p.y < 1.76) { vec2 q = vec2(ax - .034, p.y - 1.716);
+              float ao = .17 * exp(-dot(q, q) / (.017 * .017)) + .10 * exp(-pow((p.y - 1.728) / .006, 2.) - pow((ax - .036) / .02, 2.))
+                       + .07 * exp(-pow((ax - .022 - (1.69 - p.y) * .35) / .004, 2.)) * step(1.645, p.y) * step(p.y, 1.69)
+                       + .08 * exp(-pow((p.y - 1.638) / .005, 2.) - pow(ax / .02, 2.));
+              c *= 1. - ao; } }
           else if (ax > .19 && p.y > 1.30) c = uTrack > .5 ? (ax < .70 ? cShirt : (ax < .725 ? cCuff : cSkin))   // chándal: manga larga
                                                  : (ax < .285 ? cShirt : (ax < .305 ? cCuff : cSkin)); // brazos: manga corta con ribete
           else if (uTrack > .5 && p.y <= .95 && p.y > .115) c = (p.y < .15 ? cCuff : cShorts) * (abs(ax - .09) < .006 && p.y > .2 ? 1.6 : 1.0);   // pantalón largo con raya
@@ -69,31 +75,25 @@
     };
     root.traverse(n => {
       if (!n.isSkinnedMesh) return;
-      const g = n.geometry = n.geometry.clone(); g.setAttribute('rest', g.attributes.position.clone()); n.material = mat;
+      let g = n.geometry.clone(); g.deleteAttribute('normal'); if (g.attributes.uv) g.deleteAttribute('uv');
+      if (!W.NOMERGE) { g = W.BufferGeometryUtils.mergeVertices(g, 1e-5); } g.computeVertexNormals();          // caras 2 (26-12): sombreado suave, sin facetas
+      n.geometry = g; g.setAttribute('rest', g.attributes.position.clone()); n.material = mat;
     });
     // piezas rígidas pegadas a un hueso: se colocan en reposo (coordenadas del maniquí) y se enganchan con attach
     root.updateMatrixWorld(true);
-    const stick = (obj, bone, pos) => { obj.position.copy(pos).multiplyScalar(H); root.add(obj); obj.scale.multiplyScalar(H); root.updateMatrixWorld(true); bone.attach(obj); };
+    // (26-12) sin multiplicar por H: el root ya tiene la escala; antes se aplicaba dos veces y en los cadetes la cara bajaba 11 cm
+    const stick = (obj, bone, pos) => { obj.position.copy(pos); root.add(obj); root.updateMatrixWorld(true); bone.attach(obj); };
     const hairM = new T3.MeshStandardMaterial({ color: HAIR[(o.hair || 0) % HAIR.length], roughness: .95 });
     const skinM = new T3.MeshStandardMaterial({ color: C.skin, roughness: .6 }), dark = new T3.MeshBasicMaterial({ color: 0x1a1410 });
-    const nose = new T3.Mesh(new T3.SphereGeometry(.017, 10, 8), skinM); nose.scale.set(.9, 1.3, 1.1); stick(nose, bones.head, new T3.Vector3(0, 1.70, .118));
-    // cara para planos cerrados (Toni): ojos con blanco, iris y brillo; boca que se abre al hablar (q.talk)
-    const white = new T3.MeshStandardMaterial({ color: 0xf4f1ea, roughness: .3 }), iris = new T3.MeshBasicMaterial({ color: o.eyes ?? 0x3a2414 }), shine = new T3.MeshBasicMaterial({ color: 0xffffff });
-    const lip = new T3.MeshStandardMaterial({ color: new T3.Color(C.skin).multiplyScalar(.55).lerp(new T3.Color(0x8a3a34), .45), roughness: .5 });
-    const mouth = new T3.Mesh(new T3.SphereGeometry(.02, 12, 8), lip); mouth.scale.set(1.25, .22, .45); stick(mouth, bones.head, new T3.Vector3(0, 1.655, .1115));
-    for (const sx of [-1, 1]) {
-      const ew = new T3.Mesh(new T3.SphereGeometry(.0125, 12, 8), white); ew.scale.set(1.15, .8, .45); stick(ew, bones.head, new T3.Vector3(sx * .034, 1.712, .1085));
-      const ir = new T3.Mesh(new T3.CircleGeometry(.0068, 14), iris); stick(ir, bones.head, new T3.Vector3(sx * .034, 1.711, .1148));
-      const sh = new T3.Mesh(new T3.CircleGeometry(.0018, 8), shine); stick(sh, bones.head, new T3.Vector3(sx * .034 + .0025, 1.7135, .1152));
-      const brow = new T3.Mesh(new T3.BoxGeometry(.036, .008, .008), hairM); brow.rotation.z = -sx * .12; stick(brow, bones.head, new T3.Vector3(sx * .035, 1.734, .106));
-      const ear = new T3.Mesh(new T3.SphereGeometry(.024, 8, 6), skinM); ear.scale.set(.45, 1, .75); stick(ear, bones.head, new T3.Vector3(sx * .086, 1.70, -.005));
-    }
+    const face = W.NOFACE ? null : W.buildFace(o, C, bones, stick, hairM, skinM);
+    for (const sx of [-1, 1]) { const ear = new T3.Mesh(new T3.SphereGeometry(.024, 10, 8), skinM); ear.scale.set(.45, 1, .75); stick(ear, bones.head, new T3.Vector3(sx * .086, 1.70, -.005)); }
     root.add(W.blob(.6));
     // animaciones: todas suenan a la vez y se mezclan por peso (sin estado: el tiempo de cada una se fija en cada fotograma)
     const mixer = new T3.AnimationMixer(root); const A = {};
     for (const n of ['Idle_Loop', 'Walk_Loop', 'Jog_Fwd_Loop', 'Sprint_Loop']) { const a = mixer.clipAction(G.clip(n)); a.play(); a.setEffectiveWeight(0); A[n] = a; }
-    if (o.kid) bones.head.scale.setScalar(1.06);                     // cadetes: la cabeza algo mayor en proporción
-    root.userData = { mixer, A, bones, H, rest: {}, mouth, seed: (o.num || 0) * 1.37 + (o.skin || 0) };
+    if (o.kid) bones.head.scale.setScalar(1.06);
+    // (sin escalar la cabeza en x/y ni el cuello: deformaba el cráneo y bajaba la cara)                                        // cabeza algo más ancha (el maniquí la tiene alargada)                     // cadetes: la cabeza algo mayor en proporción
+    root.userData = { mixer, A, bones, H, rest: {}, face, seed: (o.num || 0) * 1.37 + (o.skin || 0) };
     for (const k of ['thighR', 'shinR', 'footR', 'thighL', 'shinL', 'spine001', 'spine002', 'spine003', 'neck', 'head', 'upperarmL', 'upperarmR', 'hips']) if (bones[k]) root.userData.rest[k] = bones[k].quaternion.clone();
     return root;
   };
@@ -149,7 +149,7 @@
     if (W.GEST) { const wm = clamp(sp / .6); const gn = q.gesture || (W.GEST.esperar ? 'esperar' : null);
       if (gn && W.GEST[gn] && wm < 1) { const g = W.GEST[gn], gt = q.gesture ? (q.gt || 0) : (q.t || 0) + u.seed * 3.1;
         const hy = W.applyCycle(p, g, gt / g.sec, (q.gw ?? 1) * (1 - wm)); p.position.y = lerp(p.position.y, (hy - g.hipY) * u.H, (q.gw ?? 1) * (1 - wm)); } }
-    if (u.mouth) u.mouth.scale.y = .22 + (q.talk && W.TALK ? .5 * Math.abs(Math.sin(q.t * 11) * Math.sin(q.t * 4.3 + 1)) * q.talk : 0);
+    if (u.face) W.animateFace(p, q);
     const B = u.bones;
     // capas por encima de la animación (giros locales de cada hueso)
     if (q.lean) { turn(B.spine001, 0, 0, .10 * q.lean); turn(B.hips, 0, 0, .06 * q.lean); }
@@ -168,9 +168,10 @@
   // ---------------------------------------------------------------- capturas reales de fútbol (CMU, uso libre también comercial)
   // Un BVH de la base de datos de captura de movimiento de Carnegie Mellon (assets/cmu) se pasa al maniquí: para cada hueso se toma
   // el giro respecto a la T del primer fotograma de la captura y se aplica sobre la T del maniquí (mismo frente +Z, y arriba).
+  // (las clavículas no se pasan: el hombro de la CMU no es una clavícula y subía los hombros hasta la barbilla; 26-12)
   const MAP = { hips: 'Hips', spine001: 'LowerBack', spine002: 'Spine', spine003: 'Spine1', neck: 'Neck', head: 'Head',
-    shoulderL: 'LeftShoulder', upperarmL: 'LeftArm', forearmL: 'LeftForeArm', handL: 'LeftHand',
-    shoulderR: 'RightShoulder', upperarmR: 'RightArm', forearmR: 'RightForeArm', handR: 'RightHand',
+    upperarmL: 'LeftArm', forearmL: 'LeftForeArm', handL: 'LeftHand',
+    upperarmR: 'RightArm', forearmR: 'RightForeArm', handR: 'RightHand',
     thighL: 'LeftUpLeg', shinL: 'LeftLeg', footL: 'LeftFoot', toeL: 'LeftToeBase', thighR: 'RightUpLeg', shinR: 'RightLeg', footR: 'RightFoot', toeR: 'RightToeBase' };
   const MOC = {};
   // devuelve la captura «horneada» a 60 fps: por fotograma, el giro local de cada hueso del maniquí y la posición de la cadera
@@ -290,4 +291,119 @@
     for (const n of names) { const [c, a, b, once] = W.GESTOS[n]; W.GEST[n] = W.makeLoop(await W.loadMocap(c, ref, [a, b]), !!once); }
     return W.GEST;
   };
+})();
+
+// ---------------------------------------------------------------- caras v2 (26-12; Miguel: «intenta darle un buen acabado a ojos,
+// nariz y boca y que se muevan de forma natural»). Piezas pegadas al hueso de la cabeza, en coordenadas de reposo del maniquí
+// (cara plana en z ≈ 0,113–0,118 entre y = 1,62 y 1,73):
+// - ojos: globo con iris de textura (anillo, pupila, brillo), párpado superior e inferior con pestañas; parpadeo natural (cada
+//   2–6 s, a veces doble), miradas con pequeños saltos (sacadas) hacia un punto (q.lookAt) y párpado que acompaña a la mirada;
+// - cejas arqueadas que suben al remarcar una palabra;
+// - nariz con puente, punta y aletas;
+// - boca con labio superior e inferior, interior oscuro y dientes; se abre y cambia de forma con la voz (q.lips = [abrir, ancho,
+//   redondo], de pipeline/lipsync.py: energía de la voz + vocales de cada palabra), suavizada.
+(function () {
+  const W = window, T3 = THREE, { clamp, lerp } = W.U;
+  let IRIS = {};
+  function irisTex(col) {
+    const k = col.toString(16); if (IRIS[k]) return IRIS[k];
+    const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
+    const base = new T3.Color(col), dark = base.clone().multiplyScalar(.45), light = base.clone().lerp(new T3.Color(0xffffff), .25);
+    const g = x.createRadialGradient(64, 64, 10, 64, 64, 62); g.addColorStop(0, '#' + light.getHexString()); g.addColorStop(.7, '#' + base.getHexString()); g.addColorStop(1, '#' + dark.getHexString());
+    x.fillStyle = g; x.beginPath(); x.arc(64, 64, 62, 0, Math.PI * 2); x.fill();
+    x.strokeStyle = 'rgba(0,0,0,.18)'; x.lineWidth = 1.2; for (let i = 0; i < 48; i++) { const a = i / 48 * Math.PI * 2; x.beginPath(); x.moveTo(64 + Math.cos(a) * 22, 64 + Math.sin(a) * 22); x.lineTo(64 + Math.cos(a) * 58, 64 + Math.sin(a) * 58); x.stroke(); }
+    x.fillStyle = '#0b0908'; x.beginPath(); x.arc(64, 64, 22, 0, Math.PI * 2); x.fill();                    // pupila
+    x.strokeStyle = 'rgba(0,0,0,.6)'; x.lineWidth = 4; x.beginPath(); x.arc(64, 64, 61, 0, Math.PI * 2); x.stroke(); // anillo
+    x.fillStyle = 'rgba(255,255,255,.95)'; x.beginPath(); x.arc(80, 46, 9, 0, Math.PI * 2); x.fill();          // brillo
+    x.fillStyle = 'rgba(255,255,255,.5)'; x.beginPath(); x.arc(50, 82, 4, 0, Math.PI * 2); x.fill();
+    const t = new T3.CanvasTexture(c); t.colorSpace = T3.SRGBColorSpace; return IRIS[k] = t;
+  }
+  const mk = (geo, mat, cast = false) => { const m = new T3.Mesh(geo, mat); m.castShadow = cast; return m; };
+  W.buildFace = function (o, C, bones, stick, hairM, skinM) {
+    const F = { eyes: [], brows: [] };
+    const skinD = new T3.MeshStandardMaterial({ color: C.skin.clone().multiplyScalar(.9), roughness: .6 });
+    const white = new T3.MeshStandardMaterial({ color: 0xf2eee6, roughness: .25 });
+    const irisM = new T3.MeshStandardMaterial({ map: irisTex(o.eyes ?? 0x5a3a1e), roughness: .2, transparent: true });
+    const lash = new T3.MeshStandardMaterial({ color: 0x1a120c, roughness: .8 });
+    const R = .0118;
+    for (const sx of [-1, 1]) {
+      const g = new T3.Group(); stick(g, bones.head, new T3.Vector3(sx * .034, 1.713, .1035));
+      const ball = new T3.Group(); g.add(ball);                       // gira para mirar
+      ball.add(mk(new T3.SphereGeometry(R, 20, 14), white));
+      const ir = mk(new T3.CircleGeometry(R * .56, 24), irisM); ir.position.z = R * .985; ball.add(ir);
+      // párpados: casquetes algo mayores que el globo; el superior baja al parpadear y acompaña la mirada
+      const up = new T3.Group(); g.add(up); const lu = mk(new T3.SphereGeometry(R * 1.13, 22, 10, 0, Math.PI * 2, 0, Math.PI * .5), skinD); up.add(lu);
+      const eu = mk(new T3.TorusGeometry(R * 1.13, .0012, 5, 22, Math.PI), lash); eu.rotation.x = Math.PI / 2; eu.rotation.z = Math.PI; up.add(eu);
+      const dn = new T3.Group(); g.add(dn); const ld = mk(new T3.SphereGeometry(R * 1.1, 22, 8, 0, Math.PI * 2, Math.PI * .5, Math.PI * .5), skinD); dn.add(ld);
+      F.eyes.push({ g, ball, up, dn, sx });
+      // ceja arqueada
+      const bg = new T3.Group(); stick(bg, bones.head, new T3.Vector3(sx * .036, 1.736, .1135));
+      const curve = new T3.QuadraticBezierCurve3(new T3.Vector3(-sx * .017, -.002, 0), new T3.Vector3(0, .0045, .002), new T3.Vector3(sx * .018, -.004, -.004));
+      bg.add(mk(new T3.TubeGeometry(curve, 10, .0028, 6, false), hairM)); F.brows.push({ g: bg, y0: bg.position.y, sx });
+    }
+    // nariz: puente, punta y aletas
+    const ng = new T3.Group(); stick(ng, bones.head, new T3.Vector3(0, 1.692, .114));
+    const bridge = mk(new T3.CapsuleGeometry(.0072, .022, 4, 10), skinM); bridge.position.set(0, .012, .002); bridge.rotation.x = -.32; ng.add(bridge);
+    const tip = mk(new T3.SphereGeometry(.0105, 14, 10), skinM); tip.position.set(0, -.002, .009); tip.scale.set(1, .9, .95); ng.add(tip);
+    for (const sx of [-1, 1]) { const al = mk(new T3.SphereGeometry(.0072, 10, 8), skinM); al.position.set(sx * .0095, -.004, .003); al.scale.set(.9, .8, 1); ng.add(al);
+      const hole = mk(new T3.SphereGeometry(.0026, 8, 6), new T3.MeshBasicMaterial({ color: 0x2a1610 })); hole.position.set(sx * .0055, -.0095, .006); hole.scale.set(1.2, .5, 1); ng.add(hole); }
+    // boca
+    const lipC = C.skin.clone().lerp(new T3.Color(0xb05a50), .42).multiplyScalar(.92);
+    const lipM = new T3.MeshStandardMaterial({ color: lipC, roughness: .4 });
+    const mg = new T3.Group(); stick(mg, bones.head, new T3.Vector3(0, 1.656, .114));
+    const cav = mk(new T3.SphereGeometry(.0175, 18, 10), new T3.MeshBasicMaterial({ color: 0x24100e })); cav.scale.set(1, .1, .25); cav.position.z = -.001; mg.add(cav);
+    const teeth = mk(new T3.BoxGeometry(.022, .004, .003), new T3.MeshStandardMaterial({ color: 0xf1ece0, roughness: .3 })); teeth.position.set(0, .0022, .0005); mg.add(teeth);
+    const ul = mk(new T3.SphereGeometry(.0185, 18, 10), lipM); ul.scale.set(1, .26, .4); ul.position.set(0, .0036, .0014); mg.add(ul);
+    const ll = mk(new T3.SphereGeometry(.0172, 18, 10), lipM); ll.scale.set(1, .32, .44); ll.position.set(0, -.0038, .0014); mg.add(ll);
+    for (const sx of [-1, 1]) { const cn = mk(new T3.SphereGeometry(.0028, 8, 6), new T3.MeshBasicMaterial({ color: lipC.clone().multiplyScalar(.6) })); cn.position.set(sx * .0185, 0, -.001); cn.visible = false; mg.add(cn); F['corner' + sx] = cn; }
+    // dirección «al frente» y punto entre los ojos, en el espacio del hueso de la cabeza (en reposo, mirando a +Z)
+    const mf = new T3.Object3D(), mb = new T3.Object3D(); stick(mf, bones.head, new T3.Vector3(0, 1.713, .11)); stick(mb, bones.head, new T3.Vector3(0, 1.713, -.05));
+    F.fwd = mf.position.clone().sub(mb.position).normalize(); F.eyeMid = mf.position.clone();
+    Object.assign(F, { mg, cav, teeth, ul, ll, ng, seed: (o.num || 0) * 2.31 + (o.skin || 0) * .7 + (o.hair || 0) * 1.3 });
+    return F;
+  };
+  // parpadeo sin estado: los instantes salen de un azar fijo por personaje
+  const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  function blinkAt(t, seed) {
+    let tt = rnd(seed) * 2, k = 0, b = 0;
+    while (tt < t + .3 && k < 400) { const d = t - tt; if (d > -0.02 && d < .32) { b = Math.max(b, d < .08 ? d / .08 : 1 - (d - .08) / .22); }
+      if (rnd(seed + k * 3.7) < .18) { const d2 = t - (tt + .35); if (d2 > -0.02 && d2 < .3) b = Math.max(b, d2 < .07 ? d2 / .07 : 1 - (d2 - .07) / .2); }   // doble
+      tt += 2 + rnd(seed + k * 1.9) * 4; k++; }
+    return clamp(b);
+  }
+  // mirada: hacia q.lookAt (punto del mundo) con pequeñas sacadas cada 0,4–1,5 s
+  function saccade(t, seed) { let tt = 0, k = 0, cur = [0, 0]; while (tt < t && k < 200) { cur = [(rnd(seed + k) - .5) * .12, (rnd(seed + k + 50) - .5) * .07]; tt += .4 + rnd(seed + k * 2.3) * 1.1; k++; } return cur; }
+  const V = new T3.Vector3(), Q = new T3.Quaternion(), M = new T3.Matrix4();
+  W.animateFace = function (p, q) {
+    const F = p.userData.face, t = q.t || 0;
+    // boca
+    const L = q.lips || [0, 0, 0], open = clamp(L[0]), wide = clamp(L[1] || 0), round = clamp(L[2] || 0);
+    const sxw = 1 + .14 * wide - .28 * round;
+    F.cav.scale.set(sxw * (.9 - .12 * open), .1 + .42 * open, .25 + .1 * open); F.cav.position.y = -.0035 * open;
+    F.teeth.visible = open > .25; F.teeth.scale.x = sxw * .85;
+    F.ul.position.y = .0036 + .001 * open; F.ul.scale.set(sxw, .26, .4 + .08 * round); F.ul.position.z = .0014 + .002 * round;
+    F.ll.position.y = -.0038 - .0075 * open; F.ll.scale.set(sxw * (1 - .08 * open), .32, .44 + .08 * round); F.ll.position.z = .0014 + .002 * round;
+    F['corner-1'].position.x = -.0185 * sxw; F['corner1'].position.x = .0185 * sxw; F['corner-1'].position.y = F['corner1'].position.y = -.0025 * open;
+    // cabeza que mira a q.lookAt (corrige la postura de la captura; hasta ~35°)
+    if (q.lookAt && q.headAim !== false && p.userData.bones.head) { const hb = p.userData.bones.head; p.updateMatrixWorld(true); V.set(q.lookAt[0], q.lookAt[1], q.lookAt[2]); hb.worldToLocal(V);
+      const f = F.fwd; V.sub(F.eyeMid);
+      const qq = new T3.Quaternion().setFromUnitVectors(f, V.clone().normalize()); const ang = 2 * Math.acos(Math.min(1, Math.abs(qq.w)));
+      if (ang > 1e-4) { const k = Math.min(1, .35 / ang) * .85; hb.quaternion.multiply(new T3.Quaternion().slerp(qq, k)); } }
+    // ojos: mirada (en el espacio de cada ojo) + sacadas; parpadeo; el párpado superior sigue la mirada vertical
+    const sc = saccade(t, F.seed), bl = blinkAt(t, F.seed);
+    for (const e of F.eyes) {
+      let yaw = sc[0], pitch = sc[1];
+      if (q.lookAt) { e.g.updateMatrixWorld(true); V.set(q.lookAt[0], q.lookAt[1], q.lookAt[2]); e.g.worldToLocal(V); yaw += clamp(Math.atan2(V.x, V.z), -.45, .45); pitch += clamp(Math.atan2(V.y, Math.hypot(V.x, V.z)), -.3, .3); }
+      e.ball.rotation.set(-pitch, yaw, 0);
+      e.up.rotation.x = lerp(-.42 - pitch * .7, .75, bl);                // abierto ↔ cerrado
+      e.dn.rotation.x = .62 - pitch * .25 + .12 * bl;
+    }
+    // cejas: suben con la energía de la voz (remarca) o con q.brow (-1 fruncido … 1 sorpresa)
+    const br = clamp((q.brow || 0) + .6 * clamp(open - .55) , -1, 1);
+    for (const b of F.brows) { b.g.position.y = b.y0 + .0035 * br * p.userData.H; b.g.rotation.z = b.sx * -.12 * Math.min(0, br); }
+    // cabeza: acompaña levemente lo que dice (asiente con la energía)
+    if (q.lips && p.userData.bones.head) { const nod = .05 * (open - .3) + .02 * Math.sin(t * 2.1 + F.seed); EAx(p.userData.bones.head, nod, .03 * Math.sin(t * 0.9 + F.seed)); }
+  };
+  const E = new T3.Euler(), QQ = new T3.Quaternion();
+  function EAx(b, x, y) { E.set(x, y, 0); QQ.setFromEuler(E); b.quaternion.multiply(QQ); }
 })();

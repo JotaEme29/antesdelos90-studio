@@ -5,3 +5,5 @@ import * as SkeletonUtils from '../node_modules/three/examples/jsm/utils/Skeleto
 window.GLTFLoader = GLTFLoader; window.SkeletonUtils = SkeletonUtils;
 import { BVHLoader } from '../node_modules/three/examples/jsm/loaders/BVHLoader.js';
 window.BVHLoader = BVHLoader;
+import * as BufferGeometryUtils from '../node_modules/three/examples/jsm/utils/BufferGeometryUtils.js';
+window.BufferGeometryUtils = BufferGeometryUtils;
