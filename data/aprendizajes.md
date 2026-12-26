@@ -220,3 +220,9 @@ Miguel: «la fluidez, el balón como se mueve, los jugadores. Se siente muy flui
 - **Míster Toni n.º 11 · El capitán** · ~57 h: **1.070 vistas** (n.º 9 a ~65 h: 1.190; n.º 10 a 57 h: 745), 21 likes = 20 por 1000, 2 comentarios. Analytics: se quedan **59,0 %**, retención a la mitad 61 %, final **27 %**, sin una caída fuerte (la mayor, al final), 0 suscriptores. Es el Toni que mejor retiene a esta edad. Análisis de Gemini (48 h) aún sin llegar.
 - **Míster Toni n.º 10 · La salida** · cierre a 72 h (81 h): **751 vistas**, 12 likes = 16 por 1000, 0 comentarios, se quedan 53,9 %, retención final 27 %, mayor caída en el segundo 7,2, 0 suscriptores. El más bajo de Toni; se queda como prueba de que el gancho de una frase larga no funciona.
 - Experimento 21–27 (pregunta de una palabra), comentarios por 1000 vistas: Ep. 2, 4,1 (9 de 2.205); Toni n.º 11, 1,9; n.º 9, 0,8; n.º 10, n.º 12 y Ep. 3, 0. Se cierra el lunes 28.
+
+### Jugadores v4 (26-12, prueba a petición de Miguel)
+- Referencia de Miguel: Short de @futbolesperado con jugadores «casi reales» (motor 3D con modelos con esqueleto y movimiento de datos de seguimiento).
+- 1.ª prueba (maniquí CC0 de Quaternius + gestos a mano): «Se ve muy mal… lageados… el número le va saltando». 2.ª (zancada integrada, dorsal en la tela, despeje con captura real CMU): «Aún se ve muy antinatural… corriendo con calambre». 3.ª (carreras reales de la CMU, cadencia limitada a 1,7 ciclos/s, ~5,5 m/s): **«Está mejor»**.
+- Aprendido: solo se ve natural lo que sale de una captura real; nada de gestos hechos a mano ni animaciones de videojuego. Falta material de fútbol (conducir, proteger, chocar, controlar, portero): Mixamo (cuenta de Adobe de Miguel) o más capturas libres.
+- Estado: `ejemplos/jugadores-v4/` y `engine3d/players.js`; los episodios siguen con el motor v3 hasta que Miguel decida.
