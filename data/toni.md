@@ -5,7 +5,7 @@ Cada una: gancho con pregunta que divide, un problema real, qué hace Toni, la e
 Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no se repita la enseñanza dos días seguidos.
 **Desde el n.º 6 (experimento 14–20 dic):** el cierre anuncia el siguiente episodio («Mañana, en Míster Toni: …», con el tema siguiente de esta lista) justo antes de la pregunta final; personajes que vuelven cuando encaje (Dani, el suplente; el padre de la grada).
 
-**Desde el n.º 15 (mar 29-12): motor de jugadores v4** (ver CLAUDE.md → Míster Toni y `ejemplos/mister-toni-v4/`). Escribir las historias con los gestos que hay: esperar, escuchar, hablar, protestar, señalar, saludar, brazosarriba, celebrar, sentado, consolar, calentar, darlamano, correr/trotar/andar y golpeo. **Planos de perfil, espalda o abiertos; nada de cara de frente en primer plano ni boca que habla** (Miguel, 26-12). Toni: piel clara, barba corta, poco pelo.
+**Desde el n.º 15 (mar 29-12): motor de jugadores v4** (ver CLAUDE.md → Míster Toni y `ejemplos/mister-toni-v4/`). Escribir las historias con los gestos que hay: esperar, escuchar, hablar, protestar, señalar, saludar, brazosarriba, celebrar, sentado, consolar, calentar, darlamano, correr/trotar/andar y golpeo. **Planos de perfil, espalda o abiertos; nada de cara de frente en primer plano ni boca que habla** (Miguel, 26-12). Toni: piel clara, barba corta, poco pelo. **Desde el n.º 15, personas realistas Rocketbox con uniformes y planos abiertos: modelo `ejemplos/mister-toni-v5/`** (Miguel, 26-12).
 
 ## Hechos
 - n.º 1 · Once conos: ganó 25-0 entre semana y perdió 0-5 (2026-12-02)

@@ -32,8 +32,39 @@
       });
       n.material = Array.isArray(n.material) ? ms : ms[0];
     });
+    o.userData.bodyImg = T.bc && T.bc.image;
     return HUM[name] = o;
   };
+  // equipación del equipo sobre la textura de los futbolistas Rocketbox (Sports_Male_02/03): la piel y las botas se quedan; camiseta,
+  // pantalón y medias se pintan con los colores del equipo (los pliegues los da el mapa de relieve) y se escriben dorsal y nombre.
+  // Zonas de la textura (1024 px): columnas de los lados = piernas (pantalón v<215, medias 330–600); centro (304–736) = camiseta.
+  W.kitTexture = function (img, kit) {
+    const N = 1024, c = document.createElement('canvas'); c.width = c.height = N; const x = c.getContext('2d');
+    x.drawImage(img, 0, 0, N, N); const D = x.getImageData(0, 0, N, N), d = D.data;
+    const col = h => { const k = new T3.Color(h); return [k.r * 255, k.g * 255, k.b * 255]; };
+    const SH = col(kit.shirt ?? 0x2460ce), SO = col(kit.shorts ?? 0x10182c), SK = col(kit.socks ?? kit.shirt ?? 0x2460ce), TR = col(kit.trim ?? 0xffffff);
+    for (let v = 0; v < N; v++) for (let u = 0; u < N; u++) {
+      const i = (v * N + u) * 4, r = d[i], g = d[i + 1], b = d[i + 2];
+      const skin = r > g && g > b && r - b > 35 && g / (r + 1) > .5 && r > 90;
+      const trim = r > 150 && g < 120 && b < 90;                       // ribete naranja del original
+      const side = u < 304 || u > 736; let t = null;
+      if (skin) continue;
+      if (side) { if (v < 215) t = SO; else if (v >= 330 && v < 600) t = (v > 330 && v < 352) ? TR : SK; }
+      else if (v < 870) t = trim ? TR : SH;
+      if (!t) continue;
+      const l = (r + g + b) / 765, f = .86 + .14 * Math.min(1, l * 1.6);  // matiz muy leve del original (sin rayas)
+      d[i] = t[0] * f; d[i + 1] = t[1] * f; d[i + 2] = t[2] * f;
+    }
+    x.putImageData(D, 0, 0);
+    // dorsal y nombre en la espalda (en la textura están girados 180°)
+    x.save(); x.translate(512, 190); x.rotate(Math.PI); x.fillStyle = kit.numColor || '#ffffff'; x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.font = 'bold 150px Arial'; x.fillText(String(kit.num ?? ''), 0, 0);
+    if (kit.name) { x.font = 'bold 44px Arial'; x.fillText(kit.name.toUpperCase(), 0, -150); }
+    x.restore();
+    if (kit.num !== undefined) { x.fillStyle = kit.numColor || '#ffffff'; x.font = 'bold 46px Arial'; x.textAlign = 'center'; x.fillText(String(kit.num), 545, 600); }   // número del pecho
+    const tx = new T3.CanvasTexture(c); tx.colorSpace = T3.SRGBColorSpace; tx.anisotropy = 4; tx.flipY = true; return tx;
+  };
+
   // o: height (m), seed
   W.makeHuman = function (name, o = {}) {
     const root = W.SkeletonUtils.clone(HUM[name]);
@@ -43,6 +74,8 @@
     const H = .01 * (o.height || base) / base; root.scale.setScalar(H);
     const bones = {}; for (const k in KEYS) if (byName[KEYS[k]]) bones[k] = byName[KEYS[k]];
     const restQ = []; root.traverse(n => { if (n.isBone) restQ.push([n, n.quaternion.clone()]); });
+    if (o.kit && HUM[name].userData.bodyImg) { const kt = W.kitTexture(HUM[name].userData.bodyImg, o.kit);
+      root.traverse(n => { if (!n.isMesh) return; const ms = [].concat(n.material).map(m => /body/.test(m.name) ? Object.assign(m.clone(), { map: kt }) : m); n.material = Array.isArray(n.material) ? ms : ms[0]; }); }
     const M = {}; if (mesh) for (const k in mesh.morphTargetDictionary) M[k.replace(/^.*\./, '')] = mesh.morphTargetDictionary[k];
     { const bl = W.blob(.6); bl.scale.setScalar(1 / H); bl.position.y = .015 / H; root.add(bl); }
     root.userData = { skel: 'rb', bones, H, restQ, morph: mesh, M, eyeRest: [bones.eyeL && bones.eyeL.quaternion.clone(), bones.eyeR && bones.eyeR.quaternion.clone()], seed: o.seed ?? (name.length * 1.7 + (o.height || 0) * 3) };
