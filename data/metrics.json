@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26T06:36:50+00:00",
+  "updated": "2026-12-26T13:42:15+00:00",
   "channel": {
     "viewCount": "26623",
-    "subscriberCount": "72",
+    "subscriberCount": "73",
     "hiddenSubscriberCount": false,
     "videoCount": "38"
   },
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 5,
-      "live_views": 1129,
+      "live_views": 1133,
       "live_likes": 23,
       "live_comments": 0,
       "retention": [
@@ -12542,7 +12542,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 0,
-      "live_views": 29,
+      "live_views": 30,
       "live_likes": 0,
       "live_comments": 0,
       "sources": {
@@ -13445,8 +13445,8 @@
       "comments": 3,
       "shares": 26,
       "subscribersGained": 17,
-      "live_views": 2205,
-      "live_likes": 87,
+      "live_views": 2221,
+      "live_likes": 88,
       "live_comments": 9,
       "retention": [
         [
@@ -14322,7 +14322,7 @@
       "comments": 1,
       "shares": 1,
       "subscribersGained": 0,
-      "live_views": 1070,
+      "live_views": 1073,
       "live_likes": 21,
       "live_comments": 2,
       "retention": [
@@ -14761,8 +14761,8 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1165,
-      "live_likes": 35,
+      "live_views": 1190,
+      "live_likes": 38,
       "live_comments": 0,
       "sources": {
         "YT_CHANNEL": 2
@@ -14778,8 +14778,8 @@
       "title": "Se lesiona y deja de venir: ¿es cosa suya o de su entrenador? · Míster Toni #shorts",
       "published_at": "2026-12-26T06:36:48+00:00",
       "series": "toni",
-      "live_views": 1045,
-      "live_likes": 27,
+      "live_views": 1059,
+      "live_likes": 26,
       "live_comments": 0,
       "sources": {},
       "feed": 0,
