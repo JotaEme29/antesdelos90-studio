@@ -10,3 +10,8 @@ personajes con cara (niños y adultos), conos, balón y cámara de cine. Lo dibu
   `C.caption_chunks`). Ejemplo: `queue/2026-12-02-once-conos/`.
 - Instalar: `cd engine3d && npm install` (three@0.160.0; Playwright ya está en el sistema).
 - Render: ~4–5 fotogramas/s a 1080x1920 → un vídeo de 80 s tarda ~9 min de 3D + ~8 min de montaje. Se renderiza aquí, no en el workflow.
+
+## Jugadores v4 (prueba, 26-12-2026)
+- `players.js`: jugadores con esqueleto y animaciones capturadas (maniquí CC0 de Quaternius en `assets/ual/`). `await loadAthletes()` en `setupStory` (que puede ser `async`), `makeAthlete({shirt, shorts, socks, num, name, skin, hair, height})` y en cada fotograma `poseAthlete(p, {sp, dist, t, lean, shoulder, kick, hit, look})`.
+- `vendor/gltf.js`: GLTFLoader y SkeletonUtils de three@0.160 empaquetados con esbuild (orden en `vendor/src.js`). `render3d.cjs` los carga siempre; las historias v2/v3 no cambian.
+- Ejemplo: `ejemplos/jugadores-v4/`.

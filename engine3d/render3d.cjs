@@ -21,6 +21,10 @@ const Wd = +(opt('w') || 1080), Hd = +(opt('h') || 1920), FPS = +(opt('fps') || 
   console.log('motor 3D:', motor);
   await p.addScriptTag({ content: `window.MOTOR3D = ${JSON.stringify(motor)};` });
   await p.addScriptTag({ path: path.join(__dirname, 'world.js') });
+  // v4 (26-12, prueba): jugadores con esqueleto y animaciones capturadas (players.js). El modelo se pasa a la página en base64.
+  await p.exposeFunction('loadAsset3d', rel => fs.readFileSync(path.join(__dirname, 'assets', rel)).toString('base64'));
+  await p.addScriptTag({ path: path.join(__dirname, 'vendor/gltf.js') });
+  await p.addScriptTag({ path: path.join(__dirname, 'players.js') });
   await p.addScriptTag({ path: path.resolve(story) });
   const tj = JSON.parse(fs.readFileSync(timings, 'utf8'));
   await p.evaluate(([T, w, h]) => window.setupStory(T, w, h), [tj.T, Wd, Hd]);
