@@ -1,9 +1,10 @@
-# Comentarios · 2026-12-25
+# Comentarios · 2026-12-26
 
-9 comentarios de espectadores en los últimos 30 días (9 en total). Sin contestar = 0 respuestas. Úsalos para temas, dudas que repetir en pantalla y la tarjeta de comentario del siguiente episodio.
+10 comentarios de espectadores en los últimos 30 días (10 en total). Sin contestar = 0 respuestas. Úsalos para temas, dudas que repetir en pantalla y la tarjeta de comentario del siguiente episodio.
 
-## El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts (3)
+## El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts (4)
 
+- 2026-12-26 · hincapié · 0 likes · **sin contestar**
 - 2026-12-23 · Para atacar bloques bajos se necesita amplitud, eso lo da Nuno Méndez.... Y saber centrar es muy importante, porque se necesita mucha precisión y el efecto y la fuerza correcta para entregar el pase exitosamente 💪 · 0 likes
 - 2026-12-21 · Igual para mi Si hay enganche en ves de pivote trent Si es un equipo muy ofensivo un Hincapie para estar firmes abajo y tener seguridad Si es un equipo que juega mas por bandas Nuno · 1 likes
 - 2026-12-21 · Tengo una mejor q hace todo eso junto konrad laimer tremendo jugador · 0 likes
