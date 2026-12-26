@@ -13,7 +13,7 @@
     sun.intensity = 1.6; sun.color.set(0xffc590); sun.position.set(-60, 34, -10); hemi.intensity = 1.05; hemi.color.set(0xb0c6ff); r.toneMappingExposure = 1.05;
     setSky(scene, '#24345e', '#f0a060');
     await loadAthletes();
-    S.toni = makeAthlete({ tracksuit: true, shirt: 0x2b3d6e, shorts: 0x2b3d6e, stripe: 0xffffff, boots: 0xe8e8e8, skin: 1, hair: 1, height: 1.80 });
+    S.toni = makeAthlete({ tracksuit: true, shirt: 0x2b3d6e, shorts: 0x2b3d6e, stripe: 0xffffff, boots: 0xe8e8e8, skin: 3, hair: 1, beard: .75, bald: .8, height: 1.80 });   // Miguel, 26-12: «más claro… con algo de barba… poco cabello»
     await loadRunCycles(S.toni); await loadGestures(S.toni);          // las capturas se pasan con el maniquí en reposo
     const kids = [['Leo', 4, 1.72, 2, 2], ['Hugo', 3, 1.66, 0, 1], ['Álex', 6, 1.64, 3, 4], ['Marcos', 8, 1.68, 1, 3], ['Bruno', 10, 1.70, 0, 0]];
     S.kids = kids.map(([name, num, hgt, sk, hr], i) => { const p = makeAthlete({ kid: true, name, num, height: hgt, skin: sk, hair: hr, shirt: BLUE, shorts: NAVY, socks: BLUE }); scene.add(p); return p; });

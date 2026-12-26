@@ -33,19 +33,30 @@
     // ropa por zonas, en la postura de reposo (coordenadas del maniquí: y hacia arriba, 0 a 1,83 m; brazos en cruz). Se decide en
     // cada píxel con la posición de reposo (no por vértice): bordes limpios aunque la malla sea de pocos polígonos.
     const mat = new T3.MeshStandardMaterial({ roughness: .78, metalness: 0 });
-    const U = { cShirt: { value: C.shirt }, cShorts: { value: C.shorts }, cSocks: { value: C.socks }, cBoots: { value: C.boots }, cSkin: { value: C.skin }, cCuff: { value: C.cuff }, cHair: { value: new T3.Color(HAIR[(o.hair || 0) % HAIR.length]) }, tBack: { value: label(o.name, o.num ?? '') }, tFront: { value: label('', o.num ?? '') }, uTrack: { value: o.tracksuit ? 1 : 0 } };
+    const U = { cShirt: { value: C.shirt }, cShorts: { value: C.shorts }, cSocks: { value: C.socks }, cBoots: { value: C.boots }, cSkin: { value: C.skin }, cCuff: { value: C.cuff }, cHair: { value: new T3.Color(HAIR[(o.hair || 0) % HAIR.length]) }, tBack: { value: label(o.name, o.num ?? '') }, tFront: { value: label('', o.num ?? '') }, uTrack: { value: o.tracksuit ? 1 : 0 }, uBeard: { value: o.beard || 0 }, uBald: { value: o.bald || 0 } };
     mat.onBeforeCompile = sh => {
       Object.assign(sh.uniforms, U);
       sh.vertexShader = 'attribute vec3 rest;\nvarying vec3 vRest;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvRest = rest;');
-      sh.fragmentShader = 'uniform vec3 cShirt, cShorts, cSocks, cBoots, cSkin, cCuff, cHair;\nuniform sampler2D tBack, tFront;\nuniform float uTrack;\nvarying vec3 vRest;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      sh.fragmentShader = 'uniform vec3 cShirt, cShorts, cSocks, cBoots, cSkin, cCuff, cHair;\nuniform sampler2D tBack, tFront;\nuniform float uTrack, uBeard, uBald;\nvarying vec3 vRest;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
         { vec3 p = vRest; float ax = abs(p.x); vec3 c;
           if (p.y > 1.535 && ax < .115) {                                                      // cuello y cabeza, con el pelo pintado
             float hy = 1.772 - .12 * clamp((.07 - p.z) / .17, 0., 1.) + .012 * sin(p.x * 160.0);
-            c = (p.y > hy && p.y > 1.60) ? cHair * (.9 + .1 * sin(p.x * 520.0 + p.z * 300.0)) : cSkin; }
+            hy += .035 * uBald * smoothstep(-.02, .08, p.z);                                   // poco pelo (o.bald): entradas
+            bool crown = uBald > .5 && p.y > 1.795 - .05 * clamp((.02 - p.z) / .12, 0., 1.) && ax < .07;   // coronilla sin pelo
+            c = (p.y > hy && p.y > 1.60 && !crown) ? mix(cSkin, cHair, 1. - .45 * uBald) * (.9 + .1 * sin(p.x * 520.0 + p.z * 300.0)) : cSkin;
+            // barba corta (o.beard 0..1): mandíbula, mentón y bigote, con poro de vello; sin tocar labios ni mejillas altas
+            if (uBeard > 0. && c == cSkin && p.y > 1.58 && p.y < 1.69 && p.z > -.01) {
+              float jaw = (1. - smoothstep(1.632 - .012 * smoothstep(.04, .085, ax), 1.656 - .01 * smoothstep(.04, .085, ax), p.y)) * (1. - smoothstep(.080, .092, ax)) * smoothstep(-.015, .01, p.z);   // mandíbula y mentón
+              float big = smoothstep(1.660, 1.664, p.y) * (1. - smoothstep(1.672, 1.678, p.y)) * (1. - smoothstep(.026, .034, ax)) * step(.085, p.z);   // bigote
+              float pat = .8 * (1. - smoothstep(1.685, 1.70, p.y)) * smoothstep(.078, .084, ax) * smoothstep(-.012, -.002, p.z) * (1. - smoothstep(.018, .03, p.z));   // patillas
+              float mou = (abs(p.y - 1.655) < .006 && ax < .022 && p.z > .09) ? 0. : 1.;          // labios
+              jaw = max(jaw, max(big, pat));
+              float hilo = .75 + .25 * fract(sin(dot(p.xy * 900.0, vec2(12.9898, 78.233))) * 43758.5453);
+              c = mix(cSkin, cHair * .9, clamp(jaw * mou * uBeard * hilo, 0., .85)); } }
           else if (ax > .19 && p.y > 1.30) c = uTrack > .5 ? (ax < .70 ? cShirt : (ax < .725 ? cCuff : cSkin))   // chándal: manga larga
                                                  : (ax < .285 ? cShirt : (ax < .305 ? cCuff : cSkin)); // brazos: manga corta con ribete
           else if (uTrack > .5 && p.y <= .95 && p.y > .115) c = (p.y < .15 ? cCuff : cShorts) * (abs(ax - .09) < .006 && p.y > .2 ? 1.6 : 1.0);   // pantalón largo con raya
-          else if (p.y > .95) c = (p.y > 1.505 && ax < .11) ? cCuff : cShirt;                  // tronco, cuello de la camiseta
+          else if (p.y > .95) c = (p.y > 1.505 && ax < .11 && uTrack < .5) ? cCuff : cShirt;                  // tronco, cuello de la camiseta
           else if (p.y > .74) c = cShorts;                                                     // pantalón
           else if (p.y > .50) c = cSkin;                                                       // rodilla
           else if (p.y > .115) c = p.y > .465 ? cCuff : cSocks;                                // medias con vuelta
