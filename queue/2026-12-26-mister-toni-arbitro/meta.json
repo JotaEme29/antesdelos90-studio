@@ -27,5 +27,14 @@
   "error": null,
   "notes": "Míster Toni n.º 13 (3D, motor v2 por fecha, voz clonada). Sáb 26-12, 22:00 (el largo n.º 3 sale a las 20:00: 2 h de separación). Leo (el 4, capitán, del n.º 11), Bruno (el 10), el árbitro (16 años). Cierre: «Mañana, en Míster Toni: el que llega siempre tarde» (n.º 14, dom 27-12). Pregunta de una palabra (protestas / aplaudes), igual en voz, pantalla y comentario fijado (experimento 21–27). Mejoras de Gemini: pasa algo antes del segundo 5 (el gol anulado), pantalla final 2,8 s (antes 3,6).",
   "video_id": "EDz4virEC-E",
-  "uploaded_at": "2026-12-25T16:32:25+00:00"
+  "uploaded_at": "2026-12-25T16:32:25+00:00",
+  "social": {
+    "tiktok": {
+      "tries": 1,
+      "publish_id": "v_inbox_file~v2.7723731469055592470",
+      "status": "SEND_TO_USER_INBOX",
+      "ok": true,
+      "at": "2026-12-26T21:44:58+00:00"
+    }
+  }
 }
