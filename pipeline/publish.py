@@ -58,6 +58,21 @@ def add_to_playlist(yt, vid, m):
     except HttpError as e:
         return "pendiente: falta el permiso para listas (repetir get_token.py)" if e.resp.status in (401, 403) else f"error {e.resp.status}"
 
+def backfill_playlists():
+    """26-12: los vídeos ya subidos de cada serie que aún no están en su lista se añaden (cuando el token tenga el permiso)."""
+    pend = [(s, d, m) for s, d, m in items() if m.get("video_id") and m.get("series") in LISTA and m.get("status") in ("scheduled", "published")
+            and not (m.get("playlist") or "").strip() or (m.get("video_id") and str(m.get("playlist", "")).startswith(("pendiente", "error", "sin lista")))]
+    if not pend: return
+    try:
+        from yt import youtube
+        yt = youtube()
+        for s, d, m in pend:
+            r = add_to_playlist(yt, m["video_id"], m)
+            print(f"lista · {s}: {r}")
+            if r and r.startswith("pendiente"): print("  (el token no tiene el permiso de listas: repetir get_token.py)"); m["playlist"] = r; save_meta(d, m); break
+            m["playlist"] = r; save_meta(d, m)
+    except Exception as e: print("listas: no se pudo revisar:", str(e)[:200])
+
 from zoneinfo import ZoneInfo
 MAD = ZoneInfo("Europe/Madrid")
 WINDOW_H = 30   # solo se sube lo que se publica en las próximas 30 h: hasta entonces se puede frenar
@@ -78,6 +93,7 @@ def main():
                 m["publish_at"] = next_slot(taken); taken.append(parse(m["publish_at"]))
             m["status"] = "approved"; save_meta(d, m); print(f"voz recibida: {slug} → {m['publish_at']}")
     todo = [(s, d, m) for s, d, m in items() if m.get("status") == "approved" and not m.get("video_id") and parse(m["publish_at"]) <= limit]
+    backfill_playlists()
     if not todo: print("Nada pendiente."); return
     from yt import youtube
     yt = youtube(); fails = 0
