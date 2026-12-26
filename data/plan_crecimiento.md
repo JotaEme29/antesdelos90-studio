@@ -33,7 +33,8 @@ Hecho con cuatro informes del 26-12 (especialista en crecimiento de YouTube, est
 - **Comentario fijado** con la lista de reproducción de la serie.
 - Una vez por semana, **responder con un Short** al mejor comentario.
 
-## Propuestas que necesitan el sí de Miguel
+## Propuestas · APROBADAS por Miguel el 26-12 («Sí, aplica todas las sugerencias»)
+(1 y 2 empiezan el lunes 28-12 con el Explicado n.º 1 a las 20:00; 3 y 4 están en la cola de `data/explicados.md`.)
 1. **Segundo Short diario** (además de Toni): una posición, concepto o «¿por qué…?» de 45–75 s. La serie que suscribe es la de explicaciones (8 subs/1000 vistas); con dos al día se prueban el doble de ganchos. Ninguna fuente demuestra que 3 al día sea mejor que 2.
 2. **Actualidad, una vez** (hoy solo cuando Miguel la pide): España campeona del Mundial 2026 (1-0 a Argentina en la prórroga; el minuto del gol no coincide entre fuentes y hay que cruzarlo) con la fórmula «¿Por qué nadie le quitaba el balón a España? Te lo explico» (Pedro el Ingeniero: 692.000 vistas con ese título).
 3. **Test «¿Qué posición eres?» en 60 s** (quiz, formato de los canales que más crecen, unido a Las posiciones).

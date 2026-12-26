@@ -1,6 +1,21 @@
 # Explicado por un entrenador · lista de temas
 
-**PARADO desde el 10-12 (Miguel):** sus huecos los ocupa «Las posiciones», 1 a 1 (central, lateral, pivote, interior, mediapunta, extremo, delantero centro, portero).
+**VUELVE el lunes 28-12 (Miguel, 26-12: «aplica todas las sugerencias»)** como segundo Short diario: todos los días salvo el sábado a las 20:00 Madrid, 45–75 s, «¿Por qué…? Te lo explico», numeración nueva desde el n.º 1. Reglas en CLAUDE.md y `data/plan_crecimiento.md`.
+(Del 10-12 al 27-12 estuvo parado; Las posiciones siguen lunes y jueves a las 22:00.)
+
+## Cola desde el 28-12 (por orden; cada dato con dos fuentes)
+1. lun 28-12 · ¿Por qué nadie le quitaba el balón a España? (España campeona del Mundial 2026; excepción de actualidad aprobada por Miguel)
+2. ¿Por qué el Barça de Flick deja la línea tan alta? (línea adelantada y presión al balón; sin cifras de temporadas pasadas)
+3. ¿Por qué el Arsenal marca tantos goles de córner? (bloqueos y ataque al espacio)
+4. ¿Por qué Lamine, Salah y Saka juegan con la pierna cambiada? (y el lateral que compensa)
+5. ¿Por qué te quedas congelado en el uno contra uno? (fútbol base)
+6. ¿Por qué tu hijo no juega? Lo que el entrenador no te dice (padres)
+7. ¿Por qué el lateral se mete por dentro? (confirmar ejemplos con dos fuentes)
+8. ¿Qué es el tercer hombre? (concepto)
+9. ¿Presionar o replegar tras perder el balón? (concepto)
+10. Messi camina y decide partidos: ¿debe correr menos tu hijo?
+11. Cucurella: todos se ríen… ¿qué hace de verdad?
+12. ¿Qué posición eres? Test en 60 segundos
 
 Lunes y jueves a las 22:00 (hasta el 12-12 también el sábado). Voz clonada desde el 10-12 (Miguel: «no quiero grabar por ahora. todo clonado»). Siempre: un concepto que la gente busca + un equipo famoso + su tarea.
 
