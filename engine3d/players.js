@@ -85,9 +85,26 @@
   const cycOf = (sp, H) => { const [, wW, wJ, wS] = weights(sp); const m = wW + wJ + wS; return m < 1e-6 ? 1e9 : (wW * CYC.Walk_Loop + wJ * CYC.Jog_Fwd_Loop + wS * CYC.Sprint_Loop) / m * H; };
   // fase de la zancada SIN saltos: se integra la cadencia (velocidad / metros por ciclo) desde t0. Antes se dividía la distancia
   // total por un ciclo que cambiaba con la velocidad, y las piernas pegaban saltos al acelerar o frenar (Miguel, 26-12: «lageados»).
+  // ciclos por segundo para una velocidad. Con carreras reales (W.CYCLES), la cadencia se limita a 1,7 ciclos/s: por encima, el
+  // pie patina un poco, pero las piernas no se aceleran como si tuviera un calambre (Miguel, 26-12).
+  W.cadence = function (sp, H) {
+    if (!W.CYCLES) return sp / cycOf(sp, H);
+    const c = W.cycleMix(sp); if (!c) return 0;
+    const d = lerp(c.a.dist, c.b.dist, c.k) * H; return Math.min(sp / d, 1.7);
+  };
+  W.cycleMix = function (sp) {                                        // dos ciclos vecinos por velocidad y cuánto del segundo
+    const C = W.CYCLES; if (!C || sp < .05) return null;
+    if (sp <= C[0].speed) return { a: C[0], b: C[0], k: 0 };
+    for (let i = 0; i < C.length - 1; i++) if (sp <= C[i + 1].speed) return { a: C[i], b: C[i + 1], k: (sp - C[i].speed) / (C[i + 1].speed - C[i].speed) };
+    return { a: C[C.length - 1], b: C[C.length - 1], k: 0 };
+  };
+  W.loadRunCycles = async function (ref, names = ['02_01', '16_35', '09_01']) {
+    const out = []; for (const n of names) out.push(W.makeCycle(await W.loadMocap(n, ref)));
+    W.CYCLES = out.sort((x, y) => x.speed - y.speed); return W.CYCLES;
+  };
   W.athleteGait = function (p, fn, t0, t, step = .033) {
     const H = p.userData.H; let ph = 0, a = fn(t0);
-    for (let u = t0 + step; u <= t + 1e-9; u += step) { const b = fn(u); const sp = Math.hypot(b[0] - a[0], b[1] - a[1]) / step; ph += sp * step / cycOf(sp, H); a = b; }
+    for (let u = t0 + step; u <= t + 1e-9; u += step) { const b = fn(u); const sp = Math.hypot(b[0] - a[0], b[1] - a[1]) / step; ph += step * W.cadence(sp, H); a = b; }
     const [, , sp] = W.vel(fn, t, .12); return { sp, phase: ph };
   };
   const QA = new T3.Quaternion(), EA = new T3.Euler();
@@ -101,7 +118,13 @@
     const set = (n, w, time) => { const a = u.A[n]; a.setEffectiveWeight(w / tot); a.time = time; };
     set('Idle_Loop', wI, ((q.t || 0) + (q.seed || 0)) % u.A.Idle_Loop.getClip().duration);
     set('Walk_Loop', wW, ph * u.A.Walk_Loop.getClip().duration); set('Jog_Fwd_Loop', wJ, ph * u.A.Jog_Fwd_Loop.getClip().duration); set('Sprint_Loop', wS, ph * u.A.Sprint_Loop.getClip().duration);
+    if (W.CYCLES) { u.A.Walk_Loop.setEffectiveWeight(0); u.A.Jog_Fwd_Loop.setEffectiveWeight(0); u.A.Sprint_Loop.setEffectiveWeight(0); u.A.Idle_Loop.setEffectiveWeight(1); }
     u.mixer.update(0);
+    if (W.CYCLES) {                                                   // carreras reales encima del reposo
+      const c = W.cycleMix(sp), wm = clamp(sp / .6);
+      if (c && wm > 0) { const hy1 = W.applyCycle(p, c.a, ph, wm); let hy = hy1; if (c.k > 0) { const hy2 = W.applyCycle(p, c.b, ph, c.k * wm); hy = lerp(hy1, hy2, c.k); }
+        p.position.y = (hy - c.a.hipY) * u.H * wm; }
+    }
     const B = u.bones;
     // capas por encima de la animación (giros locales de cada hueso)
     if (q.lean) { turn(B.spine001, 0, 0, .10 * q.lean); turn(B.hips, 0, 0, .06 * q.lean); }
@@ -156,9 +179,11 @@
       };
       walk(top, parentW0);
       const hp = sb.Hips.getWorldPosition(new T3.Vector3());
-      F.push({ L, hip: [(hp.x - hip0.x) * sc, (hp.y - foot0.y) * sc, (hp.z - hip0.z) * sc] });
+      const fl = sb.LeftToeBase.getWorldPosition(new T3.Vector3()).y, fr = sb.RightToeBase.getWorldPosition(new T3.Vector3()).y;
+      F.push({ L, hip: [(hp.x - hip0.x) * sc, (hp.y - foot0.y) * sc, (hp.z - hip0.z) * sc], fl: (fl - foot0.y) * sc, fr: (fr - foot0.y) * sc });
     }
-    return MOC[name] = { F, dur: n / 60, n, hipY: hipT.y };
+    const hipsParentW = parentW0.clone().multiply(restL.root || new T3.Quaternion());
+    return MOC[name] = { F, dur: n / 60, n, hipY: hipT.y, hipsParentW };
   };
   // pone la captura en el jugador (por encima de lo que haya: w = 0..1 de mezcla). t en segundos de la captura (con interpolación).
   // Devuelve la posición de la cadera en el suelo (x, z) de la captura, en metros del maniquí, para mover al jugador con ella.
@@ -168,5 +193,39 @@
     for (const k in A.L) { if (!u.bones[k] || !B.L[k]) continue; q.copy(A.L[k]).slerp(B.L[k], a); u.bones[k].quaternion.slerp(q, w); }
     const hx = lerp(A.hip[0], B.hip[0], a), hy = lerp(A.hip[1], B.hip[1], a), hz = lerp(A.hip[2], B.hip[2], a);
     return [hx, hy, hz];
+  };
+})();
+
+// ---------------------------------------------------------------- carrera real (3.ª prueba, 26-12; Miguel: «parece que el jugador
+// va corriendo con calambre»). Las carreras del maniquí de Quaternius son de videojuego (brazos rígidos, puños cerrados). Aquí se
+// sacan ciclos de carreras REALES de la CMU: de un apoyo del pie izquierdo al siguiente, a mitad de la toma, girados para correr
+// hacia +Z y con la costura del bucle suavizada. poseAthlete los usa en vez de los de Quaternius si están cargados (W.CYCLES).
+(function () {
+  const W = window, T3 = THREE, { clamp, lerp } = W.U;
+  W.makeCycle = function (m, pick = .5) {
+    const F = m.F, n = F.length, y = F.map(f => f.fl);
+    // periodo por autocorrelación de la altura del pie izquierdo (un ciclo = dos zancadas)
+    const mean = y.reduce((s, v) => s + v, 0) / n; let bestL = 0, bestC = -1e9;
+    for (let L = 28; L <= Math.min(100, n - 10); L++) { let c = 0; for (let i = 0; i + L < n; i++) c += (y[i] - mean) * (y[i + L] - mean); c /= (n - L); if (c > bestC) { bestC = c; bestL = L; } }
+    if (!bestL || n < bestL + 4) throw new Error('sin ciclo');
+    // empieza en el apoyo del izquierdo (mínimo) más cerca de la mitad de la toma que deje un ciclo entero
+    let a = 0, mv = 1e9; const c0 = Math.max(0, Math.floor((n - bestL) * pick) - bestL / 2), c1 = Math.min(n - bestL - 1, c0 + bestL);
+    for (let i = c0; i <= c1; i++) if (y[i] < mv) { mv = y[i]; a = i; }
+    const b = a + bestL;
+    const dx = F[b].hip[0] - F[a].hip[0], dz = F[b].hip[2] - F[a].hip[2]; const yaw = Math.atan2(dx, dz), dist = Math.hypot(dx, dz);
+    // giro para que corra hacia +Z (en el espacio del padre de la cadera)
+    const P = m.hipsParentW, Pi = P.clone().invert(), Ry = new T3.Quaternion().setFromAxisAngle(new T3.Vector3(0, 1, 0), -yaw);
+    const corr = Pi.clone().multiply(Ry).multiply(P);
+    const len = b - a, fr = [];
+    for (let i = 0; i < len; i++) { const L = {}; for (const k in F[a + i].L) L[k] = F[a + i].L[k].clone(); L.hips = corr.clone().multiply(L.hips); fr.push({ L, hy: F[a + i].hip[1] }); }
+    // costura: los últimos 8 fotogramas se acercan al primero
+    for (let i = 0; i < 8; i++) { const w = (i + 1) / 9, f = fr[len - 8 + i], g = fr[0]; for (const k in f.L) f.L[k].slerp(g.L[k], w * w); f.hy = lerp(f.hy, g.hy, w * w); }
+    return { fr, len, dist, sec: len / 60, speed: dist / (len / 60), hipY: m.hipY };
+  };
+  // pone un ciclo en la fase ph (0..1) con peso w
+  W.applyCycle = function (p, c, ph, w) {
+    const u = p.userData, f = (((ph % 1) + 1) % 1) * c.len, i = Math.floor(f), a = f - i, A = c.fr[i], B = c.fr[(i + 1) % c.len], q = new T3.Quaternion();
+    for (const k in A.L) { if (!u.bones[k]) continue; q.copy(A.L[k]).slerp(B.L[k], a); u.bones[k].quaternion.slerp(q, w); }
+    return lerp(A.hy, B.hy, a);
   };
 })();

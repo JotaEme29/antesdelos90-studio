@@ -14,3 +14,8 @@ Miguel (26-12), tras ver un Short de @futbolesperado con jugadores «casi reales
 - **Dorsal**: pintado en la tela desde el shader (se dobla con ella); ya no es una placa pegada a un hueso.
 - **Gestos a mano fuera**: el despeje es una captura real (CMU 10_03) pasada al maniquí; la carga con el hombro se quitó (no hay captura). Velocidades de partido para que la cadencia sea la de la captura.
 - Jugada nueva: Bruno conduce y se la deja larga; Leo sale en diagonal, llega antes, frena y despeja. 7,5 s.
+
+## Tercera versión (26-12, Miguel: «parece que el jugador va corriendo con calambre»)
+- Las carreras del maniquí (de videojuego: brazos rígidos y puños cerrados) se sustituyen por **carreras reales de la CMU** (andar 02_01, trote 16_35, carrera 09_01): ciclos sacados por autocorrelación del pie, girados hacia +Z y con la costura suavizada (`makeCycle`, `loadRunCycles`, `applyCycle`).
+- Cadencia limitada a 1,7 ciclos/s: a más velocidad el pie patina un poco, pero las piernas no se aceleran.
+- Leo corre a ~5,5 m/s (antes ~7): a esa velocidad las capturas se ven naturales.

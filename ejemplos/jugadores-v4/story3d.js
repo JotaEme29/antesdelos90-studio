@@ -26,6 +26,7 @@
     S.extra = [];
     for (let i = 0; i < 4; i++) { const p = makeAthlete({ num: [6, 8, 3, 11][i], shirt: i % 2 ? 0xff6a12 : 0x2460ce, socks: 0x2460ce, skin: i + 3, hair: i + 1 }); scene.add(p); S.extra.push(p); }
     S.ball = makeBall(); scene.add(S.ball);
+    await loadRunCycles(S.leo);                                       // 3.ª prueba: carreras reales (CMU) en vez de las de videojuego
     S.mk = await loadMocap(CLIP, S.leo);
     // en la captura: cuándo toca el balón (pie derecho rápido y abajo) y dónde están cadera y pie en ese momento
     const H = S.leo.userData.H, v = new THREE.Vector3(), L = S.leo; let prev = null; S.tc = null;
@@ -45,7 +46,7 @@
     const toeRel = rot(S.toeC[0] - S.hip0[0], S.toeC[1] - S.hip0[1]); S.anchor = [S.PC[0] - toeRel[0], S.PC[1] - toeRel[1]];   // cadera en TE
     S.mocPos = tt => { const hp = hipAt(C0 + (tt - S.TE)); const d = rot(hp[0] - S.hip0[0], hp[1] - S.hip0[1]); return [S.anchor[0] + d[0], S.anchor[1] + d[1]]; };
     const dir = [Math.sin(S.YAW), Math.cos(S.YAW)], e = S.anchor;
-    const LK = [[-1, [.9, -5.0]], [0, [1.6, -11.6]], [1.0, [2.6, -18.2]], [S.TE - .75, [e[0] - dir[0] * 3.4, e[1] - dir[1] * 3.4]], [S.TE - .3, [e[0] - dir[0] * 1.1, e[1] - dir[1] * 1.1]], [S.TE, e], [S.TE + 1, [e[0] + dir[0] * 2.2, e[1] + dir[1] * 2.2]]];
+    const LK = [[-1, [1.4, -9.0]], [0, [2.2, -14.0]], [1.0, [3.0, -19.0]], [S.TE - .75, [e[0] - dir[0] * 3.4, e[1] - dir[1] * 3.4]], [S.TE - .3, [e[0] - dir[0] * 1.1, e[1] - dir[1] * 1.1]], [S.TE, e], [S.TE + 1, [e[0] + dir[0] * 2.2, e[1] + dir[1] * 2.2]]];
     S.fLpath = tt => trackSmooth(LK, tt);
     S.fL = tt => { const w = clamp((tt - S.TE) / .3); if (w <= 0) return S.fLpath(tt); const a = S.fLpath(Math.min(tt, S.TE + .3)), b = S.mocPos(tt); const k = ease(w); return [lerp(a[0], b[0], k), lerp(a[1], b[1], k)]; };
     // Bruno: conduce a ~4,6 m/s, se la deja larga y frena al ver que Leo llega antes
