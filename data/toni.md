@@ -7,6 +7,8 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 
 **Desde el n.º 15 (mar 29-12): motor de jugadores v4** (ver CLAUDE.md → Míster Toni y `ejemplos/mister-toni-v4/`). Escribir las historias con los gestos que hay: esperar, escuchar, hablar, protestar, señalar, saludar, brazosarriba, celebrar, sentado, consolar, calentar, darlamano, correr/trotar/andar y golpeo. **Planos de perfil, espalda o abiertos; nada de cara de frente en primer plano ni boca que habla** (Miguel, 26-12). Toni: piel clara, barba corta, poco pelo. **Desde el n.º 15, personas realistas Rocketbox con uniformes y planos abiertos: modelo `ejemplos/mister-toni-v5/`** (Miguel, 26-12).
 
+**Desde el n.º 15 (Miguel, 28-12: «hay vídeos que no tienen mucho sentido… temas mal desarrollados, poco interesantes, quizás no se entiende la idea»):** reglas de CLAUDE.md → Míster Toni (idea en una frase, un conflicto, ≤ 3 personajes, 110–140 palabras, el problema se ve en el primer plano, prueba del espectador nuevo). Cola revisada: fuera los temas tibios o de logística («las notas del colegio o el entrenamiento», «mensajes al entrenador a las 23:00»); primero los que dividen: minutos iguales o gana el mejor, ¿por qué tu hijo no juega?, el padre que corrige en el coche, se queda congelado en el uno contra uno.
+
 ## Hechos
 - n.º 1 · Once conos: ganó 25-0 entre semana y perdió 0-5 (2026-12-02)
 - n.º 2 · Cada nivel de entrenador (2026-12-04)
@@ -38,8 +40,6 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 - ¿Por qué tu hijo no juega? Lo que el entrenador no te dice (padres)
 - Se queda congelado en el uno contra uno (jugadores)
 - Especializar a los 12 o probar todos los puestos (entrenadores)
-- Mensajes al entrenador a las 23:00 (padres)
-- Las notas del colegio o el entrenamiento (padres)
 - Dejar fuera al hijo del delegado (entrenadores)
 - Pruebas en otro club a mitad de temporada (jugadores y padres)
 **Desde el 26-12 (plan de crecimiento):** cada episodio cierra con «Pruébalo el sábado» (la regla o tarea concreta) y, cuando el tema lo pida, arco de 2–3 partes con «PARTE 2» en el primer fotograma.
