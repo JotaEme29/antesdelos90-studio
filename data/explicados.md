@@ -4,8 +4,8 @@
 (Del 10-12 al 27-12 estuvo parado; Las posiciones siguen lunes y jueves a las 22:00.)
 
 ## Cola desde el 28-12 (por orden; cada dato con dos fuentes)
-1. lun 28-12 · ¿Por qué nadie le quitaba el balón a España? (España campeona del Mundial 2026; excepción de actualidad aprobada por Miguel)
-2. ¿Por qué el Barça de Flick deja la línea tan alta? (línea adelantada y presión al balón; sin cifras de temporadas pasadas)
+1. ✅ lun 28-12 · ¿Por qué nadie le quitaba el balón a España? (España campeona del Mundial 2026; excepción de actualidad aprobada por Miguel) → `queue/2026-12-28-explicado-01-espana-balon` (preparado el 27-12)
+2. mar 29-12 · ¿Por qué el Barça de Flick deja la línea tan alta? (anunciado en el «Sígueme» del n.º 1) (línea adelantada y presión al balón; sin cifras de temporadas pasadas)
 3. ¿Por qué el Arsenal marca tantos goles de córner? (bloqueos y ataque al espacio)
 4. ¿Por qué Lamine, Salah y Saka juegan con la pierna cambiada? (y el lateral que compensa)
 5. ¿Por qué te quedas congelado en el uno contra uno? (fútbol base)

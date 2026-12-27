@@ -1,0 +1,40 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "explicado",
+  "series_n": 1,
+  "publish_at": "2026-12-28T20:00:00+01:00",
+  "title": "¿Por qué nadie le quitaba el balón a España? Te lo explico · Explicado n.º 1 #shorts",
+  "hook": "¿Por qué nadie le quitaba el balón a España?",
+  "description": "Cómo jugaba España, campeona del Mundial 2026: posesión y presión tras pérdida explicadas por un entrenador.\n\nTres cosas: el que tiene el balón nunca está solo (dos pases a los lados y uno por detrás), los demás nunca se ponen en la misma línea (amplitud y a la espalda de los medios rivales) y, cuando lo pierde, tres jugadores ya están cerca para recuperarlo. Según el informe técnico de la FIFA, en la presión tras pérdida España dominó el Mundial.\n\nCómo se entrena: 4 contra 4 con 3 comodines en 30 x 25 metros; dos toques como máximo; si lo pierdes, 5 segundos para recuperarlo y punto doble.\n\n¿Quién era el imprescindible: Rodri, Pedri o Lamine? Elige uno en comentarios.\n\nSígueme: mañana, por qué el Barça de Flick deja la línea tan alta.\n\n(Recreación en 3D, sin imágenes del partido. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #españa #posesion #tactica #entrenador",
+  "tags": [
+    "España",
+    "selección española",
+    "Mundial 2026",
+    "posesión",
+    "presión tras pérdida",
+    "rondo",
+    "juego de posición",
+    "Rodri",
+    "Pedri",
+    "Lamine Yamal",
+    "cómo juega España",
+    "táctica",
+    "Explicado por un entrenador",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://es.euronews.com/2026/07/19/espana-conquista-mundial-2026-ante-argentina-gol-ferran-torres",
+    "https://www.yucatan.com.mx/deportes/2026/07/19/final-mundial-2026-espana-argentina-campeon-partido.html",
+    "https://inside.fifa.com/es/news/publicado-informe-detallado-copa-mundial-2026",
+    "https://diario.elmundo.sv/deportes/la-posesion-del-balon-y-la-presion-tras-perdida-claves-del-exito-de-espana-segun-la-fifa",
+    "https://www.sofascore.com/news/why-spain-won-the-2026-world-cup-under-de-la-fuente",
+    "https://wtop.com/news/2026/07/espana-fue-fiel-a-su-estilo-e-impuso-su-escuela-sobre-el-corazon-de-argentina-en-el-mundial/"
+  ],
+  "music": "music/mixkit/744-mixkit.mp3",
+  "error": null,
+  "motor3d": "v3",
+  "notes": "Explicado por un entrenador · N.º 1 (vuelve el 28-12 como segundo Short diario, 20:00 Madrid; Miguel, 26-12). 3D con el motor v3 (modelo ejemplos/posiciones-3d-v3). España campeona del Mundial 2026: excepción de actualidad aprobada por Miguel el 26-12. Sin cifras; el gol de la final no se cuenta. Contenido: especialista en fútbol (encargo A, 27-12). Plan de crecimiento: imagen en movimiento desde el primer fotograma, gancho en grande, segundo bucle a los 4–6 s, «Sígueme» concreto y pregunta de bando con jugadores reales."
+}
