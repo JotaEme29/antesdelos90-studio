@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -36,5 +36,8 @@
   "music": "music/mixkit/744-mixkit.mp3",
   "error": null,
   "motor3d": "v3",
-  "notes": "Explicado por un entrenador · N.º 1 (vuelve el 28-12 como segundo Short diario, 20:00 Madrid; Miguel, 26-12). 3D con el motor v3 (modelo ejemplos/posiciones-3d-v3). España campeona del Mundial 2026: excepción de actualidad aprobada por Miguel el 26-12. Sin cifras; el gol de la final no se cuenta. Contenido: especialista en fútbol (encargo A, 27-12). Plan de crecimiento: imagen en movimiento desde el primer fotograma, gancho en grande, segundo bucle a los 4–6 s, «Sígueme» concreto y pregunta de bando con jugadores reales."
+  "notes": "Explicado por un entrenador · N.º 1 (vuelve el 28-12 como segundo Short diario, 20:00 Madrid; Miguel, 26-12). 3D con el motor v3 (modelo ejemplos/posiciones-3d-v3). España campeona del Mundial 2026: excepción de actualidad aprobada por Miguel el 26-12. Sin cifras; el gol de la final no se cuenta. Contenido: especialista en fútbol (encargo A, 27-12). Plan de crecimiento: imagen en movimiento desde el primer fotograma, gancho en grande, segundo bucle a los 4–6 s, «Sígueme» concreto y pregunta de bando con jugadores reales.",
+  "playlist": "Sistemas de juego explicados",
+  "video_id": "bsMIK7mWktE",
+  "uploaded_at": "2026-12-27T14:07:31+00:00"
 }
