@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:30:33+00:00",
+  "updated": "2026-12-27T14:09:06+00:00",
   "channel": {
     "viewCount": "27958",
     "subscriberCount": "76",
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 5,
-      "live_views": 1139,
+      "live_views": 1145,
       "live_likes": 23,
       "live_comments": 0,
       "retention": [
@@ -4390,7 +4390,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 167,
+      "live_views": 168,
       "live_likes": 1,
       "live_comments": 0,
       "retention": [
@@ -13853,7 +13853,7 @@
       "comments": 3,
       "shares": 36,
       "subscribersGained": 24,
-      "live_views": 2282,
+      "live_views": 2291,
       "live_likes": 92,
       "live_comments": 9,
       "retention": [
@@ -15169,7 +15169,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 3,
-      "live_views": 1227,
+      "live_views": 1229,
       "live_likes": 39,
       "live_comments": 0,
       "retention": [
@@ -15607,7 +15607,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1081,
+      "live_views": 1085,
       "live_likes": 26,
       "live_comments": 0,
       "sources": {
@@ -15624,7 +15624,7 @@
       "title": "Las fases del juego en el fútbol: ataque, defensa, transiciones y ABP, explicadas por un entrenador",
       "published_at": "2026-12-26T22:24:36+00:00",
       "series": "largo",
-      "live_views": 5,
+      "live_views": 7,
       "live_likes": 0,
       "live_comments": 1,
       "sources": {},
@@ -15638,7 +15638,7 @@
       "title": "El árbitro tiene 16 años y la grada le grita: ¿quién lo defiende? · Míster Toni #shorts",
       "published_at": "2026-12-26T22:24:36+00:00",
       "series": "toni",
-      "live_views": 927,
+      "live_views": 933,
       "live_likes": 20,
       "live_comments": 0,
       "sources": {},
@@ -16086,6 +16086,13 @@
   ],
   "fuera_de_cola": [
     {
+      "id": "bsMIK7mWktE",
+      "title": "¿Por qué nadie le quitaba el balón a España? Te lo explico · Explicado n.º 1 #shorts",
+      "privacy": "private",
+      "publish_at": "2026-12-28T19:00:00Z",
+      "cola": "no está"
+    },
+    {
       "id": "wXRuh25S5a8",
       "title": "El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados",
       "privacy": "public",
@@ -16333,6 +16340,11 @@
           "pos": 3,
           "id": "XK35KKryEUI",
           "title": "El 4-4-2 explicado: seguridad o rigidez #shorts"
+        },
+        {
+          "pos": 4,
+          "id": "bsMIK7mWktE",
+          "title": "¿Por qué nadie le quitaba el balón a España? Te lo explico · Explicado n.º 1 #shorts"
         }
       ]
     }
