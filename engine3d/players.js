@@ -192,8 +192,24 @@
     sample(0); const QS0 = {}; for (const k in MAP) QS0[k] = sb[MAP[k]].getWorldQuaternion(new T3.Quaternion());
     const hip0 = sb.Hips.getWorldPosition(new T3.Vector3()); const foot0 = sb.LeftFoot.getWorldPosition(new T3.Vector3());
     const tb = ref.userData.bones; ref.updateMatrixWorld(true);
+    // 28-12 (Miguel: «los jugadores siempre parecen tener los brazos detrás»): las personas Rocketbox están modeladas con los brazos
+    // en «A» (45° abajo) y la captura empieza en «T». Para pasar la captura, la referencia se pone en T (brazo horizontal hacia su lado);
+    // sin esto, cada gesto bajaba el brazo de más y lo llevaba hacia atrás. En el maniquí (ya en T) no cambia nada.
+    const saveQ = [];
+    { const refQ = ref.getWorldQuaternion(new T3.Quaternion()), refQi = refQ.clone().invert();
+      for (const [ua, fa] of [['upperarmL', 'forearmL'], ['upperarmR', 'forearmR']]) {
+        const U = tb[ua], F = tb[fa]; if (!U || !F) continue;
+        const d = F.getWorldPosition(new T3.Vector3()).sub(U.getWorldPosition(new T3.Vector3())).applyQuaternion(refQi).normalize();
+        if (Math.abs(d.y) < .2) continue;
+        const want = new T3.Vector3(d.x, 0, d.z).normalize();
+        const qW = refQ.clone().multiply(new T3.Quaternion().setFromUnitVectors(d, want)).multiply(refQi);
+        saveQ.push([U, U.quaternion.clone()]);
+        const uw = U.getWorldQuaternion(new T3.Quaternion()), pw = U.parent.getWorldQuaternion(new T3.Quaternion());
+        U.quaternion.copy(pw.invert().multiply(qW.multiply(uw))); ref.updateMatrixWorld(true);
+      } }
     const keyOf = new Map(); for (const k in tb) keyOf.set(tb[k], k);
     const QT0 = {}, restL = {}; for (const k in tb) { QT0[k] = tb[k].getWorldQuaternion(new T3.Quaternion()).premultiply(ref.getWorldQuaternion(new T3.Quaternion()).invert()); restL[k] = tb[k].quaternion.clone(); }
+    saveQ.forEach(([b, q]) => b.quaternion.copy(q)); ref.updateMatrixWorld(true);
     const top = tb.root || tb.hips; const parentW0 = top.parent.getWorldQuaternion(new T3.Quaternion()).premultiply(ref.getWorldQuaternion(new T3.Quaternion()).invert());
     const hipT = tb.hips.getWorldPosition(new T3.Vector3()); ref.worldToLocal(hipT);          // altura de la cadera del maniquí (sin escala)
     const sc = (hipT.y) / (hip0.y - foot0.y + .0001);
@@ -278,7 +294,7 @@
 (function () {
   const W = window, { clamp } = W.U;
   W.GESTOS = {
-    esperar:    ['40_10', 15, 33],        // de pie, natural: cambia el apoyo, manos a la cintura (el que escucha, el que espera)
+    esperar:    ['40_10', 6, 12],         // de pie, natural, brazos sueltos (28-12: el tramo 15–33 tenía las manos en la cintura; Miguel: «brazos detrás»)
     escuchar:   ['18_08', 0, 11],         // de pie en una conversación, escuchando
     hablar:     ['19_08', 1.4, 10],       // explica con las manos (Toni hablando)
     protestar:  ['18_10', 0, 7.5],        // gestos de enfado (un padre que grita, una protesta)

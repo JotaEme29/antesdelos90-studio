@@ -70,4 +70,5 @@ Cada día toca **la serie de la parrilla** (arriba). Plantilla: `ejemplos/pizarr
 
 ## Comprobaciones técnicas
 - Los workflows (`publish.yml`, `monitor.yml`) los lanza GitHub; para relanzar, un commit en `queue/` sirve.
+- Sustituir un vídeo ya subido y aún no público: `"replace": true` en su `meta.json` y commit. Publicar pasa el viejo a privado y sin fecha (se apunta en `replaced`; Miguel puede borrarlo en YouTube Studio), lo renderiza de nuevo y lo sube con la misma hora.
 - Estados de `meta.json`: `draft` → (`awaiting_voice` →) `approved` → `scheduled` → `published` / `failed` (con `error`).

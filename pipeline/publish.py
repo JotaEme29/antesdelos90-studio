@@ -92,6 +92,28 @@ def main():
             elif not pa or pa < now() + dt.timedelta(hours=3):
                 m["publish_at"] = next_slot(taken); taken.append(parse(m["publish_at"]))
             m["status"] = "approved"; save_meta(d, m); print(f"voz recibida: {slug} → {m['publish_at']}")
+    # 28-12: sustituir un vídeo ya subido y aún sin publicar ("replace": true en meta.json). El viejo pasa a privado y sin fecha
+    # (nada se borra: Miguel puede borrarlo en YouTube Studio) y el nuevo se renderiza y se sube con la misma hora.
+    rep = [(s, d, m) for s, d, m in allm if m.get("replace") and m.get("video_id") and m.get("status") == "scheduled"]
+    if rep:
+        from yt import youtube
+        yt0 = youtube()
+        for slug, d, m in rep:
+            old = m["video_id"]
+            try:
+                it = yt0.videos().list(part="status", id=old).execute().get("items", [])
+                if it:
+                    st = it[0]["status"]
+                    if st.get("privacyStatus") == "public": print(f"sustituir · {slug}: {old} ya es público; no se toca"); m.pop("replace", None); save_meta(d, m); continue
+                    st = {k: v for k, v in st.items() if k in ("privacyStatus", "selfDeclaredMadeForKids", "containsSyntheticMedia", "embeddable", "license", "publicStatsViewable")}
+                    st["privacyStatus"] = "private"
+                    yt0.videos().update(part="status", body={"id": old, "status": st}).execute()
+                m.setdefault("replaced", []).append(old)
+                for k in ("video_id", "uploaded_at", "replace"): m.pop(k, None)
+                m.update(status="approved", error=None, playlist=""); save_meta(d, m)
+                print(f"sustituir · {slug}: {old} pasa a privado sin fecha; se sube de nuevo")
+            except HttpError as e:
+                m.pop("replace", None); m.update(error="No se pudo sustituir: " + str(e)[:300]); save_meta(d, m); print("  ERROR al sustituir", e)
     todo = [(s, d, m) for s, d, m in items() if m.get("status") == "approved" and not m.get("video_id") and parse(m["publish_at"]) <= limit]
     backfill_playlists()
     if not todo: print("Nada pendiente."); return

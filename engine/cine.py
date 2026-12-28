@@ -181,8 +181,11 @@ def endcard(b, u, q1, q2, extra=None):
         b.paste(mm, (int(W2 / 2 - w / 2), int(560 * SS - h / 2)), mm)
     k = back((u - .1) / .4)
     if k > .05:
-        d.text((W2 / 2, 790 * SS), q1, font=font(80 * k, "Black"), fill=WHT, anchor="mm")
-        d.text((W2 / 2, 885 * SS), q2, font=font(80 * k, "Black"), fill=YEL, anchor="mm")
+        # 28-12 (Miguel: «el final sale mal el título»): cada línea se encoge hasta caber en 900 px (antes se salía de la pantalla)
+        for q, yy, col in ((q1, 790, WHT), (q2, 885, YEL)):
+            fs = 80
+            while fs > 40 and d.textlength(q, font=font(fs, "Black")) > 900 * SS: fs -= 2
+            d.text((W2 / 2, yy * SS), q, font=font(fs * k, "Black"), fill=col, anchor="mm")
     k2 = back((u - .35) / .4)
     if k2 > .05:
         w, h = 620 * SS * k2, 110 * SS * k2; d.rounded_rectangle((W2 / 2 - w / 2, 1040 * SS - h / 2, W2 / 2 + w / 2, 1040 * SS + h / 2), radius=h / 2, fill=YEL)

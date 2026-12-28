@@ -64,7 +64,7 @@ def overlay(b, t):
     C.toptitle(b, t, T["PREG"], T["END"], "¿MINUTOS PARA TODOS", "O LOS MEJORES?")
     C.nextep(b, t, T["SIG"] + .1, T["END"], "JUEVES: LA POSICIÓN DE BRUNO", y=1120)
     if t < T["END"]: C.caption_chunks(b, t, WORDS, KEYS, y=1300)
-    if t >= T["END"]: C.endcard(b, t - T["END"], "¿Minutos para todos o juegan los mejores?", "Elige bando.", "El jueves: la posición de Bruno, el mediapunta")
+    if t >= T["END"]: C.endcard(b, t - T["END"], "¿Minutos para todos", "o juegan los mejores?", "Elige bando · el jueves, la posición de Bruno: el mediapunta")
 
 def scene(t, img=None):
     base = img if img is not None else Image.open(os.path.join(FR, f"f{int(round(t * FPS)):05d}.jpg")).convert("RGB")

@@ -280,3 +280,8 @@ Suscriptores: **76** (35 el lunes 21 por la tarde, **+41**: otra vez la mejor se
 - **Las posiciones · Ep. 3 · El pivote** · cierre a 72 h (82 h): **1.245** (Ep. 2 a 72 h: 2.048, **−39 %**), 39 likes = 31 por 1000, 0 comentarios, se quedan 57,8 %, retención final 7 %, **4 suscriptores = 3,4 por 1000** (Ep. 2: 11,3). Gemini: caídas en el 6 s (plano cenital frío + «cinco momentos»), 34 s (paso monótono al momento 2) y 76 s (empiezan los tipos). Mejora para el Ep. 5: la decisión de la semana (tipos en una tarjeta, sin segundo bloque).
 - **Vídeo largo n.º 3 · Las fases** · 36 h: 17 vistas, 0 suscriptores; un comentario sin sentido («Equip securiti»).
 - Redes: Toni n.º 13, n.º 14 y el largo n.º 3 en la bandeja de TikTok (Sandbox, `SEND_TO_USER_INBOX`): Miguel los publica desde la app. Instagram y Facebook, sin activar.
+
+### Miguel, 28-12 (muestra del Toni n.º 15): «el final sale mal el título y los jugadores siempre parecen tener los brazos detrás»
+- Brazos: las personas Rocketbox están modeladas con los brazos en «A» (45° abajo) y el motor pasaba las capturas como si partieran de «T»: cada gesto bajaba el brazo de más y lo llevaba atrás. Arreglado en `engine3d/players.js` (`loadMocap` pone la referencia en T); además «esperar» pasa al tramo 6–12 s de la captura 40_10 (el anterior tenía las manos en la cintura). Afecta a todo lo que use personas v5; el maniquí y los episodios de Las posiciones y Explicado no cambian.
+- Título del cierre: `C.endcard` encoge cada línea hasta que cabe en 900 px; en el Toni n.º 15, la pregunta va en dos líneas.
+- El Toni n.º 15 ya estaba subido y programado: se sustituye con `"replace": true` (nuevo en `pipeline/publish.py`; el viejo queda privado y sin fecha).
