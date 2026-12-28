@@ -244,3 +244,39 @@ Miguel: «la fluidez, el balón como se mueve, los jugadores. Se siente muy flui
 - Cambio desde el n.º 15 (en CLAUDE.md y `toni.md`): idea en una frase, un conflicto, ≤ 3 personajes, 110–140 palabras, el problema se ve en el primer plano, «Pruébalo el sábado» y prueba del espectador nuevo antes del push. Temas tibios fuera de la cola.
 - Pendiente de Miguel: en TikTok los explicadores de sistemas hacían 1.800–2.500 vistas (captura del 02-12) y Toni ~1.000; propuesta de dar en TikTok más peso a Las posiciones y los Explicados.
 - Respuesta de Miguel (28-12): «Mantengamos el sistema de publicar todo lo que se publica en YouTube, pero la idea es convertir y tener interacciones, eso parte de un buen contenido, fluido, entretenido, entendible y que capte.» → TikTok no cambia de reparto; las cuatro preguntas (¿capta?, ¿se entiende?, ¿es fluido?, ¿es entretenido y pide respuesta?) pasan a ser el filtro de todos los vídeos antes del push (CLAUDE.md → Criterios de contenido).
+
+## Semana 21–27 dic · resultado por serie (lunes 28-12, cifras de las 07:22 UTC)
+Suscriptores: **76** (35 el lunes 21 por la tarde, **+41**: otra vez la mejor semana; la anterior, +15). El primer objetivo (50) se cumplió el 23-12. **Objetivo del 03-01: 100 → faltan 24 en 6 días (4 al día; la última semana fue a ~5,9 al día).** Búsqueda: 1.720 de ~27.900 vistas (**6,2 %**; 7,4 % hace una semana): sigue bajando porque todo llega del feed (Shorts 89 %).
+
+| Serie | Vídeos | Vistas a ~72 h | Se quedan | Likes/1000 | Coment./1000 | Subs/1000 |
+|---|---|---|---|---|---|---|
+| Míster Toni | n.º 10 salida, 11 capitán, 12 lesionado (13 y 14 sin 72 h) | 751 / 1.070 / 1.095 → **972** (semana anterior: 1.153, −16 %) | 54 % / 59 % / 56 % → **56 %** | 16 / 19 / 24 / 27 / 32 (sube cada episodio) | 0,4 (2 en 4.493) | **0,9** (4, todos del n.º 12) |
+| Las posiciones | Ep. 2 lateral, Ep. 3 pivote | 2.048 / 1.245 → **1.647** (Ep. 1: 1.517) | 56 % / 58 % | 40 / 31 | **2,5** (9 en 3.545) | **8,2** (29) |
+| Vídeo largo | n.º 3 · las fases (sáb 26) | **17 en 36 h** | – | 0 | 1 (spam) | 0 |
+| Explicado | vuelve hoy (n.º 1, 20:00) | – | – | – | – | – |
+
+**Experimento 21–27 (pregunta final de una palabra) · cerrado:** comentarios por 1000 vistas, Las posiciones 2,5 (Ep. 1: 0,7) y Toni 0,5 (n.º 1–8: 0,2). Funciona cuando la respuesta es un jugador real que la gente conoce (Ep. 2: discuten Laimer, Hincapié, Nuno Mendes); con personajes inventados o acciones («¿protestas o aplaudes?») no trae comentarios. **Se queda** en Las posiciones y en Explicado (jugadores reales); en Toni pasa a pregunta de bando en segunda persona («¿Y tú? ¿Minutos para todos o juegan los mejores?»).
+
+**Decisión por serie (una):**
+- **Las posiciones:** sigue siendo la que suscribe (8,2 por 1000; Toni, 0,9). Gemini en el Ep. 3: la gente se va en el segundo 76, cuando, acabados los cinco momentos, empieza «un bloque nuevo» (los tres tipos). **Ep. 5 (mediapunta, jue 31, Bruno el 10):** los tres tipos dejan de ser un segundo bloque: una sola tarjeta con los tres nombres dentro del último momento, y nombres que dividan a México, Argentina y España.
+- **Míster Toni:** formato simple desde el n.º 15 (Miguel, 28-12: una idea, un conflicto, ≤ 3 personajes, 110–140 palabras) y motor de personas v5. Se mide n.º 15–20 frente a n.º 10–14 a 24 h: objetivo ≥ 1.150 vistas, ≥ 1 sub/1000 y ≥ 1 comentario/1000.
+- **Explicado:** empieza hoy; sin decisión hasta tener dos semanas. Se compara su subs/1000 con Las posiciones.
+- **Vídeo largo:** 17 vistas en 36 h (n.º 2: 40 en 204 h). Los largos no tienen tráfico sin el «vídeo relacionado» en los Shorts, que solo Miguel puede poner en YouTube Studio. **Se le vuelve a pedir** (y la respuesta a la propuesta del 21-12 de pausarlo); mientras, el miércoles se prepara el n.º 4 como dice CLAUDE.md.
+
+**Experimento semana 28-12 → 03-01 (un solo cambio): Míster Toni simple** (n.º 15 en adelante) frente a los n.º 10–14, a 24 h: vistas, «se quedan» y subs/1000. Lo demás (motor v5) va en el mismo paquete porque así lo pidió Miguel; se anota como variable confundida.
+
+**Idea copiada esta semana:** el «problema que se ve sin sonido» de las historias de vestuario que crecen (el suplente con peto calentando mientras el partido sigue, primer plano del Toni n.º 15). Referencias nuevas para Gemini en `referencias.txt`: un ejercicio de línea defensiva en español (para el Explicado n.º 2), una historia de suplente y un Short de entrenador y padres.
+
+### Demanda (28-12)
+- Suscriptores por serie: Las posiciones 8,2 por 1000 · Toni 0,9 · largo 0. El canal sube a saltos tras cada Las posiciones (+12 el 24-12 tras el Ep. 3).
+- Lo que se busca (`audiencia.json`): «4-4-2», «4 2 3 1», «4 4 2», «4-2-3-1», «posisiones», «celta bournemouth», «antequera cf». Los sistemas siguen siendo lo único que se busca.
+- Comentarios: eligen jugadores reales (Laimer, Hincapié) y valoran las escenas de charla a solas (capitán). Nadie pide más historias largas.
+- **Propuesta a Miguel:** cuando acabe Las posiciones (portero, ~11-01), seguir con **«Los sistemas»** en el mismo formato 3D por episodios (4-4-2, 4-2-3-1, 4-3-3, 3-5-2): es lo que se busca y lo que suscribe.
+
+### Tras cada vídeo (28-12, cifras de las 07:22 UTC)
+- **Míster Toni n.º 14 · Llega tarde** · ~10 h: **627 vistas** (n.º 13 a ~9 h: 927, **−32 %**; n.º 12: 1.045), 20 likes = **32 por 1000** (el mejor ratio de Toni), 0 comentarios. En TikTok, < 200 vistas y 3 likes (Miguel). No funcionó: historia larga con subtramas (5 personajes, 3 días) y la idea no se entiende sin contexto. Mejora (aplicada en el n.º 15): formato simple de Miguel y prueba del espectador nuevo (7/10 al primer intento; se corrigió «sacar», que en América significa quitar del campo, y el cierre).
+- **Míster Toni n.º 13 · El árbitro** · 34 h: **937** (n.º 12 a 33 h: 1.081, −13 %), 25 likes = 27 por 1000, 0 comentarios. Analytics aún sin datos fiables.
+- **Míster Toni n.º 12 · Se lesiona** · 58 h: **1.095**, 26 likes = 24 por 1000, **4 suscriptores = 3,8 por 1000 (el único Toni que suscribe)**, se quedan 56,1 %, mayor caída en el 7,3 s. Salió el día después del Ep. 3 y con Nico, un personaje que ya conocían: parte puede ser arrastre del salto del Ep. 3.
+- **Las posiciones · Ep. 3 · El pivote** · cierre a 72 h (82 h): **1.245** (Ep. 2 a 72 h: 2.048, **−39 %**), 39 likes = 31 por 1000, 0 comentarios, se quedan 57,8 %, retención final 7 %, **4 suscriptores = 3,4 por 1000** (Ep. 2: 11,3). Gemini: caídas en el 6 s (plano cenital frío + «cinco momentos»), 34 s (paso monótono al momento 2) y 76 s (empiezan los tipos). Mejora para el Ep. 5: la decisión de la semana (tipos en una tarjeta, sin segundo bloque).
+- **Vídeo largo n.º 3 · Las fases** · 36 h: 17 vistas, 0 suscriptores; un comentario sin sentido («Equip securiti»).
+- Redes: Toni n.º 13, n.º 14 y el largo n.º 3 en la bandeja de TikTok (Sandbox, `SEND_TO_USER_INBOX`): Miguel los publica desde la app. Instagram y Facebook, sin activar.

@@ -1,0 +1,30 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 15,
+  "publish_at": "2026-12-29T22:00:00+01:00",
+  "title": "Empate, quedan 20 minutos y no ha jugado: ¿lo sacas o juegan los mejores? · Míster Toni #shorts",
+  "hook": "Empate a uno, quedan veinte minutos y Dani todavía no ha jugado. ¿Lo sacas o juegan los mejores?",
+  "description": "¿Minutos para todos o juegan los mejores? Lo que hizo Míster Toni en fútbol base.\n\nEmpate a uno, quedan veinte minutos y Dani todavía no ha jugado. Casi todos lo meterían al final, si van ganando. Pero el viernes, Toni le dijo a Dani: «el sábado juegas los últimos veinte». Y cumple: entra Dani. Bruno, su mejor jugador, protesta desde el campo: «¡Míster, ahora no!».\n\nToni lo tiene claro: si los minutos dependen del marcador, el que espera nunca juega cuando importa. Y un día deja de venir. Terminan uno a uno; el lunes, Dani es el primero en llegar.\n\nPruébalo el sábado: antes del partido, dile a cada uno cuántos minutos juega. Y cúmplelo, vaya como vaya.\n\n¿Y tú? ¿Minutos para todos o juegan los mejores? Elige bando en comentarios.\n\nSígueme: el jueves, en Las posiciones, Bruno, el mediapunta.\n\n(Toni, Dani y Bruno son personajes inventados. Recreación en 3D. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #futbol #mistertoni",
+  "tags": [
+    "fútbol base",
+    "minutos en fútbol base",
+    "suplente",
+    "entrenador de fútbol",
+    "padres y fútbol",
+    "Míster Toni",
+    "antesdelos90"
+  ],
+  "sources_none": "Historia sin datos: personajes inventados. Contenido de entrenador revisado por el especialista en fútbol del canal (encargo B, 28-12).",
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: personajes inventados."
+  ],
+  "music": "music/mixkit/614-mixkit.mp3",
+  "motor3d": "v3",
+  "error": null,
+  "playlist": "Míster Toni · Historias de un entrenador de fútbol base.",
+  "notes": "Míster Toni n.º 15 (mar 29-12, 22:00). Primer Toni con historias simples (Miguel, 28-12): idea en una frase, un conflicto, tres personajes (Toni, Dani, Bruno), un salto de tiempo, 138 palabras. Motor de personas v5 (Rocketbox, equipación del equipo, capturas reales, planos abiertos/perfil/espalda, sin boca). Estadio del motor v3. Pruébalo el sábado + pregunta de bando + Sígueme con puente a Las posiciones Ep. 5 (Bruno, el mediapunta, jue 31). Tema de la cola revisada (minutos iguales o gana el mejor). Música 614 de Mixkit."
+}
