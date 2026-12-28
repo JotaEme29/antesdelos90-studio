@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -26,5 +26,7 @@
   "motor3d": "v3",
   "error": null,
   "playlist": "Míster Toni · Historias de un entrenador de fútbol base.",
-  "notes": "Míster Toni n.º 15 (mar 29-12, 22:00). Primer Toni con historias simples (Miguel, 28-12): idea en una frase, un conflicto, tres personajes (Toni, Dani, Bruno), un salto de tiempo, 138 palabras. Motor de personas v5 (Rocketbox, equipación del equipo, capturas reales, planos abiertos/perfil/espalda, sin boca). Estadio del motor v3. Pruébalo el sábado + pregunta de bando + Sígueme con puente a Las posiciones Ep. 5 (Bruno, el mediapunta, jue 31). Tema de la cola revisada (minutos iguales o gana el mejor). Música 614 de Mixkit."
+  "notes": "Míster Toni n.º 15 (mar 29-12, 22:00). Primer Toni con historias simples (Miguel, 28-12): idea en una frase, un conflicto, tres personajes (Toni, Dani, Bruno), un salto de tiempo, 138 palabras. Motor de personas v5 (Rocketbox, equipación del equipo, capturas reales, planos abiertos/perfil/espalda, sin boca). Estadio del motor v3. Pruébalo el sábado + pregunta de bando + Sígueme con puente a Las posiciones Ep. 5 (Bruno, el mediapunta, jue 31). Tema de la cola revisada (minutos iguales o gana el mejor). Música 614 de Mixkit.",
+  "video_id": "1biewWjp7X8",
+  "uploaded_at": "2026-12-28T17:54:00+00:00"
 }
