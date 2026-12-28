@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -37,5 +37,6 @@
   "notes": "Las posiciones · Ep. 4 (formato 3D del 14-12; modelo ejemplos/posiciones-3d-v3, motor v3 + movimiento fluido v3.1). Marcos, el 8, interior izquierdo del equipo de Toni (lo presenta el Toni n.º 14 del dom 27-12). Lun 28-12, 22:00; ese día no lleva Toni. Contenido: especialista en fútbol (encargo A, 25-12). Experimento de la semana 28-12: frase de voz final «Sígueme para el episodio cinco: el mediapunta», también en pantalla. Mejoras: cada momento empieza en movimiento (caída del segundo 6-7 en Ep. 1 y 2), frases ≤ 7 s, pregunta de nombres fija desde el tercer tipo, despedida corta (pantalla final 2,8 s). Revisión B del especialista (25-12): «es el primero en presionar», «el lateral rival y su central», «a un lado» (no es el mediapunta), «cierra el centro» (no «línea de tres»: depende del modelo), «quedarse con el pivote por si se pierde el balón» (no «cubrir al pivote»), fuente de TNT cambiada por beIN y ESPN, «volante» en el título.",
   "playlist": "Las posiciones del fútbol explicadas",
   "video_id": "17Th2epVnLE",
-  "uploaded_at": "2026-12-27T21:44:00+00:00"
+  "uploaded_at": "2026-12-27T21:44:00+00:00",
+  "published_at": "2026-12-28T22:57:33+00:00"
 }
