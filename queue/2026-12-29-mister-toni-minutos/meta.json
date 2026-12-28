@@ -1,5 +1,5 @@
 {
-  "status": "failed",
+  "status": "approved",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -24,7 +24,7 @@
   ],
   "music": "music/mixkit/614-mixkit.mp3",
   "motor3d": "v3",
-  "error": "Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/antesdelos90-studio/antesdelos90-studio/queue/2026-12-29-mister-toni-minutos/render.py', '/home/runner/work/antesdelos90-studio/antesdelos90-studio/build/2026-12-29-mister-toni-minutos.mp4']' returned non-zero exit status 1.",
+  "error": null,
   "playlist": "",
   "notes": "Míster Toni n.º 15 (mar 29-12, 22:00). Primer Toni con historias simples (Miguel, 28-12): idea en una frase, un conflicto, tres personajes (Toni, Dani, Bruno), un salto de tiempo, 138 palabras. Motor de personas v5 (Rocketbox, equipación del equipo, capturas reales, planos abiertos/perfil/espalda, sin boca). Estadio del motor v3. Pruébalo el sábado + pregunta de bando + Sígueme con puente a Las posiciones Ep. 5 (Bruno, el mediapunta, jue 31). Tema de la cola revisada (minutos iguales o gana el mejor). Música 614 de Mixkit. 28-12 (Miguel, tras ver la muestra: «el final sale mal el título y los jugadores siempre parecen tener los brazos detrás»): brazos corregidos en el motor (las personas Rocketbox estaban en «A» y las capturas se pasaban como si estuvieran en «T»), «esperar» con brazos sueltos y título del cierre en dos líneas que caben. Se sustituye el vídeo ya subido (replace).",
   "replaced": [
