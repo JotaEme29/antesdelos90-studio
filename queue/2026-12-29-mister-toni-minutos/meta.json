@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -25,9 +25,11 @@
   "music": "music/mixkit/614-mixkit.mp3",
   "motor3d": "v3",
   "error": null,
-  "playlist": "",
+  "playlist": "Míster Toni · Historias de un entrenador de fútbol base.",
   "notes": "Míster Toni n.º 15 (mar 29-12, 22:00). Primer Toni con historias simples (Miguel, 28-12): idea en una frase, un conflicto, tres personajes (Toni, Dani, Bruno), un salto de tiempo, 138 palabras. Motor de personas v5 (Rocketbox, equipación del equipo, capturas reales, planos abiertos/perfil/espalda, sin boca). Estadio del motor v3. Pruébalo el sábado + pregunta de bando + Sígueme con puente a Las posiciones Ep. 5 (Bruno, el mediapunta, jue 31). Tema de la cola revisada (minutos iguales o gana el mejor). Música 614 de Mixkit. 28-12 (Miguel, tras ver la muestra: «el final sale mal el título y los jugadores siempre parecen tener los brazos detrás»): brazos corregidos en el motor (las personas Rocketbox estaban en «A» y las capturas se pasaban como si estuvieran en «T»), «esperar» con brazos sueltos y título del cierre en dos líneas que caben. Se sustituye el vídeo ya subido (replace). El vídeo viejo (1biewWjp7X8) quedó privado y sin fecha el 28-12 a las 18:39 UTC.",
   "replaced": [
     "1biewWjp7X8"
-  ]
+  ],
+  "video_id": "a45iy7Lzna4",
+  "uploaded_at": "2026-12-28T19:16:09+00:00"
 }
