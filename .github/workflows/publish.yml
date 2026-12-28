@@ -27,7 +27,7 @@ jobs:
         run: |
           n=0; for f in queue/*/story3d.js; do d=$(dirname "$f"); [ -f "$d/video.mp4" ] && continue
             grep -Eq '"status": *"(approved|awaiting_voice)"' "$d/meta.json" && n=1
-            grep -Eq '"replace": *true' "$d/meta.json" && n=1; done   # 28-12: un vídeo que se sustituye también se vuelve a renderizar; echo "need=$n" >> "$GITHUB_OUTPUT"
+            grep -Eq '"replace": *true' "$d/meta.json" && n=1; done; echo "need=$n" >> "$GITHUB_OUTPUT"
       - if: steps.q3d.outputs.need == '1'
         uses: actions/setup-node@v4
         with: { node-version: "20" }
