@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T22:38:51+00:00",
+  "updated": "2026-12-28T07:22:21+00:00",
   "channel": {
-    "viewCount": "28032",
+    "viewCount": "29013",
     "subscriberCount": "76",
     "hiddenSubscriberCount": false,
     "videoCount": "41"
@@ -21,7 +21,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 458,
+      "live_views": 460,
       "live_likes": 5,
       "live_comments": 0,
       "retention": [
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 5,
-      "live_views": 1148,
+      "live_views": 1151,
       "live_likes": 23,
       "live_comments": 0,
       "retention": [
@@ -1768,7 +1768,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 3,
-      "live_views": 381,
+      "live_views": 384,
       "live_likes": 17,
       "live_comments": 0,
       "retention": [
@@ -10062,7 +10062,7 @@
       "comments": 0,
       "shares": 2,
       "subscribersGained": 2,
-      "live_views": 121,
+      "live_views": 124,
       "live_likes": 3,
       "live_comments": 0,
       "retention": [
@@ -10493,7 +10493,7 @@
       "views": 1108,
       "estimatedMinutesWatched": 399,
       "averageViewDuration": 29,
-      "averageViewPercentage": 56.49999999999999,
+      "averageViewPercentage": 56.59,
       "likes": 14,
       "comments": 1,
       "shares": 0,
@@ -12249,7 +12249,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 1,
-      "live_views": 1097,
+      "live_views": 1098,
       "live_likes": 16,
       "live_comments": 0,
       "retention": [
@@ -12686,7 +12686,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 1,
-      "live_views": 34,
+      "live_views": 40,
       "live_likes": 0,
       "live_comments": 0,
       "retention": [
@@ -13992,12 +13992,12 @@
       "views": 2210,
       "estimatedMinutesWatched": 1481,
       "averageViewDuration": 67,
-      "averageViewPercentage": 65.17,
+      "averageViewPercentage": 65.15,
       "likes": 87,
       "comments": 4,
       "shares": 37,
       "subscribersGained": 25,
-      "live_views": 2298,
+      "live_views": 2300,
       "live_likes": 93,
       "live_comments": 9,
       "retention": [
@@ -14431,7 +14431,7 @@
       "views": 751,
       "estimatedMinutesWatched": 427,
       "averageViewDuration": 53,
-      "averageViewPercentage": 59.209999999999994,
+      "averageViewPercentage": 59.12,
       "likes": 12,
       "comments": 0,
       "shares": 0,
@@ -14869,7 +14869,7 @@
       "views": 1073,
       "estimatedMinutesWatched": 816,
       "averageViewDuration": 63,
-      "averageViewPercentage": 63.94,
+      "averageViewPercentage": 63.95000000000001,
       "likes": 21,
       "comments": 1,
       "shares": 1,
@@ -15313,7 +15313,7 @@
       "comments": 0,
       "shares": 6,
       "subscribersGained": 4,
-      "live_views": 1233,
+      "live_views": 1245,
       "live_likes": 39,
       "live_comments": 0,
       "retention": [
@@ -15722,10 +15722,11 @@
         "NO_LINK_OTHER": 1,
         "SUBSCRIBER": 41,
         "YT_CHANNEL": 8,
-        "YT_SEARCH": 49,
-        "YT_OTHER_PAGE": 4,
+        "YT_SEARCH": 51,
+        "YT_OTHER_PAGE": 3,
         "EXT_URL": 1,
-        "SHORTS": 1070
+        "SHORTS": 1067,
+        "SOUND_PAGE": 1
       },
       "stay": 57.8,
       "r3": 105.0,
@@ -15751,7 +15752,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 4,
-      "live_views": 1087,
+      "live_views": 1095,
       "live_likes": 26,
       "live_comments": 0,
       "retention": [
@@ -16189,7 +16190,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 14,
+      "live_views": 17,
       "live_likes": 0,
       "live_comments": 1,
       "sources": {
@@ -16214,8 +16215,8 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 932,
-      "live_likes": 20,
+      "live_views": 937,
+      "live_likes": 25,
       "live_comments": 0,
       "sources": {
         "YT_CHANNEL": 1
@@ -16231,8 +16232,8 @@
       "title": "Llega tarde por tercera semana seguida: ¿castigo o conversación? · Míster Toni #shorts",
       "published_at": "2026-12-27T22:38:49+00:00",
       "series": "toni",
-      "live_views": 43,
-      "live_likes": 1,
+      "live_views": 627,
+      "live_likes": 20,
       "live_comments": 0,
       "sources": {},
       "feed": 0,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:39:10+00:00",
+  "updated": "2026-12-28T07:22:34+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -234,7 +234,7 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 18678,
+      "views": 18677,
       "estimatedMinutesWatched": 5647
     },
     {
@@ -256,7 +256,7 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 27821,
+      "views": 27820,
       "estimatedMinutesWatched": 10652,
       "averageViewPercentage": 54.40999999999999
     },
@@ -270,13 +270,13 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 24987,
-      "estimatedMinutesWatched": 9351,
+      "views": 24984,
+      "estimatedMinutesWatched": 9350,
       "averageViewDuration": 37
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1718,
+      "views": 1720,
       "estimatedMinutesWatched": 691,
       "averageViewDuration": 45
     },
@@ -294,8 +294,8 @@
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 125,
-      "estimatedMinutesWatched": 103,
+      "views": 124,
+      "estimatedMinutesWatched": 102,
       "averageViewDuration": 84
     },
     {
@@ -327,6 +327,12 @@
       "views": 2,
       "estimatedMinutesWatched": 0,
       "averageViewDuration": 3
+    },
+    {
+      "insightTrafficSourceType": "SOUND_PAGE",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 59
     }
   ],
   "busquedas": [
@@ -943,8 +949,8 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 27883,
-      "estimatedMinutesWatched": 10595,
+      "views": 27880,
+      "estimatedMinutesWatched": 10593,
       "subscribersGained": 67
     },
     {
