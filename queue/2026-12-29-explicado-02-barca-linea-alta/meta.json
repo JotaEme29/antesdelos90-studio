@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -43,5 +43,6 @@
   "playlist": "Sistemas de juego explicados",
   "notes": "Explicado por un entrenador · N.º 2 (mar 29-12, 20:00 Madrid; segundo Short diario). 3D motor v3 (base: el n.º 1). Sin cifras: no hay dato de fueras de juego de 2026-27 cruzado en dos fuentes; los goles del Clásico no se dibujan (las fuentes no dicen que fueran a la espalda). Contenido: especialista en fútbol (encargo A, 28-12). Plan de crecimiento: imagen en movimiento, gancho en grande, segundo bucle («el secreto es el que presiona»), «Sígueme» concreto con el n.º 3 (Arsenal, córners) y pregunta de bando con centrales de España, Argentina y México. Música 349 de Mixkit.",
   "video_id": "tcuvS8TXiKU",
-  "uploaded_at": "2026-12-28T17:19:07+00:00"
+  "uploaded_at": "2026-12-28T17:19:07+00:00",
+  "published_at": "2026-12-29T20:26:58+00:00"
 }
