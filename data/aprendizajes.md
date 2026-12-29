@@ -295,3 +295,8 @@ Suscriptores: **76** (35 el lunes 21 por la tarde, **+41**: otra vez la mejor se
 - **Vídeo largo n.º 3 · Las fases** · 51 h: **17 vistas**. Sigue sin tráfico (pendiente el «vídeo relacionado» en Studio).
 - **Las posiciones Ep. 4 · El interior**: 4 vistas a 1 h; se mide mañana a ~33 h.
 - **Explicado n.º 3 (Arsenal)**: lo anunciado en el n.º 2 («por qué el Arsenal marca tantos goles de córner») no se sostiene en 2026-27 (récord de 19 en 2025-26; uno solo en sus primeros 11 partidos de este año, ESPN y dave.sport). Se cuenta con un giro honesto («marcaba… y este año uno solo»). Aprendido: **no anunciar en el «Sígueme» un tema que no se haya comprobado ese mismo día en dos fuentes.**
+
+### Segundo Short diario · ¿castiga las vistas? (29-12, a petición de Miguel; cifras de las 20:33 UTC)
+- Lun 28: Explicado n.º 1 (20:00) **1.159** a 25 h + Las posiciones Ep. 4 (22:00) **145** a 23 h = **1.304** en el día. Días de un solo vídeo: Las posiciones Ep. 1–3, 1.421 / 1.341 / 1.165; Toni n.º 12–14, 1.069 / 932 / 920. El total no sube y el segundo vídeo se queda sin prueba en el feed; el que más pierde es la serie que suscribe (Ep. 4: 0 suscriptores). Suscriptores, 76 → 81 en ~37 h (~3 al día; la semana anterior, ~6).
+- Cautela: un solo día, y el interior puede haber fallado también por el tema. El mar 29 (Explicado n.º 2 a las 20:00 + Toni n.º 15 a las 22:00) se mide mañana.
+- **Decisión de Miguel (29-12): separar más las horas.** Desde el mié 30, el Explicado a las 14:00 Madrid y el otro Short a las 22:00 (~8 h). Se mide hasta el lun 04-01: vistas a 24 h de cada uno y total del día frente a los días de un solo vídeo. Si el de las 22:00 sigue hundiéndose, la siguiente opción es no sacar Explicado los lunes y jueves (Las posiciones).

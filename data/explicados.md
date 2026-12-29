@@ -1,6 +1,6 @@
 # Explicado por un entrenador · lista de temas
 
-**VUELVE el lunes 28-12 (Miguel, 26-12: «aplica todas las sugerencias»)** como segundo Short diario: todos los días salvo el sábado a las 20:00 Madrid, 45–75 s, «¿Por qué…? Te lo explico», numeración nueva desde el n.º 1. Reglas en CLAUDE.md y `data/plan_crecimiento.md`.
+**VUELVE el lunes 28-12 (Miguel, 26-12: «aplica todas las sugerencias»)** como segundo Short diario: todos los días salvo el sábado a las **14:00 Madrid desde el mié 30-12** (antes, 20:00; Miguel, 29-12: separar más las horas del otro Short de las 22:00), 45–75 s, «¿Por qué…? Te lo explico», numeración nueva desde el n.º 1. Reglas en CLAUDE.md y `data/plan_crecimiento.md`.
 (Del 10-12 al 27-12 estuvo parado; Las posiciones siguen lunes y jueves a las 22:00.)
 
 ## Cola desde el 28-12 (por orden; cada dato con dos fuentes)
