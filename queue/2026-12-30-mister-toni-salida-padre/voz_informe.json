@@ -1,0 +1,38 @@
+[
+ {
+  "p": "Pierden cero a dos y, antes de salir del campo, el padre de Hugo ya lo corrige. ¿Lo corriges o te callas? Lo que hizo su entrenador, Toni, sorprendió a ese padre.",
+  "score": 0.969,
+  "ok_dur": true,
+  "oido": " pierden cero a dos y antes de salir del campo el padre de Hugo ya lo corrige, lo  corriges o te callas, lo que hizo su entrenador Tony sorprendió a ese padre."
+ },
+ {
+  "p": "¿Por qué no subiste? ¡Te lo dije cien veces! Hugo mira al suelo. No contesta. Casi todos lo hacemos en caliente.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Por qué no subiste? Te lo dije cien veces.  Hugo mira al suelo, no contesta. Casi todos lo hacemos en caliente."
+ },
+ {
+  "p": "Toni aparta al padre, lejos de Hugo, y le dice: Al salir, una sola frase: me encanta verte jugar. Lo demás, déjamelo a mí.",
+  "score": 0.958,
+  "ok_dur": true,
+  "oido": " Tony aparta al padre lejos de Hugo y le dice al salir una sola frase me encanta verte jugar  lo demás déjamelo a mí."
+ },
+ {
+  "p": "El sábado siguiente, Hugo falla un pase fácil. A la salida, su padre le pone la mano en el hombro y le dice la frase. Y Hugo, por primera vez, le cuenta el partido.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El sábado siguiente, Hugo falla un pase fácil.  A la salida su padre le pone la mano en el hombro y le dice la frase.  Y Hugo, por primera vez, le cuenta el partido."
+ },
+ {
+  "p": "Pruébalo el sábado: al salir, una sola frase, y deja que hable él.",
+  "score": 0.923,
+  "ok_dur": true,
+  "oido": " Pruebalo el sábado al salir una sola frase y deja que hable él."
+ },
+ {
+  "p": "¿Y tú? ¿Corregir es cosa del padre o del entrenador? Sígueme: mañana, el mediapunta.",
+  "score": 0.897,
+  "ok_dur": true,
+  "oido": " ¿Y tú? ¿Corregir es cosa del padre o del entrenador?  Sígueme, mañana el media punta."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "p": "¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico. La temporada pasada, diecinueve goles de córner: récord de la Premier. Y este año, en sus primeros once partidos, uno solo. Primero, cómo los metía. Luego, qué cambió.",
+  "score": 0.9,
+  "ok_dur": true,
+  "oido": " ¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico. La temporada pasada, 19 goles de córner.  Récord de la Premier y este año en sus primeros 11 partidos uno solo. Primero como los metía, luego que cambió."
+ },
+ {
+  "p": "Uno: el balón va cerrado al área pequeña. Rice o Saka lo meten con efecto.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Uno, el balón va cerrado al área pequeña, Rice o Saka lo meten con efecto."
+ },
+ {
+  "p": "Dos: al portero le cuesta salir. Uno o dos se ponen delante de él.",
+  "score": 0.929,
+  "ok_dur": true,
+  "oido": " 2. Al portero le cuesta salir uno o dos se ponen delante de él."
+ },
+ {
+  "p": "Tres: carreras desde atrás. El lanzador levanta el brazo y los rematadores salen a la vez. Otro ya está quieto en el camino de un defensor. No agarra ni empuja. Y Gabriel llega lanzado por la espalda de su marca.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Tres carreras desde atrás. El lanzador levanta el brazo y los rematadores salen a la vez.  Otro ya está quieto en el camino de un defensor. No agarra ni empuja, y Gabriel llega lanzado  por la espalda de su marca."
+ },
+ {
+  "p": "Una cosa sí cambió: los árbitros pitan más los agarrones en los córners, en toda la Premier. Y en toda la Premier se marcan muchos menos. El córner no es suerte. Se entrena.",
+  "score": 0.939,
+  "ok_dur": true,
+  "oido": " Una cosa sí cambió. Los árbitros pitan más los agarrones en los corners en toda la  Premier. Y en toda la Premier se marcan muchos menos.  El Corner no es suerte, se entrena."
+ },
+ {
+  "p": "¿Cómo se entrena? Seis más el lanzador contra cinco y el portero. Salen juntos del punto de penalti, con el brazo. Uno, delante del portero; dos, al área pequeña; otro, al segundo palo; y otro vigila la frontal. Regla: si agarras o empujas, el córner se pierde. Si agarra el defensor, penalti. Gol de primer toque: dos puntos.",
+  "score": 0.897,
+  "ok_dur": true,
+  "oido": " Cómo se entrena, 6 más el lanzador contra 5 y el portero, salen juntos del punto de penalti  con el brazo, 1 delante del portero, 2 al área pequeña, otro al segundo palo y otro  vigila la frontal.  Regla, si agarras o empujas el corner se pierde, si agarra el defensor penalti, gol de primer  toque 2 puntos."
+ },
+ {
+  "p": "Sígueme: mañana, por qué Lamine y Saka juegan con la pierna cambiada. Córner en el noventa: ¿a quién se la tiras? ¿Gabriel, el Cuti Romero o Johan Vásquez? Elige uno en comentarios.",
+  "score": 0.906,
+  "ok_dur": true,
+  "oido": " Sígueme mañana, ¿por qué lamina y saca juegan con la pierna cambiada?  Córner en el noventa, ¿a quién se la tiras?  Gabriel, el cuti romero o Johan Vázquez.  Elige uno en comentarios."
+ }
+]
