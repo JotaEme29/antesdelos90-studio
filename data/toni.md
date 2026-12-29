@@ -30,6 +30,8 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 
 - n.º 15 · Minutos para todos o juegan los mejores — primer Toni simple (Miguel, 28-12) y primero con personas v5: empate a uno, quedan veinte minutos y Dani (el 14, con peto amarillo calentando) no ha jugado; el viernes Toni le prometió «los últimos veinte» y cumple (Pablo, el 7, sale y le da la mano); Bruno, el mejor, protesta («¡míster, ahora no!»); si los minutos dependen del marcador, el suplente nunca juega cuando importa; 1-1; el lunes Dani llega el primero (mar 29-12). Pruébalo el sábado: antes del partido, a cada uno sus minutos, y cumplirlo. Pregunta: «¿Y tú? ¿Minutos para todos o juegan los mejores?». Cierre: «Sígueme: el jueves, la posición de Bruno: el mediapunta». Vocabulario: «metes» (nunca «sacas»: en América es quitarlo del campo), «molestó» (no «enfadó»), «el suplente» (no «el que espera»). Prueba del espectador nuevo: 7/10 → corregido. 140 palabras.
 
+- n.º 16 · El padre que corrige a su hijo al salir del partido — pierden 0-2 y, antes de salir del campo, el padre de Hugo ya lo corrige («¿Por qué no subiste? ¡Te lo dije cien veces!»); Hugo no contesta; Toni aparta al padre, lejos de Hugo: «Al salir, una sola frase: me encanta verte jugar. Lo demás, déjamelo a mí»; el sábado siguiente Hugo falla un pase fácil y a la salida el padre le pone la mano en el hombro y le dice la frase; Hugo, por primera vez, le cuenta el partido (mié 30-12). Pruébalo el sábado: al salir, una sola frase, y deja que hable él. Pregunta: «¿Y tú? ¿Corregir es cosa del padre o del entrenador?». 138 palabras, 3 personajes, un salto de tiempo. Primera vez del padre (Rocketbox Male_Adult_10, ropa de calle). Gesto de la mano en el hombro contado con «consolar» (se agacha a su lado). Vocabulario: «lo corrige» (no «le corrige»: leísmo), a la salida del campo (sin coche ni carro). Especialista B y espectador nuevo (7/10 → «su entrenador, Toni», «y le dice:», pregunta que divide).
+
 **Equipo de Toni (para Las posiciones y Toni):** Leo, el 4, central y capitán; Hugo, el 3, lateral izquierdo; Álex, el 6, pivote (nuevo en el n.º 11: «siempre detrás del balón, mira antes de recibir, la toca poco y fácil, el primero en cerrar el centro al perderla»); Bruno, el 10; Dani, el 14; Nico, extremo izquierdo (el nuevo); Marcos, el 8, interior izquierdo (nuevo en el n.º 14; protagonista de Las posiciones Ep. 4); Pablo, el 7 (sin texto, sale en el cambio del n.º 15). **Bruno, el 10, es el mediapunta de Las posiciones Ep. 5 (jue 31): ya anunciado en el Toni n.º 15.**
 
 ## Próximos (en orden; se pueden cambiar si Miguel trae una idea)
@@ -37,7 +39,6 @@ Español neutro (nada de «chaval», «portátil», «tener manía»…). Que no
 - El que no quiere ponerse de portero: ¿se turnan o se elige? (jugadores)
 - Después de perder 0-6: el primer entrenamiento (grupo)
 - Faltan diez minutos para la final y Leo no encuentra las botas (vestuario con humor; 26-12, estudio de mercado)
-- El padre que corrige a su hijo en el coche de vuelta (padres)
 - ¿Por qué tu hijo no juega? Lo que el entrenador no te dice (padres)
 - Se queda congelado en el uno contra uno (jugadores)
 - Especializar a los 12 o probar todos los puestos (entrenadores)

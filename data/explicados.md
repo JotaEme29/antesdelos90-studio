@@ -6,8 +6,8 @@
 ## Cola desde el 28-12 (por orden; cada dato con dos fuentes)
 1. ✅ lun 28-12 · ¿Por qué nadie le quitaba el balón a España? (España campeona del Mundial 2026; excepción de actualidad aprobada por Miguel) → `queue/2026-12-28-explicado-01-espana-balon` (preparado el 27-12)
 2. ✅ mar 29-12 · ¿Por qué el Barça de Flick deja la línea tan alta? → `queue/2026-12-29-explicado-02-barca-linea-alta` (preparado el 28-12; sin cifras: ninguna de fueras de juego de 2026-27 se cruza en dos fuentes; especialista A y B)
-3. mié 30-12 · ¿Por qué el Arsenal marca tantos goles de córner? (bloqueos y ataque al espacio) — anunciado en el «Sígueme» del n.º 2: **antes de nada, comprobar en dos fuentes que el Arsenal de 2026-27 sigue marcando muchos de córner** (especialista, 28-12); si no se sostiene, se cambia el tema y el anuncio
-4. ¿Por qué Lamine, Salah y Saka juegan con la pierna cambiada? (y el lateral que compensa)
+3. ✅ mié 30-12 · ¿Por qué el Arsenal marcaba tantos goles de córner? → `queue/2026-12-30-explicado-03-arsenal-corners` (preparado el 29-12). El anuncio del n.º 2 no se sostenía en 2026-27 (récord de 19 en 2025-26; uno solo en sus primeros 11 partidos de este año): giro honesto «marcaba… y este año uno solo». Especialista A y B; pantalla legal (quieto, sin agarrar ni empujar), nada de «bloquear» como instrucción.
+4. jue 31-12 · ¿Por qué Lamine y Saka juegan con la pierna cambiada? (y el lateral que compensa) — **ya anunciado en el «Sígueme» del n.º 3**: comprobar antes en dos fuentes que los dos juegan hoy de extremo derecho siendo zurdos (y Salah solo si sigue en el Liverpool).
 5. ¿Por qué te quedas congelado en el uno contra uno? (fútbol base)
 6. ¿Por qué tu hijo no juega? Lo que el entrenador no te dice (padres)
 7. ¿Por qué el lateral se mete por dentro? (confirmar ejemplos con dos fuentes)
