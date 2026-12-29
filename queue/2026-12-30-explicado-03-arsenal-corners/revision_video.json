@@ -1,0 +1,20 @@
+{
+ "aprobado": true,
+ "nota": 9,
+ "problemas": [
+  {
+   "t": "0:04",
+   "tipo": "futbol",
+   "gravedad": "leve",
+   "que": "En la cartela secundaria pone 'Premier 2025-26 · récord · recreación en 3D', poniendo una temporada futura en lugar de la temporada real del récord (2023-24).",
+   "arreglo": "Cambiar 'Premier 2025-26' por 'Premier 2023-24'."
+  }
+ ],
+ "gancho": "Engancha muy bien al plantear una pregunta directa con un dato de impacto visual recreado en 3D.",
+ "lo_mejor": "La claridad didáctica de la animación 3D descomponiendo cada fase de la jugada y cómo entrenarla paso a paso.",
+ "mejora_principal": "Corregir el año de la temporada en la cartela del segundo 4 para evitar comentarios de corrección de los espectadores.",
+ "graves": [],
+ "modelo": "gemini-3.8-flash",
+ "fecha": "2026-12-29T15:58:48+00:00",
+ "video": "2026-12-30-explicado-03-arsenal-corners.mp4"
+}

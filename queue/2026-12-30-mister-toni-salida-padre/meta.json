@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -27,5 +27,7 @@
   "motor3d": "v3",
   "error": null,
   "playlist": "Míster Toni · Historias de un entrenador de fútbol base.",
-  "notes": "Míster Toni n.º 16 (mié 30-12, 22:00). Historia simple (Miguel, 28-12): idea en una frase, un conflicto (el padre corrige a Hugo en caliente al salir), un lugar (la salida del campo), un salto de tiempo (el sábado siguiente), tres personajes (Toni, Hugo, su padre), 139 palabras. Tema de la cola revisada («el padre que corrige a su hijo en el coche de vuelta», contado a la salida del campo: sin coche ni carro). Personas v5 (Rocketbox; el padre, Male_Adult_10, primera vez), capturas reales, planos abiertos/perfil/espalda, sin boca. Pruébalo el sábado + pregunta de bando en segunda persona + Sígueme con Las posiciones Ep. 5 (el mediapunta, jue 31). Música 801 de Mixkit. Especialista B (29-12): «lo corrige» (sin leísmo), «Toni aparta al padre, lejos de Hugo, y le dice:» (que se oiga que habla Toni), pregunta que divide («¿Corregir es cosa del padre o del entrenador?»), «Lo demás, déjamelo a mí». Espectador nuevo (7/10): «su entrenador, Toni» y rótulo «TONI · EL ENTRENADOR», primer plano más cerrado. 138 palabras."
+  "notes": "Míster Toni n.º 16 (mié 30-12, 22:00). Historia simple (Miguel, 28-12): idea en una frase, un conflicto (el padre corrige a Hugo en caliente al salir), un lugar (la salida del campo), un salto de tiempo (el sábado siguiente), tres personajes (Toni, Hugo, su padre), 139 palabras. Tema de la cola revisada («el padre que corrige a su hijo en el coche de vuelta», contado a la salida del campo: sin coche ni carro). Personas v5 (Rocketbox; el padre, Male_Adult_10, primera vez), capturas reales, planos abiertos/perfil/espalda, sin boca. Pruébalo el sábado + pregunta de bando en segunda persona + Sígueme con Las posiciones Ep. 5 (el mediapunta, jue 31). Música 801 de Mixkit. Especialista B (29-12): «lo corrige» (sin leísmo), «Toni aparta al padre, lejos de Hugo, y le dice:» (que se oiga que habla Toni), pregunta que divide («¿Corregir es cosa del padre o del entrenador?»), «Lo demás, déjamelo a mí». Espectador nuevo (7/10): «su entrenador, Toni» y rótulo «TONI · EL ENTRENADOR», primer plano más cerrado. 138 palabras.",
+  "video_id": "hkphUjL5ss0",
+  "uploaded_at": "2026-12-29T16:35:09+00:00"
 }

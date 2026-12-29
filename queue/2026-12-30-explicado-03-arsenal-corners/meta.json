@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -50,5 +50,7 @@
   "error": null,
   "motor3d": "v3",
   "playlist": "Sistemas de juego explicados",
-  "notes": "Explicado por un entrenador · N.º 3 (mié 30-12, 20:00 Madrid; segundo Short diario). Anunciado en el n.º 2 como «por qué el Arsenal marca tantos goles de córner»; en 2026-27 ya no se sostiene (1 en sus primeros 11 partidos, ESPN y dave.sport; 2 en 17 por recuento propio de crónicas, no se usa), así que se cuenta con giro honesto: cómo marcaba (récord de 19 en 2025-26) y qué cambió. Especialista A (29-12). Sin «bloquear» ni «empujar al portero» como instrucción (Regla 12); Saliba no aparece como rematador; Timber no se cita como lesionado. Córneres tipo, no goles reales dibujados. 3D motor v3. Música 706 de Mixkit. Especialista B (29-12): obligatorios aplicados (los árbitros como «una cosa sí cambió», no la única causa; «al portero le cuesta salir», delante de él; pantalla legal: quieto, sin agarrar ni empujar, y los rematadores salen a la vez). Espectador nuevo: 6/10 → bucle «primero, cómo los metía; luego, qué cambió», «diecinueve goles de córner», «Sígueme» con el tema de mañana (n.º 4, pierna cambiada) y «recreación en 3D» en el primer rótulo."
+  "notes": "Explicado por un entrenador · N.º 3 (mié 30-12, 20:00 Madrid; segundo Short diario). Anunciado en el n.º 2 como «por qué el Arsenal marca tantos goles de córner»; en 2026-27 ya no se sostiene (1 en sus primeros 11 partidos, ESPN y dave.sport; 2 en 17 por recuento propio de crónicas, no se usa), así que se cuenta con giro honesto: cómo marcaba (récord de 19 en 2025-26) y qué cambió. Especialista A (29-12). Sin «bloquear» ni «empujar al portero» como instrucción (Regla 12); Saliba no aparece como rematador; Timber no se cita como lesionado. Córneres tipo, no goles reales dibujados. 3D motor v3. Música 706 de Mixkit. Especialista B (29-12): obligatorios aplicados (los árbitros como «una cosa sí cambió», no la única causa; «al portero le cuesta salir», delante de él; pantalla legal: quieto, sin agarrar ni empujar, y los rematadores salen a la vez). Espectador nuevo: 6/10 → bucle «primero, cómo los metía; luego, qué cambió», «diecinueve goles de córner», «Sígueme» con el tema de mañana (n.º 4, pierna cambiada) y «recreación en 3D» en el primer rótulo.",
+  "video_id": "BZ8hN2iveHs",
+  "uploaded_at": "2026-12-29T15:58:54+00:00"
 }
