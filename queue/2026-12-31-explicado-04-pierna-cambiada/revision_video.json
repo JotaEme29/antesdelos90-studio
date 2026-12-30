@@ -1,0 +1,12 @@
+{
+ "aprobado": true,
+ "nota": 10,
+ "problemas": [],
+ "gancho": "Sí, plantea directamente una duda táctica muy reconocible con dos de las estrellas jóvenes más seguidas del momento.",
+ "lo_mejor": "La claridad visual de las animaciones 3D combinada con un desglose táctico estructurado y un ejercicio práctico de entrenamiento.",
+ "mejora_principal": "Mantener este formato dinámico de píldoras tácticas con pizarra 3D, ya que resulta muy pedagógico y entretenido.",
+ "graves": [],
+ "modelo": "gemini-3.8-flash",
+ "fecha": "2026-12-30T11:58:30+00:00",
+ "video": "2026-12-31-explicado-04-pierna-cambiada.mp4"
+}

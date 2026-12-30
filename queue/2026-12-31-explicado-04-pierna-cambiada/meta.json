@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -38,5 +38,7 @@
   "error": null,
   "motor3d": "v3",
   "playlist": "Sistemas de juego explicados",
-  "notes": "Explicado por un entrenador · N.º 4 (jue 31-12, 14:00 Madrid; segundo Short diario; ese día, Las posiciones Ep. 5 a las 22:00). Anunciado en el «Sígueme» del n.º 3. Comprobado el 30-12: Lamine (FotMob: RW, pie izquierdo, extremo derecho en todos sus partidos de 2026-27 hasta el 02-12; Telemundo) y Saka (FotMob: RW, pie izquierdo; ESPN 2025) son zurdos y su puesto es la derecha. Los dos vuelven ahora de lesión (Lamine, bíceps femoral desde el 02-12, Telemundo; Saka, muslo desde octubre, SI y bdnews24): el guion dice dónde juegan, sin partidos de estos días. Messi solo en la pregunta de bando (opinión, sin datos). Jugadas tipo, no goles reales. Sin especialista A (el fork no puede lanzar agentes): mecanismo según ESPN (fija abierto, dentro ve portería, tiro o pase; el lateral da amplitud) y CLAUDE.md (el sistema no decide; se compensan). Música 871 de Mixkit. Especialista B (30-12): obligatorios aplicados (en la tarea, «Si pasa, ataca el área»; «¿Cómo se entrena?» ya no pisa la etiqueta); recomendados: «su lateral se abre y deja un hueco con el central», «con la pierna cambiada» también en el rótulo, Messi solo «ZURDO». Espectador nuevo 7/10: segundo bucle «Tres claves. Y la tercera casi nadie la mira», «Uno fuera y otro dentro: siempre se compensan», «tres toques como máximo», «perfil cambiado» en la descripción."
+  "notes": "Explicado por un entrenador · N.º 4 (jue 31-12, 14:00 Madrid; segundo Short diario; ese día, Las posiciones Ep. 5 a las 22:00). Anunciado en el «Sígueme» del n.º 3. Comprobado el 30-12: Lamine (FotMob: RW, pie izquierdo, extremo derecho en todos sus partidos de 2026-27 hasta el 02-12; Telemundo) y Saka (FotMob: RW, pie izquierdo; ESPN 2025) son zurdos y su puesto es la derecha. Los dos vuelven ahora de lesión (Lamine, bíceps femoral desde el 02-12, Telemundo; Saka, muslo desde octubre, SI y bdnews24): el guion dice dónde juegan, sin partidos de estos días. Messi solo en la pregunta de bando (opinión, sin datos). Jugadas tipo, no goles reales. Sin especialista A (el fork no puede lanzar agentes): mecanismo según ESPN (fija abierto, dentro ve portería, tiro o pase; el lateral da amplitud) y CLAUDE.md (el sistema no decide; se compensan). Música 871 de Mixkit. Especialista B (30-12): obligatorios aplicados (en la tarea, «Si pasa, ataca el área»; «¿Cómo se entrena?» ya no pisa la etiqueta); recomendados: «su lateral se abre y deja un hueco con el central», «con la pierna cambiada» también en el rótulo, Messi solo «ZURDO». Espectador nuevo 7/10: segundo bucle «Tres claves. Y la tercera casi nadie la mira», «Uno fuera y otro dentro: siempre se compensan», «tres toques como máximo», «perfil cambiado» en la descripción.",
+  "video_id": "3RMZfrApTi0",
+  "uploaded_at": "2026-12-30T11:58:34+00:00"
 }
