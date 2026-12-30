@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T07:12:37+00:00",
+  "updated": "2026-12-30T19:53:34+00:00",
   "channel": {
-    "viewCount": "32577",
-    "subscriberCount": "85",
+    "viewCount": "33543",
+    "subscriberCount": "86",
     "hiddenSubscriberCount": false,
-    "videoCount": "45"
+    "videoCount": "46"
   },
   "videos": [
     {
@@ -457,7 +457,7 @@
       "comments": 0,
       "shares": 8,
       "subscribersGained": 5,
-      "live_views": 1159,
+      "live_views": 1162,
       "live_likes": 23,
       "live_comments": 0,
       "retention": [
@@ -1768,7 +1768,7 @@
       "comments": 0,
       "shares": 3,
       "subscribersGained": 3,
-      "live_views": 387,
+      "live_views": 393,
       "live_likes": 17,
       "live_comments": 0,
       "retention": [
@@ -12686,7 +12686,7 @@
       "comments": 0,
       "shares": 5,
       "subscribersGained": 1,
-      "live_views": 45,
+      "live_views": 47,
       "live_likes": 0,
       "live_comments": 0,
       "retention": [
@@ -13997,7 +13997,7 @@
       "comments": 4,
       "shares": 40,
       "subscribersGained": 26,
-      "live_views": 2310,
+      "live_views": 2311,
       "live_likes": 93,
       "live_comments": 9,
       "retention": [
@@ -15313,7 +15313,7 @@
       "comments": 0,
       "shares": 9,
       "subscribersGained": 5,
-      "live_views": 1263,
+      "live_views": 1264,
       "live_likes": 40,
       "live_comments": 0,
       "retention": [
@@ -16191,7 +16191,7 @@
       "comments": 1,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 27,
+      "live_views": 29,
       "live_likes": 0,
       "live_comments": 1,
       "sources": {
@@ -16219,8 +16219,8 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 3,
-      "live_views": 1112,
-      "live_likes": 25,
+      "live_views": 1120,
+      "live_likes": 27,
       "live_comments": 0,
       "retention": [
         [
@@ -16655,7 +16655,7 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1051,
+      "live_views": 1053,
       "live_likes": 33,
       "live_comments": 1,
       "retention": [
@@ -17092,8 +17092,8 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 1177,
-      "live_likes": 15,
+      "live_views": 1191,
+      "live_likes": 16,
       "live_comments": 2,
       "sources": {
         "YT_CHANNEL": 1
@@ -17117,8 +17117,8 @@
       "comments": 0,
       "shares": 0,
       "subscribersGained": 0,
-      "live_views": 231,
-      "live_likes": 12,
+      "live_views": 285,
+      "live_likes": 14,
       "live_comments": 2,
       "sources": {
         "YT_CHANNEL": 1
@@ -17134,8 +17134,8 @@
       "title": "¿Por qué el Barça de Flick deja la línea tan alta? Te lo explico · Explicado n.º 2 #shorts",
       "published_at": "2026-12-29T20:26:58+00:00",
       "series": "explicado",
-      "live_views": 913,
-      "live_likes": 11,
+      "live_views": 965,
+      "live_likes": 13,
       "live_comments": 0,
       "sources": {},
       "feed": 0,
@@ -17148,13 +17148,27 @@
       "title": "Empate, quedan 20 minutos y no ha jugado: ¿lo metes o juegan los mejores? · Míster Toni #shorts",
       "published_at": "2026-12-30T07:12:35+00:00",
       "series": "toni",
-      "live_views": 655,
-      "live_likes": 14,
+      "live_views": 840,
+      "live_likes": 17,
       "live_comments": 0,
       "sources": {},
       "feed": 0,
       "spk": 0,
       "dur": 52
+    },
+    {
+      "slug": "2026-12-30-explicado-03-arsenal-corners",
+      "id": "BZ8hN2iveHs",
+      "title": "¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico · Explicado n.º 3 #shorts",
+      "published_at": "2026-12-30T19:53:32+00:00",
+      "series": "explicado",
+      "live_views": 999,
+      "live_likes": 15,
+      "live_comments": 0,
+      "sources": {},
+      "feed": 0,
+      "spk": 0,
+      "dur": 79
     },
     {
       "slug": "fuera-de-cola-wXRuh25S5a8",
@@ -17846,38 +17860,43 @@
       "videos": [
         {
           "pos": 0,
+          "id": "BZ8hN2iveHs",
+          "title": "¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico · Explicado n.º 3 #shorts"
+        },
+        {
+          "pos": 1,
           "id": "tcuvS8TXiKU",
           "title": "¿Por qué el Barça de Flick deja la línea tan alta? Te lo explico · Explicado n.º 2 #shorts"
         },
         {
-          "pos": 1,
+          "pos": 2,
           "id": "bsMIK7mWktE",
           "title": "¿Por qué nadie le quitaba el balón a España? Te lo explico · Explicado n.º 1 #shorts"
         },
         {
-          "pos": 2,
+          "pos": 3,
           "id": "91Ruq6c4cSw",
           "title": "El 3-5-2 explicado: tres centrales y dos carrileros #shorts"
         },
         {
-          "pos": 3,
+          "pos": 4,
           "id": "ZFRsHNqIHhU",
           "title": "El 4-2-3-1 explicado por un entrenador #shorts"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "id": "wvfFVvlTyF0",
           "title": "El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts"
         },
         {
-          "pos": 5,
+          "pos": 6,
           "id": "XK35KKryEUI",
           "title": "El 4-4-2 explicado: seguridad o rigidez #shorts"
         },
         {
-          "pos": 6,
-          "id": "BZ8hN2iveHs",
-          "title": "¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico · Explicado n.º 3 #shorts"
+          "pos": 7,
+          "id": "3RMZfrApTi0",
+          "title": "¿Por qué Lamine y Saka juegan con la pierna cambiada? Te lo explico · Explicado n.º 4 #shorts"
         }
       ]
     }
