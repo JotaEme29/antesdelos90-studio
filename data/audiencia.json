@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:27:23+00:00",
+  "updated": "2026-12-30T07:12:57+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -239,13 +239,13 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 19940,
+      "views": 19937,
       "estimatedMinutesWatched": 6178
     },
     {
       "deviceType": "TV",
-      "views": 7398,
-      "estimatedMinutesWatched": 4586
+      "views": 7396,
+      "estimatedMinutesWatched": 4585
     },
     {
       "deviceType": "TABLET",
@@ -254,20 +254,20 @@
     },
     {
       "deviceType": "DESKTOP",
-      "views": 1069,
-      "estimatedMinutesWatched": 612
+      "views": 1058,
+      "estimatedMinutesWatched": 611
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 29902,
-      "estimatedMinutesWatched": 11711,
-      "averageViewPercentage": 53.97
+      "views": 29887,
+      "estimatedMinutesWatched": 11709,
+      "averageViewPercentage": 54.010000000000005
     },
     {
       "subscribedStatus": "SUBSCRIBED",
-      "views": 290,
+      "views": 289,
       "estimatedMinutesWatched": 155,
       "averageViewPercentage": 73.16
     }
@@ -275,33 +275,33 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 26878,
-      "estimatedMinutesWatched": 10291,
+      "views": 26867,
+      "estimatedMinutesWatched": 10290,
       "averageViewDuration": 37
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1814,
+      "views": 1817,
       "estimatedMinutesWatched": 727,
       "averageViewDuration": 45
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 785,
+      "views": 784,
       "estimatedMinutesWatched": 337,
       "averageViewDuration": 69
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 471,
-      "estimatedMinutesWatched": 224,
+      "views": 469,
+      "estimatedMinutesWatched": 223,
       "averageViewDuration": 50
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 133,
+      "views": 128,
       "estimatedMinutesWatched": 107,
-      "averageViewDuration": 80
+      "averageViewDuration": 85
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
@@ -974,7 +974,7 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 29964,
+      "views": 29963,
       "estimatedMinutesWatched": 11610,
       "subscribersGained": 73
     },

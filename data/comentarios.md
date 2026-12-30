@@ -1,4 +1,4 @@
-# Comentarios · 2026-12-29
+# Comentarios · 2026-12-30
 
 14 comentarios de espectadores en los últimos 30 días (14 en total). Sin contestar = 0 respuestas. Úsalos para temas, dudas que repetir en pantalla y la tarjeta de comentario del siguiente episodio.
 
