@@ -1,0 +1,42 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "explicado",
+  "series_n": 4,
+  "publish_at": "2026-12-31T14:00:00+01:00",
+  "title": "¿Por qué Lamine y Saka juegan con la pierna cambiada? Te lo explico · Explicado n.º 4 #shorts",
+  "hook": "¿Por qué Lamine y Saka juegan con la pierna cambiada?",
+  "description": "Extremo a pierna cambiada (perfil cambiado) explicado por un entrenador: por qué Lamine Yamal y Saka, zurdos, juegan en la banda derecha, qué ganan y quién ocupa la banda.\n\nUno: reciben abiertos, pegados a la línea, y su lateral se abre y deja un hueco con el central. Dos: se meten hacia dentro con la zurda y ven la portería: tiro al palo largo o pase entre los centrales (si el defensor tapa el tiro, pasan; si tapa el pase, tiran). Tres: la banda la ocupa su lateral: si el extremo se mete, dobla por fuera y centra; si el extremo se queda abierto, va por dentro. Uno fuera y otro dentro: el sistema no decide, extremo y lateral se compensan.\n\nCómo se entrena: 2 contra 2 en la banda, con portero (extremo y lateral contra lateral y central). El extremo recibe y tiene tres toques como máximo: dentro a tirar, o pase al lateral que dobla y ataca el área. Gol después de doblar el lateral: 2 puntos.\n\nCon la pierna cambiada, ¿quién es el mejor? ¿Lamine, Saka o Messi? Elige uno en comentarios. Mándaselo a tu extremo.\n\nSígueme: mañana, por qué te quedas congelado en el uno contra uno.\n\n(Recreación en 3D de jugadas tipo, sin imágenes de partidos. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #lamineyamal #saka #extremo #tactica",
+  "tags": [
+    "extremo a pierna cambiada",
+    "pierna cambiada",
+    "perfil cambiado",
+    "extremo invertido",
+    "Lamine Yamal",
+    "Saka",
+    "extremo derecho zurdo",
+    "lateral",
+    "doblar al extremo",
+    "táctica",
+    "entrenamiento de fútbol",
+    "Explicado por un entrenador",
+    "antesdelos90"
+  ],
+  "sources": [
+    "https://www.fotmob.com/players/1467236/lamine-yamal",
+    "https://www.fotmob.com/players/961995/b-saka",
+    "https://global.espn.com/football/story/_/id/46102494/yamal-saka-salah-why-left-footed-right-wingers-hot-right-now",
+    "https://www.telemundo.com/deportes/deportes-noticias/lamine-yamal-se-lesiona-y-apunta-a-perderse-el-resto-de-2026-con-el-ba-rcna612595",
+    "https://www.si.com/soccer/arsenal-injuries-mikel-arteta-exact-return-date-bukayo-saka",
+    "https://bdnews24.com/sport/moio4cquaf",
+    "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-sin-lamine-la-tactica-del-barca-pierde-fuelle/84OBmhbe",
+    "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/saliba-konsa-decisions-how-arsenal-could-line-up-against-palace_611815.html"
+  ],
+  "music": "music/mixkit/871-mixkit.mp3",
+  "error": null,
+  "motor3d": "v3",
+  "playlist": "Sistemas de juego explicados",
+  "notes": "Explicado por un entrenador · N.º 4 (jue 31-12, 14:00 Madrid; segundo Short diario; ese día, Las posiciones Ep. 5 a las 22:00). Anunciado en el «Sígueme» del n.º 3. Comprobado el 30-12: Lamine (FotMob: RW, pie izquierdo, extremo derecho en todos sus partidos de 2026-27 hasta el 02-12; Telemundo) y Saka (FotMob: RW, pie izquierdo; ESPN 2025) son zurdos y su puesto es la derecha. Los dos vuelven ahora de lesión (Lamine, bíceps femoral desde el 02-12, Telemundo; Saka, muslo desde octubre, SI y bdnews24): el guion dice dónde juegan, sin partidos de estos días. Messi solo en la pregunta de bando (opinión, sin datos). Jugadas tipo, no goles reales. Sin especialista A (el fork no puede lanzar agentes): mecanismo según ESPN (fija abierto, dentro ve portería, tiro o pase; el lateral da amplitud) y CLAUDE.md (el sistema no decide; se compensan). Música 871 de Mixkit. Especialista B (30-12): obligatorios aplicados (en la tarea, «Si pasa, ataca el área»; «¿Cómo se entrena?» ya no pisa la etiqueta); recomendados: «su lateral se abre y deja un hueco con el central», «con la pierna cambiada» también en el rótulo, Messi solo «ZURDO». Espectador nuevo 7/10: segundo bucle «Tres claves. Y la tercera casi nadie la mira», «Uno fuera y otro dentro: siempre se compensan», «tres toques como máximo», «perfil cambiado» en la descripción."
+}
