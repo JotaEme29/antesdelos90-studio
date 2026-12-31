@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -27,5 +27,7 @@
   "motor3d": "v3",
   "error": null,
   "playlist": "Míster Toni · Historias de un entrenador de fútbol base.",
-  "notes": "Míster Toni n.º 17 (vie 01-01, 22:00). Historia simple (Miguel, 28-12): idea en una frase («después de una goleada, no castigues corriendo: entrena con balón lo que falló»), un conflicto (el primer entrenamiento tras el 0-6), un lugar (el campo), un salto de tiempo (el sábado siguiente), dos personajes con nombre y Toni (Bruno, que pregunta por las vueltas y luego presiona), 138 palabras. Tema de la cola («Después de perder 0-6: el primer entrenamiento»). Personas v5, capturas reales, planos abiertos/perfil/espalda, sin boca. Tarea del especialista (encargo A): 6 contra 6, al perder los tres más cerca presionan 5 s, recuperar vale gol doble. Pruébalo el sábado + pregunta de bando + Sígueme con Las posiciones Ep. 6 (el extremo, lun 04-01). Música 644 de Mixkit."
+  "notes": "Míster Toni n.º 17 (vie 01-01, 22:00). Historia simple (Miguel, 28-12): idea en una frase («después de una goleada, no castigues corriendo: entrena con balón lo que falló»), un conflicto (el primer entrenamiento tras el 0-6), un lugar (el campo), un salto de tiempo (el sábado siguiente), dos personajes con nombre y Toni (Bruno, que pregunta por las vueltas y luego presiona), 138 palabras. Tema de la cola («Después de perder 0-6: el primer entrenamiento»). Personas v5, capturas reales, planos abiertos/perfil/espalda, sin boca. Tarea del especialista (encargo A): 6 contra 6, al perder los tres más cerca presionan 5 s, recuperar vale gol doble. Pruébalo el sábado + pregunta de bando + Sígueme con Las posiciones Ep. 6 (el extremo, lun 04-01). Música 644 de Mixkit.",
+  "video_id": "FAhMq6t1VqU",
+  "uploaded_at": "2026-12-31T22:41:58+00:00"
 }
