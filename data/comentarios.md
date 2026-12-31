@@ -1,6 +1,6 @@
 # Comentarios · 2026-12-31
 
-14 comentarios de espectadores en los últimos 30 días (14 en total). Sin contestar = 0 respuestas. Úsalos para temas, dudas que repetir en pantalla y la tarjeta de comentario del siguiente episodio.
+15 comentarios de espectadores en los últimos 30 días (15 en total). Sin contestar = 0 respuestas. Úsalos para temas, dudas que repetir en pantalla y la tarjeta de comentario del siguiente episodio.
 
 ## El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts (4)
 
@@ -8,6 +8,10 @@
 - 2026-12-23 · Para atacar bloques bajos se necesita amplitud, eso lo da Nuno Méndez.... Y saber centrar es muy importante, porque se necesita mucha precisión y el efecto y la fuerza correcta para entregar el pase exitosamente 💪 · 0 likes
 - 2026-12-21 · Igual para mi Si hay enganche en ves de pivote trent Si es un equipo muy ofensivo un Hincapie para estar firmes abajo y tener seguridad Si es un equipo que juega mas por bandas Nuno · 1 likes
 - 2026-12-21 · Tengo una mejor q hace todo eso junto konrad laimer tremendo jugador · 0 likes
+
+## ¿Por qué Lamine y Saka juegan con la pierna cambiada? Te lo explico · Explicado n.º 4 #shorts (1)
+
+- 2026-12-31 · Messi siempre pero actual mente lamine yamal · 0 likes
 
 ## El interior (volante), ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 4 #shorts (1)
 
