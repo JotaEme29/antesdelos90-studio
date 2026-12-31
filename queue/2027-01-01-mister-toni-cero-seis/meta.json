@@ -1,0 +1,31 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "toni",
+  "series_n": 17,
+  "publish_at": "2027-01-01T22:00:00+01:00",
+  "title": "Pierden 0-6 y el lunes hay entrenamiento: ¿vueltas de castigo o balón? · Míster Toni #shorts",
+  "hook": "Pierden cero a seis. Lunes, primer entrenamiento.",
+  "description": "¿Después de una goleada se castiga corriendo o se entrena con balón? Lo que hizo Míster Toni en fútbol base.\n\nPierden 0-6. Lunes, primer entrenamiento. Bruno llega el primero: «Míster, ¿cuántas vueltas?». Lo normal: diez vueltas y gritos. Toni los espera con un balón: «El sábado perdimos por una sola cosa. Hoy la arreglamos». Perdían el balón arriba y todos volvían caminando. Un pase del rival y contraataque.\n\nLa tarea: seis contra seis. Si pierden el balón, los tres más cerca presionan cinco segundos. Si recuperan y marcan, el gol vale doble. El sábado siguiente, Bruno pierde el balón arriba. Él y los dos más cerca presionan. Y lo recuperan.\n\nPruébalo el sábado: después de una goleada, entrena con balón el error que más goles costó.\n\n¿Y tú? Después de un 0-6, ¿vueltas de castigo: sí o no? Elige bando en comentarios.\n\nSígueme: el lunes, en Las posiciones, el extremo.\n\n(Toni y Bruno son personajes inventados. Recreación en 3D. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #entrenador #futbol #mistertoni #entrenamiento",
+  "tags": [
+    "fútbol base",
+    "entrenador de fútbol",
+    "después de una goleada",
+    "castigo físico fútbol",
+    "presión tras pérdida",
+    "entrenamiento de fútbol",
+    "Míster Toni",
+    "antesdelos90"
+  ],
+  "sources_none": "Historia sin datos: personajes inventados. Contenido de entrenador del especialista en fútbol del canal (encargo A, 31-12) y revisado (encargo B, 31-12).",
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Historia sin datos: personajes inventados."
+  ],
+  "music": "music/mixkit/644-mixkit.mp3",
+  "motor3d": "v3",
+  "error": null,
+  "playlist": "Míster Toni · Historias de un entrenador de fútbol base.",
+  "notes": "Míster Toni n.º 17 (vie 01-01, 22:00). Historia simple (Miguel, 28-12): idea en una frase («después de una goleada, no castigues corriendo: entrena con balón lo que falló»), un conflicto (el primer entrenamiento tras el 0-6), un lugar (el campo), un salto de tiempo (el sábado siguiente), dos personajes con nombre y Toni (Bruno, que pregunta por las vueltas y luego presiona), 138 palabras. Tema de la cola («Después de perder 0-6: el primer entrenamiento»). Personas v5, capturas reales, planos abiertos/perfil/espalda, sin boca. Tarea del especialista (encargo A): 6 contra 6, al perder los tres más cerca presionan 5 s, recuperar vale gol doble. Pruébalo el sábado + pregunta de bando + Sígueme con Las posiciones Ep. 6 (el extremo, lun 04-01). Música 644 de Mixkit."
+}

@@ -311,3 +311,12 @@ Suscriptores: **76** (35 el lunes 21 por la tarde, **+41**: otra vez la mejor se
 - **Largo n.º 3 · Las fases** · 84 h: **27 vistas**. Sigue sin tráfico (el «vídeo relacionado» en Studio sigue pendiente de Miguel).
 - Segundo Short diario: el mar 29 (Explicado 20:00 + Toni 22:00) el de las 22:00 aguantó (655 a 10 h, igual que el Toni n.º 14 solo). Un día bueno y uno malo: se sigue midiendo con las 14:00 hasta el lun 04-01.
 - Redes: Explicado n.º 1 y 2, Las posiciones Ep. 4 y Toni n.º 15 en la bandeja de TikTok (Sandbox, `SEND_TO_USER_INBOX`); Instagram y Facebook sin activar.
+
+### Tras cada vídeo (31-12, cifras de las 07:22 UTC)
+- **Suscriptores: 87** (85 el 30 a las 07:33 → 86 a las 19:54, tras el Explicado n.º 3 → 87). **Faltan 13 para los 100** del 03-01: a +2 al día no llegamos; hace falta que uno de los cinco que quedan (Explicado n.º 4 y Ep. 5 hoy, Explicado n.º 5 y Toni n.º 17 mañana, largo n.º 4 el sábado) dé un salto como el del Ep. 3 (+12).
+- **Explicado n.º 3 · Córners del Arsenal** (primero a las 14:00) · 18 h: **1.152 vistas** (n.º 1 a 24 h: 1.159; n.º 2: 965), 17 likes = 15 por 1000, 0 comentarios. Las 14:00 no le quitaron vistas: el mejor arranque de la serie. Mejora para el siguiente (aplicada en el n.º 5): tema de fútbol base que toca al espectador (el uno contra uno) y pregunta con tres nombres que dan pelea (Lamine, Vinícius o Dembélé).
+- **Míster Toni n.º 16 · El padre que corrige al salir** · 10 h: **450 vistas** (n.º 15 a 10 h: 655, −31 %), 5 likes = 11 por 1000 (el peor ratio de los Toni recientes). El tema de padres «tibio» sin dilema claro en el gancho no engancha igual. Mejora para el n.º 17 (aplicada): conflicto que todos han vivido (castigo con vueltas tras una goleada) y pregunta de sí o no que divide («¿vueltas de castigo: sí o no?»).
+- **Míster Toni n.º 15 · Minutos** · 34 h: **854 vistas**, 17 likes = 20 por 1000, 0 comentarios (n.º 14 a 34 h: ~1.000). Las historias simples todavía no mejoran las vistas; se mide a 72 h y el lunes se decide.
+- **Explicado n.º 1 · España** · 60 h: **1.197** (cerrado), se quedan 56,8 %, 3 suscriptores = 2,5 por 1000, 1 compartido. **Explicado n.º 2** · 36 h: 1.038, 0 comentarios.
+- **Las posiciones Ep. 4 · El interior** · 58 h: 307 vistas, se quedan 57 %, caída en el segundo 6,6. El Ep. 5 sale hoy a las 22:00 con el Explicado a las 14:00 (8 h de separación).
+- Interacciones: comentarios siguen casi a cero salvo cuando la pregunta lleva nombres de jugadores (Rodri, Vidal). Se mantiene en todos los Explicados.

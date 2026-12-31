@@ -8,8 +8,8 @@
 2. ✅ mar 29-12 · ¿Por qué el Barça de Flick deja la línea tan alta? → `queue/2026-12-29-explicado-02-barca-linea-alta` (preparado el 28-12; sin cifras: ninguna de fueras de juego de 2026-27 se cruza en dos fuentes; especialista A y B)
 3. ✅ mié 30-12 · ¿Por qué el Arsenal marcaba tantos goles de córner? → `queue/2026-12-30-explicado-03-arsenal-corners` (preparado el 29-12). El anuncio del n.º 2 no se sostenía en 2026-27 (récord de 19 en 2025-26; uno solo en sus primeros 11 partidos de este año): giro honesto «marcaba… y este año uno solo». Especialista A y B; pantalla legal (quieto, sin agarrar ni empujar), nada de «bloquear» como instrucción.
 4. ✅ jue 31-12 · ¿Por qué Lamine y Saka juegan con la pierna cambiada? → `queue/2026-12-31-explicado-04-pierna-cambiada` (preparado el 30-12). Comprobado: los dos zurdos y extremos derechos en 2026-27 (FotMob; ESPN); los dos vuelven ahora de lesión, así que el guion dice dónde juegan, sin partidos de estos días. Pregunta: Lamine, Saka o Messi.
-5. vie 01-01 · ¿Por qué te quedas congelado en el uno contra uno? (fútbol base) — **ya anunciado en el «Sígueme» del n.º 4** (sin datos que comprobar; ejemplo de jugador real solo con dos fuentes)
-6. ¿Por qué tu hijo no juega? Lo que el entrenador no te dice (padres)
+5. ✅ vie 01-01 · ¿Por qué te quedas congelado en el uno contra uno? → `queue/2027-01-01-explicado-05-uno-contra-uno` (preparado el 31-12). Sin datos de jugadores (los nombres solo en la pregunta: Lamine, Vinícius o Dembélé). Claves del especialista (A): mira antes y orienta el control al espacio libre; conduce hacia el defensor y a dos metros cambio de ritmo por el lado de su pie adelantado; lleva una idea y, si la pierdes, otra vez. Tarea: pasillo 10 × 15 m, dos porterías pequeñas en el mismo fondo, 5 s, perderla no resta. Anuncia el n.º 6 para el domingo.
+6. dom 03-01 · ¿Por qué tu hijo no juega? Lo que el entrenador no te dice (padres) — **ya anunciado en el n.º 5**
 7. ¿Por qué el lateral se mete por dentro? (confirmar ejemplos con dos fuentes)
 8. ¿Qué es el tercer hombre? (concepto)
 9. ¿Presionar o replegar tras perder el balón? (concepto)

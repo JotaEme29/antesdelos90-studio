@@ -1,0 +1,36 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "explicado",
+  "series_n": 5,
+  "publish_at": "2027-01-01T14:00:00+01:00",
+  "title": "¿Por qué te quedas congelado en el uno contra uno? Te lo explico · Explicado n.º 5 #shorts",
+  "hook": "¿Por qué te quedas congelado en el uno contra uno?",
+  "description": "Cómo ganar el uno contra uno en fútbol, explicado por un entrenador: por qué te quedas congelado cuando tienes al defensor delante y qué hacer.\n\nUno: recibes parado y sin mirar, y cuando llega el balón el defensor ya está encima. Mira antes y orienta el primer control al espacio libre. Dos: esperas al defensor con la cabeza baja, y así decide él. Conduce hacia él, cabeza arriba, y a un metro, cambio de ritmo por el lado de su pie adelantado. Tres: decides tarde porque tienes miedo a perderla; si cada pérdida se castiga, frenas, y frenando ya no hay jugada. Lleva una idea antes de recibir. Y si la pierdes, vuelve a intentarlo.\n\nCómo se entrena: pasillo de 10 × 15 m con dos porterías pequeñas. El defensor, desde ese fondo, le pasa al atacante y sale a defender. 5 segundos para marcar. Perderla no resta. Si no lo intenta, punto para el defensor.\n\n¿Quién gana más uno contra uno? ¿Lamine, Vinícius o Dembélé? Elige uno en comentarios. Mándaselo a quien se queda congelado.\n\nSígueme: el domingo, por qué tu hijo no juega.\n\n(Recreación en 3D de jugadas tipo, sin imágenes de partidos. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #unocontrauno #regate #futbolbase #entrenamiento",
+  "tags": [
+    "uno contra uno",
+    "1 contra 1",
+    "cómo ganar el uno contra uno",
+    "regate",
+    "cómo encarar",
+    "encarar al defensor",
+    "cambio de ritmo",
+    "control orientado",
+    "fútbol base",
+    "entrenamiento de fútbol",
+    "ejercicio 1 contra 1",
+    "Explicado por un entrenador",
+    "antesdelos90"
+  ],
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Concepto de entrenador sin datos: los jugadores solo aparecen en la pregunta final, como opinión."
+  ],
+  "sources_none": "Sin datos: concepto de entrenador del especialista del canal (encargo A, 31-12) y revisado (encargo B, 31-12); los jugadores solo aparecen en la pregunta final, con su selección (Lamine Yamal, España; Vinícius Júnior, Brasil; Ousmane Dembélé, Francia).",
+  "music": "music/mixkit/676-mixkit.mp3",
+  "error": null,
+  "motor3d": "v3",
+  "playlist": "Sistemas de juego explicados",
+  "notes": "Explicado por un entrenador · N.º 5 (vie 01-01, 14:00 Madrid; segundo Short diario). Anunciado en el «Sígueme» del n.º 4; anuncia el del domingo (por qué tu hijo no juega). Guion definitivo de la sesión principal con el encargo A del especialista (31-12); 168 palabras. 3D motor v3 (base: el n.º 4): en color solo pasador, atacante y defensor; clave 3 con un adulto en la banda que protesta (brazos, motor v3, sin capturas); tarea en un pasillo de 10 × 15 con dos porterías pequeñas y las reglas en lista, una cada vez. Jugadores reales solo en la pregunta de bando, sin datos. Música 676 de Mixkit. Especialista B (31-12, 3 obligatorios aplicados): «orienta el primer control al espacio libre», «Lleva una idea antes de recibir. Y si la pierdes, vuelve a intentarlo», montaje de la tarea con metros y las dos porterías en el mismo fondo; recomendados: «a dos metros» y rótulo del domingo igual que la voz. Espectador nuevo 8/10."
+}
