@@ -1,0 +1,20 @@
+{
+ "aprobado": true,
+ "nota": 8.5,
+ "problemas": [
+  {
+   "t": "0:42",
+   "tipo": "texto_cortado",
+   "gravedad": "leve",
+   "que": "La marca de agua '@antesdelos90' se solapa directamente con la primera caja de la lista ('EL DEFENSOR PASA Y SALE') entre 0:42 y 0:46.",
+   "arreglo": "Ocultar la marca '@antesdelos90' mientras se muestran los puntos de la lista o desplazarla para que no coincida con el rótulo."
+  }
+ ],
+ "gancho": "Engancha al instante porque plantea una frustración muy común y real de cualquier futbolista aficionado.",
+ "lo_mejor": "La animación táctica en 3D complementa perfectamente cada uno de los 3 consejos y el ejercicio final.",
+ "mejora_principal": "Evitar la superposición del rótulo del ejercicio con la marca de agua en la parte superior izquierda.",
+ "graves": [],
+ "modelo": "gemini-3.8-flash",
+ "fecha": "2026-12-31T11:47:51+00:00",
+ "video": "2027-01-01-explicado-05-uno-contra-uno.mp4"
+}
