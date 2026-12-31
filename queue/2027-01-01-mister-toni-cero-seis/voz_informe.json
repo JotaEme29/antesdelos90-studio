@@ -1,0 +1,50 @@
+[
+ {
+  "p": "Pierden cero a seis. Lunes, primer entrenamiento. ¿Los pones a correr o entrenas con balón? Mira lo que hizo Toni.",
+  "score": 0.85,
+  "ok_dur": true,
+  "oido": " pierden 0 a 6.  Lunes, primer entrenamiento.  Los pones a correr o entrenas con balón.  Mira lo que hizo Tony."
+ },
+ {
+  "p": "Bruno llega el primero: Míster, ¿cuántas vueltas? Lo normal: diez vueltas y gritos.",
+  "score": 0.846,
+  "ok_dur": true,
+  "oido": " Bruno llega el primero, Mr. ¿Cuántas vueltas? Lo normal, 10 vueltas y gritos."
+ },
+ {
+  "p": "Toni los espera con un balón: El sábado perdimos por una sola cosa. Hoy la arreglamos.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Toni los espera con un balón. El sábado perdimos por una sola cosa. Hoy la arreglamos."
+ },
+ {
+  "p": "Perdían el balón arriba y todos volvían caminando. Un pase del rival y contraataque.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " perdían el balón arriba y todos volvían caminando. Un pase del rival y contraataque."
+ },
+ {
+  "p": "Seis contra seis. Si pierden el balón, los tres más cerca presionan cinco segundos. Si recuperan y marcan, el gol vale doble.",
+  "score": 0.864,
+  "ok_dur": true,
+  "oido": " 6 contra 6, si pierden el balón los tres más cerca presionan 5 segundos, si recuperan  y marcan el gol vale doble."
+ },
+ {
+  "p": "El sábado siguiente, Bruno pierde el balón arriba. Él y los dos más cerca presionan. Y lo recuperan.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El sábado siguiente Bruno pierde el balón arriba, él y los dos más cerca presionan  y lo recuperan."
+ },
+ {
+  "p": "Pruébalo el sábado: después de una goleada, entrena con balón el error que más goles costó.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Pruébalo el sábado, después de una goleada, entrena con balón el error que más goles costó."
+ },
+ {
+  "p": "¿Y tú? Después de un cero a seis, ¿vueltas de castigo: sí o no? Sígueme: el lunes, qué hace el extremo.",
+  "score": 0.857,
+  "ok_dur": true,
+  "oido": " Y tú, después de un 0 a 6, vueltas de castigo, sí o no, sígueme, el lunes que hace el extremo."
+ }
+]
