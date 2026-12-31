@@ -320,3 +320,7 @@ Suscriptores: **76** (35 el lunes 21 por la tarde, **+41**: otra vez la mejor se
 - **Explicado n.º 1 · España** · 60 h: **1.197** (cerrado), se quedan 56,8 %, 3 suscriptores = 2,5 por 1000, 1 compartido. **Explicado n.º 2** · 36 h: 1.038, 0 comentarios.
 - **Las posiciones Ep. 4 · El interior** · 58 h: 307 vistas, se quedan 57 %, caída en el segundo 6,6. El Ep. 5 sale hoy a las 22:00 con el Explicado a las 14:00 (8 h de separación).
 - Interacciones: comentarios siguen casi a cero salvo cuando la pregunta lleva nombres de jugadores (Rodri, Vidal). Se mantiene en todos los Explicados.
+
+### Miguel, 31-12 (referencias: dos Shorts de @lavueltadeltraje y uno de @como_se_juega_fut): «más pro… menos caricatura»
+- Lo que copiamos: estilo de marca reconocible (un color de césped y un acento), 11 contra 11 con cámara alta, aro y etiqueta en el protagonista, sombra de pase o zona marcada (un dibujo cada vez), cabecera de capítulo en tres pisos y pastillas numeradas, tarjetas de datos. Lo que no: el dato mal del de 4-3-3 contra 3-5-2 («Inter 7-0 Barça»; fue 7-6 en la eliminatoria).
+- Prueba del «modo táctico v1» en 16:9 (`ejemplos/tactico-v1/`, el mediapunta del 4-2-3-1) enviada a Miguel. El largo n.º 4 del sábado sale como estaba (fichas) salvo que diga otra cosa.
