@@ -1,0 +1,40 @@
+{
+ "status": "awaiting_voice",
+ "format": "cine",
+ "voice": true,
+ "voice_mode": "clone",
+ "series": "posiciones",
+ "series_n": 6,
+ "publish_at": "2027-01-04T22:00:00+01:00",
+ "title": "El extremo, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 6 #shorts",
+ "hook": "El extremo, ¿qué hace?",
+ "description": "Cómo jugar de extremo: qué hace en los cinco momentos del partido, explicado por un entrenador.\n\nCon balón: antes de pedirla, se separa del lateral rival y recibe con el cuerpo abierto. En ataque (el momento en el que casi todos se equivocan): no va siempre pegado a la línea, se reparte la banda con su lateral; si el lateral sube por fuera, el extremo entra por dentro; si el lateral se queda, el extremo se abre pegado a la línea. Si el lateral rival está solo, lo encara; si le llega un segundo defensor, se la pasa al compañero libre. Al perder el balón: presiona en el acto y tapa el pase hacia dentro; si no llega, vuelve corriendo a su sitio. En defensa: vigila al lateral rival, le cierra el pase por dentro y lo lleva hacia fuera. Al recuperar: si hay espacio, profundidad, en diagonal a la espalda del lateral rival.\n\nTres tipos de extremo: el que encara y desborda (Vinícius), el que presiona y no para (Luis Díaz) y el que llega al área y marca (Raphinha). Y lo que exige el puesto: mentalidad, físico, técnica y táctica.\n\n¿Vinícius, Luis Díaz o Raphinha? Elige uno en comentarios.\n\nSígueme: una posición cada lunes y jueves. El jueves, episodio 7: el delantero centro.\n\n(Nico, el 11, es un personaje inventado del equipo de Míster Toni. Recreación en 3D. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbol #extremo #posiciones #entrenador #futbolbase",
+ "tags": [
+  "extremo",
+  "cómo jugar de extremo",
+  "qué hace un extremo",
+  "puntero",
+  "wing",
+  "posiciones del fútbol",
+  "4-3-3",
+  "Vinícius",
+  "Luis Díaz",
+  "Raphinha",
+  "Las posiciones",
+  "antesdelos90"
+ ],
+ "sources": [
+  "https://learning.coachesvoice.com/cv/vinicius-junior-real-madrid-neymar-hazard/",
+  "https://es.soccerway.com/noticias/futbol-laliga-santander-vinicius-junior-es-el-mejor-regateador-joven-del-mundo-segun-un-estudio-del-cies/MHGtJCkD",
+  "https://www.goal.com/es/listados/luis-diaz-es-calificado-de-sensacional-mientras-un-exjugador-del-bayern-munich-elogia-la-fantastica-etica-de-trabajo-del-atacante-colombiano/bltf0dcdd9affad42d1",
+  "https://es.ara.cat/deportes/fc-barcelona/ahora-raphinha-currante-decisivo-mundo_1_5323877.html",
+  "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4263663/raphinha-una-garantia-de-goles",
+  "https://www.primerahora.com/deportes/futbol/notas/la-evolucion-de-raphinha-bajo-la-direccion-de-hansi-flick-tiene-al-barcelona-en-la-cima/",
+  "https://www.thescore.com/news/3526401/luis-diaz-is-the-worker-who-makes-champions-bayern-click"
+ ],
+ "music": "music/mixkit/738-mixkit.mp3",
+ "error": null,
+ "motor3d": "v3",
+ "playlist": "Las posiciones del fútbol explicadas",
+ "notes": "Las posiciones · Ep. 6 (formato 3D del 14-12; modelo: el Ep. 5, motor v3 + movimiento fluido v3.1). Nico, el 11, extremo izquierdo del equipo de Toni (anunciado en el Ep. 5 y en el Toni n.º 17). Lun 04-01, 22:00; el Explicado n.º 7 sale a las 14:00 (8 h). Contenido del especialista (encargo A, 01-01); giro en el segundo momento («pegado a la línea / se compensa con su lateral», la regla del canal). Tipos dentro del quinto momento; carta del puesto; pregunta con tres nombres de Latinoamérica (Brasil, Colombia, Brasil). Mejora tras el Ep. 4 y 5 (análisis de Gemini: «planos lejanos en el s. 7»): cámara al hombro que sigue a Nico y al balón en todos los momentos, más cerca que en el Ep. 5. Música 738 de Mixkit. Título con la fórmula de los Ep. 1–3 («¿qué hace? Los 5 momentos del partido»: 1.165–1.421 vistas a 24 h), no la del Ep. 5. Encargo B (01-01) aplicado: fuente de Luis Díaz cambiada (theScore), «lateral rival», «segundo defensor», «le quitó el balón», «lo lleva hacia fuera», «si el extremo se queda arriba», «si hay espacio». Espectador nuevo (6,5/10): jerga a palabras de la calle («se reparte la banda», «se abre pegado a la línea», «le cierra el pase por dentro»)."
+}
