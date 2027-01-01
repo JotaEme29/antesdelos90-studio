@@ -1,5 +1,5 @@
 {
-  "status": "approved",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -31,6 +31,8 @@
   ],
   "error": null,
   "sources_none": "Sin datos ni nombres de equipos o jugadores: explicación de entrenador del sistema por posiciones y momentos del juego (como los largos n.º 1–3).",
-  "playlist": "Sistemas de juego explicados",
-  "notes": "Vídeo largo n.º 4 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 02-01-2027, 20:00 Madrid (13:00 México, 16:00 Argentina). Tema por la demanda de Búsqueda (audiencia.json: «4 2 3 1» y «4-2-3-1», 17 vistas con más minutos vistos que «4-4-2»; los Shorts del 4-2-3-1 del canal se quedaron en 387–510 vistas y el largo n.º 2 lo vio solo por encima). Estructura de sistema (CLAUDE.md, «Profundidad»): dibujo, cada rol, ataque (salida, creación, finalización, vigilancias), transición ataque-defensa, defensa (4-4-2 / 4-4-1-1), transición defensa-ataque, ventajas y riesgos, y qué mirar. Sin tareas, sin «en la tele», sin nombres. Extremos y laterales se compensan. Subtítulos: los sistemas se dicen en letra y se ven en cifras. Música continua 281 → 318 enlazada. Capítulos sin marcas de tiempo en la descripción (las estimadas no coinciden con la voz clonada; se pueden añadir con words.json cuando llegue la voz). Preparado por un fork de la rutina sin agente especialista (la regla del fork no permite lanzar subagentes): pendiente el encargo B del especialista antes del push. Especialista B (30-12): obligatorios aplicados (ventajas «Sin balón, siempre hay dos delante de los centrales»; «se pone a la altura del delantero»; «no queda espacio por dentro»); recomendados: «suele atacar con seis», «en el borde del área», «vuelven hacia dentro y hacia su portería», rótulo «UNO MÁS»."
+  "playlist": "Las posiciones del fútbol explicadas",
+  "notes": "Vídeo largo n.º 4 (horizontal 16:9, FORMATO=16:9, voz clonada). Sáb 02-01-2027, 20:00 Madrid (13:00 México, 16:00 Argentina). Tema por la demanda de Búsqueda (audiencia.json: «4 2 3 1» y «4-2-3-1», 17 vistas con más minutos vistos que «4-4-2»; los Shorts del 4-2-3-1 del canal se quedaron en 387–510 vistas y el largo n.º 2 lo vio solo por encima). Estructura de sistema (CLAUDE.md, «Profundidad»): dibujo, cada rol, ataque (salida, creación, finalización, vigilancias), transición ataque-defensa, defensa (4-4-2 / 4-4-1-1), transición defensa-ataque, ventajas y riesgos, y qué mirar. Sin tareas, sin «en la tele», sin nombres. Extremos y laterales se compensan. Subtítulos: los sistemas se dicen en letra y se ven en cifras. Música continua 281 → 318 enlazada. Capítulos sin marcas de tiempo en la descripción (las estimadas no coinciden con la voz clonada; se pueden añadir con words.json cuando llegue la voz). Preparado por un fork de la rutina sin agente especialista (la regla del fork no permite lanzar subagentes): pendiente el encargo B del especialista antes del push. Especialista B (30-12): obligatorios aplicados (ventajas «Sin balón, siempre hay dos delante de los centrales»; «se pone a la altura del delantero»; «no queda espacio por dentro»); recomendados: «suele atacar con seis», «en el borde del área», «vuelven hacia dentro y hacia su portería», rótulo «UNO MÁS».",
+  "video_id": "zbHV5vYpBaQ",
+  "uploaded_at": "2027-01-01T15:36:43+00:00"
 }
