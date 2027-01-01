@@ -33,7 +33,7 @@ jobs:
         uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: qwen3tts-17b-whisper-small-v1 }
       - if: steps.q.outputs.dirs != ''
-        run: pip install -q qwen-tts faster-whisper soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+        run: pip install -q qwen-tts faster-whisper "av<19" soundfile --extra-index-url https://download.pytorch.org/whl/cpu
       - if: steps.q.outputs.dirs != ''
         run: python pipeline/clone_voice.py ${{ steps.q.outputs.dirs }}
       - if: steps.q.outputs.dirs != ''
