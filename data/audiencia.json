@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:37:44+00:00",
+  "updated": "2027-01-01T20:28:27+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -25,17 +25,17 @@
     {
       "ageGroup": "age25-34",
       "gender": "female",
-      "viewerPercentage": 7.2
+      "viewerPercentage": 7.3
     },
     {
       "ageGroup": "age25-34",
       "gender": "male",
-      "viewerPercentage": 28.4
+      "viewerPercentage": 28.3
     },
     {
       "ageGroup": "age35-44",
       "gender": "female",
-      "viewerPercentage": 9.7
+      "viewerPercentage": 9.5
     },
     {
       "ageGroup": "age35-44",
@@ -45,17 +45,17 @@
     {
       "ageGroup": "age45-54",
       "gender": "female",
-      "viewerPercentage": 4
+      "viewerPercentage": 4.1
     },
     {
       "ageGroup": "age45-54",
       "gender": "male",
-      "viewerPercentage": 10.5
+      "viewerPercentage": 10.4
     },
     {
       "ageGroup": "age55-64",
       "gender": "female",
-      "viewerPercentage": 0.2
+      "viewerPercentage": 0.3
     },
     {
       "ageGroup": "age55-64",
@@ -76,93 +76,100 @@
   "paises": [
     {
       "country": "MX",
-      "views": 7231,
-      "estimatedMinutesWatched": 2862,
+      "views": 7703,
+      "estimatedMinutesWatched": 3033,
       "averageViewDuration": 36,
       "subscribersGained": 0
     },
     {
       "country": "ES",
-      "views": 4835,
-      "estimatedMinutesWatched": 1837,
-      "averageViewDuration": 39,
-      "subscribersGained": 0
-    },
-    {
-      "country": "AR",
-      "views": 4715,
-      "estimatedMinutesWatched": 2064,
-      "averageViewDuration": 40,
-      "subscribersGained": 0
-    },
-    {
-      "country": "CO",
-      "views": 2280,
-      "estimatedMinutesWatched": 987,
+      "views": 5182,
+      "estimatedMinutesWatched": 1954,
       "averageViewDuration": 38,
       "subscribersGained": 0
     },
     {
+      "country": "AR",
+      "views": 5002,
+      "estimatedMinutesWatched": 2147,
+      "averageViewDuration": 39,
+      "subscribersGained": 0
+    },
+    {
+      "country": "CO",
+      "views": 2438,
+      "estimatedMinutesWatched": 1046,
+      "averageViewDuration": 37,
+      "subscribersGained": 0
+    },
+    {
       "country": "US",
-      "views": 1862,
-      "estimatedMinutesWatched": 741,
+      "views": 1972,
+      "estimatedMinutesWatched": 785,
       "averageViewDuration": 40,
       "subscribersGained": 0
     },
     {
       "country": "PE",
-      "views": 1789,
-      "estimatedMinutesWatched": 783,
-      "averageViewDuration": 41,
+      "views": 1920,
+      "estimatedMinutesWatched": 822,
+      "averageViewDuration": 40,
       "subscribersGained": 0
     },
     {
       "country": "CL",
-      "views": 1401,
-      "estimatedMinutesWatched": 502,
-      "averageViewDuration": 35,
+      "views": 1494,
+      "estimatedMinutesWatched": 532,
+      "averageViewDuration": 34,
       "subscribersGained": 0
     },
     {
       "country": "VE",
-      "views": 893,
-      "estimatedMinutesWatched": 433,
-      "averageViewDuration": 43,
+      "views": 976,
+      "estimatedMinutesWatched": 455,
+      "averageViewDuration": 41,
       "subscribersGained": 0
     },
     {
       "country": "EC",
-      "views": 754,
-      "estimatedMinutesWatched": 325,
+      "views": 794,
+      "estimatedMinutesWatched": 338,
       "averageViewDuration": 36,
       "subscribersGained": 0
     },
     {
       "country": "GT",
-      "views": 515,
-      "estimatedMinutesWatched": 192,
-      "averageViewDuration": 38,
+      "views": 542,
+      "estimatedMinutesWatched": 199,
+      "averageViewDuration": 37,
       "subscribersGained": 0
     },
     {
       "country": "BO",
-      "views": 343,
-      "estimatedMinutesWatched": 88,
-      "averageViewDuration": 26,
+      "views": 367,
+      "estimatedMinutesWatched": 95,
+      "averageViewDuration": 25,
       "subscribersGained": 0
     },
     {
       "country": "HN",
-      "views": 331,
-      "estimatedMinutesWatched": 127,
-      "averageViewDuration": 33,
+      "views": 352,
+      "estimatedMinutesWatched": 132,
+      "averageViewDuration": 32,
       "subscribersGained": 0
     },
     {
       "country": "PY",
-      "views": 250,
-      "estimatedMinutesWatched": 83,
+      "views": 288,
+      "estimatedMinutesWatched": 95,
       "averageViewDuration": 28,
+      "subscribersGained": 0
+    },
+    {
+      "country": "UY",
+      "views": 139,
+      "estimatedMinutesWatched": 45,
+      "averageViewDuration": 31,
       "subscribersGained": 0
     },
     {
@@ -170,13 +177,6 @@
       "views": 118,
       "estimatedMinutesWatched": 44,
       "averageViewDuration": 28,
-      "subscribersGained": 0
-    },
-    {
-      "country": "UY",
-      "views": 116,
-      "estimatedMinutesWatched": 38,
-      "averageViewDuration": 32,
       "subscribersGained": 0
     },
     {
@@ -188,16 +188,16 @@
     },
     {
       "country": "CU",
-      "views": 91,
-      "estimatedMinutesWatched": 45,
-      "averageViewDuration": 35,
+      "views": 107,
+      "estimatedMinutesWatched": 53,
+      "averageViewDuration": 36,
       "subscribersGained": 0
     },
     {
       "country": "CR",
-      "views": 69,
-      "estimatedMinutesWatched": 25,
-      "averageViewDuration": 31,
+      "views": 90,
+      "estimatedMinutesWatched": 29,
+      "averageViewDuration": 28,
       "subscribersGained": 0
     },
     {
@@ -239,81 +239,81 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 22094,
-      "estimatedMinutesWatched": 6887
+      "views": 23272,
+      "estimatedMinutesWatched": 7232
     },
     {
       "deviceType": "TV",
-      "views": 8492,
-      "estimatedMinutesWatched": 5124
+      "views": 9193,
+      "estimatedMinutesWatched": 5433
     },
     {
       "deviceType": "TABLET",
-      "views": 1980,
-      "estimatedMinutesWatched": 532
+      "views": 2109,
+      "estimatedMinutesWatched": 565
     },
     {
       "deviceType": "DESKTOP",
-      "views": 1137,
-      "estimatedMinutesWatched": 654
+      "views": 1174,
+      "estimatedMinutesWatched": 688
     }
   ],
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 33401,
-      "estimatedMinutesWatched": 13041,
-      "averageViewPercentage": 53.2
+      "views": 35421,
+      "estimatedMinutesWatched": 13753,
+      "averageViewPercentage": 52.39
     },
     {
       "subscribedStatus": "SUBSCRIBED",
-      "views": 339,
-      "estimatedMinutesWatched": 182,
-      "averageViewPercentage": 69.9
+      "views": 366,
+      "estimatedMinutesWatched": 191,
+      "averageViewPercentage": 68.57
     }
   ],
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 30203,
-      "estimatedMinutesWatched": 11514,
+      "views": 32126,
+      "estimatedMinutesWatched": 12133,
       "averageViewDuration": 36
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1964,
-      "estimatedMinutesWatched": 780,
+      "views": 2033,
+      "estimatedMinutesWatched": 808,
       "averageViewDuration": 44
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 825,
-      "estimatedMinutesWatched": 358,
-      "averageViewDuration": 69
+      "views": 864,
+      "estimatedMinutesWatched": 396,
+      "averageViewDuration": 72
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 486,
-      "estimatedMinutesWatched": 236,
-      "averageViewDuration": 50
+      "views": 493,
+      "estimatedMinutesWatched": 239,
+      "averageViewDuration": 49
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 140,
+      "views": 142,
       "estimatedMinutesWatched": 113,
       "averageViewDuration": 79
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
-      "views": 52,
-      "estimatedMinutesWatched": 167,
-      "averageViewDuration": 178
+      "views": 57,
+      "estimatedMinutesWatched": 198,
+      "averageViewDuration": 196
     },
     {
       "insightTrafficSourceType": "EXT_URL",
-      "views": 44,
+      "views": 45,
       "estimatedMinutesWatched": 31,
-      "averageViewDuration": 55
+      "averageViewDuration": 54
     },
     {
       "insightTrafficSourceType": "NOTIFICATION",
@@ -323,8 +323,8 @@
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
-      "views": 9,
-      "estimatedMinutesWatched": 5,
+      "views": 10,
+      "estimatedMinutesWatched": 6,
       "averageViewDuration": 39
     },
     {
@@ -343,8 +343,8 @@
   "busquedas": [
     {
       "insightTrafficSourceDetail": "4-4-2",
-      "views": 13,
-      "estimatedMinutesWatched": 5
+      "views": 17,
+      "estimatedMinutesWatched": 7
     },
     {
       "insightTrafficSourceDetail": "4 2 3 1",
@@ -368,8 +368,8 @@
     },
     {
       "insightTrafficSourceDetail": "4-2-3-1",
-      "views": 7,
-      "estimatedMinutesWatched": 5
+      "views": 8,
+      "estimatedMinutesWatched": 6
     },
     {
       "insightTrafficSourceDetail": "antequera cf",
@@ -377,14 +377,14 @@
       "estimatedMinutesWatched": 2
     },
     {
+      "insightTrafficSourceDetail": "futbol",
+      "views": 7,
+      "estimatedMinutesWatched": 3
+    },
+    {
       "insightTrafficSourceDetail": "celta de vigo vs bournemouth",
       "views": 6,
       "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "futbol",
-      "views": 6,
-      "estimatedMinutesWatched": 2
     },
     {
       "insightTrafficSourceDetail": "posisiones",
@@ -437,6 +437,11 @@
       "estimatedMinutesWatched": 0
     },
     {
+      "insightTrafficSourceDetail": "arsenal",
+      "views": 3,
+      "estimatedMinutesWatched": 1
+    },
+    {
       "insightTrafficSourceDetail": "4 4 4",
       "views": 2,
       "estimatedMinutesWatched": 0
@@ -458,11 +463,6 @@
     },
     {
       "insightTrafficSourceDetail": "benja calero",
-      "views": 2,
-      "estimatedMinutesWatched": 0
-    },
-    {
-      "insightTrafficSourceDetail": "bodi",
       "views": 2,
       "estimatedMinutesWatched": 0
     }
@@ -491,6 +491,10 @@
     {
       "insightTrafficSourceDetail": "KrDbJf-8t18",
       "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "-C6JseVu_6s",
+      "views": 1
     },
     {
       "insightTrafficSourceDetail": "1445aRLMLFM",
@@ -545,6 +549,10 @@
       "views": 1
     },
     {
+      "insightTrafficSourceDetail": "H4HI9mtPVpw",
+      "views": 1
+    },
+    {
       "insightTrafficSourceDetail": "H9lCQEQSwY0",
       "views": 1
     },
@@ -559,20 +567,12 @@
     {
       "insightTrafficSourceDetail": "R8gAaJFVnN8",
       "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "UBW59-B4AEE",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "ULERyVP_Uu4",
-      "views": 1
     }
   ],
   "externos": [
     {
       "insightTrafficSourceDetail": "WhatsApp",
-      "views": 37
+      "views": 38
     },
     {
       "insightTrafficSourceDetail": "Google Search",
@@ -590,7 +590,7 @@
   "compartidos": [
     {
       "sharingService": "WHATS_APP",
-      "shares": 60
+      "shares": 63
     },
     {
       "sharingService": "OTHER",
@@ -966,7 +966,7 @@
     },
     {
       "day": "2026-12-28",
-      "views": 1615,
+      "views": 1616,
       "subscribersGained": 6,
       "subscribersLost": 1
     },
@@ -975,6 +975,12 @@
       "views": 1949,
       "subscribersGained": 4,
       "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-30",
+      "views": 2047,
+      "subscribersGained": 3,
+      "subscribersLost": 0
     }
   ],
   "contenido": [
@@ -982,18 +988,18 @@
       "creatorContentType": "creatorContentTypeUnspecified",
       "views": 0,
       "estimatedMinutesWatched": 0,
-      "subscribersGained": 9
+      "subscribersGained": 10
     },
     {
       "creatorContentType": "shorts",
-      "views": 33492,
-      "estimatedMinutesWatched": 12924,
-      "subscribersGained": 81
+      "views": 35522,
+      "estimatedMinutesWatched": 13594,
+      "subscribersGained": 83
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 247,
-      "estimatedMinutesWatched": 299,
+      "views": 264,
+      "estimatedMinutesWatched": 350,
       "subscribersGained": 3
     }
   ],
@@ -1001,32 +1007,32 @@
     {
       "ageGroup": "age25-34",
       "gender": "male",
-      "viewerPercentage": 17.8
+      "viewerPercentage": 29.3
     },
     {
       "ageGroup": "age35-44",
       "gender": "female",
-      "viewerPercentage": 8.1
+      "viewerPercentage": 7
     },
     {
       "ageGroup": "age35-44",
       "gender": "male",
-      "viewerPercentage": 40.1
+      "viewerPercentage": 34.5
     },
     {
       "ageGroup": "age45-54",
       "gender": "female",
-      "viewerPercentage": 7.7
+      "viewerPercentage": 6.6
     },
     {
       "ageGroup": "age45-54",
       "gender": "male",
-      "viewerPercentage": 8.1
+      "viewerPercentage": 7
     },
     {
       "ageGroup": "age65-",
       "gender": "male",
-      "viewerPercentage": 18.2
+      "viewerPercentage": 15.7
     }
   ]
 }
