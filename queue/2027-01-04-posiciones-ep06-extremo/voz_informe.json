@@ -1,0 +1,62 @@
+[
+ {
+  "p": "El extremo, ¿qué hace? Cinco momentos del partido. Y en el segundo, casi todos se equivocan.",
+  "score": 0.875,
+  "ok_dur": true,
+  "oido": " el extremo que hace 5 momentos del partido y en el segundo casi todos se equivocan."
+ },
+ {
+  "p": "Uno: con balón. Antes de pedirla, se separa del lateral rival. Si recibe pegado a él, ya llega tarde. Recibe con el cuerpo abierto: ve el balón, al lateral rival y la portería.",
+  "score": 0.97,
+  "ok_dur": true,
+  "oido": " 1. Con balón. Antes de pedirla, se separa del lateral rival.  Si recibe pegado a él, ya llega tarde, recibe con el cuerpo abierto, ve el balón al lateral  rival y la portería."
+ },
+ {
+  "p": "Sígueme y te explico una posición cada lunes y jueves.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Sígueme y te explico una posición cada lunes y jueves."
+ },
+ {
+  "p": "Dos: en ataque. Crees que el extremo va siempre pegado a la línea. En realidad, se reparte la banda con su lateral. Si el lateral sube por fuera, el extremo entra por dentro. Si el lateral se queda, el extremo se abre pegado a la línea. Si el lateral rival está solo, lo encara. Si le llega un segundo defensor, se la pasa al compañero libre.",
+  "score": 0.985,
+  "ok_dur": true,
+  "oido": " 2. En ataque. ¿Crees que el extremo va siempre pegado a la línea?  En realidad se reparte la banda con su lateral.  Si el lateral sube por fuera, el extremo entra por dentro.  Si el lateral se queda, el extremo se abre pegado a la línea.  Si el lateral rival está solo, lo encara.  Si le llega un segundo defensor, se la pasa al compañero libre."
+ },
+ {
+  "p": "Tres: al perder el balón. Presiona en el acto al que le quitó el balón y le tapa el pase hacia dentro. Si no llega, vuelve corriendo a su sitio. Nada de protestar.",
+  "score": 0.939,
+  "ok_dur": true,
+  "oido": " 3. Al perder el balón. Presiona en el acto al que le quitó el balón y le tapa el pase  hacia adentro. Si no llega, vuelve corriendo a su sitio, nada de protestar."
+ },
+ {
+  "p": "Cuatro: en defensa. Vigila al lateral rival y le cierra el pase por dentro. Si el rival avanza por su banda, lo lleva hacia fuera, lejos del centro. Si el extremo se queda arriba esperando, su lateral se queda solo contra dos.",
+  "score": 0.964,
+  "ok_dur": true,
+  "oido": " Cuatro, en defensa.  Vigila lateral rival y le cierra el pase por dentro.  Si el rival avanza por su banda, lo lleva hacia afuera, lejos del centro.  Si el extremo se queda arriba esperando, su lateral se queda solo contra dos."
+ },
+ {
+  "p": "Cinco: al recuperar. Si hay espacio, lo primero, la profundidad: corre al espacio a la espalda del lateral rival. En diagonal hacia la portería, no pegado a la línea.",
+  "score": 0.966,
+  "ok_dur": true,
+  "oido": " 5. Al recuperar. Si hay espacio lo primero, la profundidad corre al espacio a la espalda  del lateral rival. En diagonal hacia la portería no pegado a la línea."
+ },
+ {
+  "p": "Hay tres tipos de extremo. El que encara y desborda, como Vinícius. El que presiona y no para, como el colombiano Luis Díaz. Y el que llega al área y marca, como Raphinha.",
+  "score": 0.939,
+  "ok_dur": true,
+  "oido": " Hay tres tipos de extremo, el que encara y desborda como Vinicius, el que presiona y  no para, como el colombiano Luis Díaz y el que llega al área y marca como Rafinha."
+ },
+ {
+  "p": "¿Qué le exige el puesto? Mentalidad: volver a encarar aunque el último regate saliera mal. Físico: arrancar en dos pasos, y repetir sprints de ida y vuelta. Técnica: conducir rápido, y centrar o tirar con las dos piernas. Táctica: mirar a su lateral para saber si va por dentro o por fuera.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " ¿Qué le exige el puesto?  Mentalidad.  Volver a encarar aunque el último regate saliera mal.  Físico.  Arrancar en dos pasos y repetir sprints de ida y vuelta.  Técnica.  Conducir rápido y centrar o tirar con las dos piernas.  Táctica.  Mirar a su lateral para saber si va por dentro o por fuera."
+ },
+ {
+  "p": "¿Vinícius, Luis Díaz o Raphinha? Elige uno en comentarios. El jueves, episodio siete: el delantero centro. Sígueme.",
+  "score": 0.824,
+  "ok_dur": true,
+  "oido": " Vinicius, Luis Díaz o Rafinha? Elige uno en comentarios.  El jueves, episodio 7, el delantero centro. Sígueme."
+ }
+]

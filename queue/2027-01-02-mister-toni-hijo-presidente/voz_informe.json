@@ -1,0 +1,50 @@
+[
+ {
+  "p": "Es el hijo del presidente del club. Y no se lo ha ganado. ¿Lo convocas? Mira lo que hizo Toni.",
+  "score": 0.95,
+  "ok_dur": true,
+  "oido": " es el hijo del presidente del club y no se lo ha ganado, lo convocas, mira lo que hizo  Tony."
+ },
+ {
+  "p": "Samu entrena sin ganas: llega tarde a cada balón. Viernes. El presidente se acerca: Mañana juega Samu, ¿verdad?",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Samu entrena sin ganas. Llega tarde a cada balón.  Viernes. El presidente se acerca. Mañana juega Samu, ¿verdad?"
+ },
+ {
+  "p": "Lo fácil sería convocarlo y no tener problemas.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " Lo fácil sería convocarlo y no tener problemas."
+ },
+ {
+  "p": "Toni habla primero con Samu, aparte: Este sábado no vas. Si el martes y el jueves presionas cada balón, como todos, vuelves a la convocatoria.",
+  "score": 0.96,
+  "ok_dur": true,
+  "oido": " Tony habla primero con Samu, aparte, este sábado no vas. Si el martes y el jueves presionas  cada balón, como todos, vuelves a la convocatoria."
+ },
+ {
+  "p": "Al presidente, lo mismo: Tu hijo, con las mismas reglas que todos.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " al presidente lo mismo, tu hijo con las mismas reglas que todos."
+ },
+ {
+  "p": "El martes y el jueves, Samu presiona cada balón. El sábado, convocado: se lo ganó.",
+  "score": 1.0,
+  "ok_dur": true,
+  "oido": " El martes y el jueves, Samu presiona cada balón. El sábado convocado, se lo ganó."
+ },
+ {
+  "p": "Pruébalo el sábado: dile a cada uno qué tiene que hacer para jugar. También al hijo del presidente.",
+  "score": 0.944,
+  "ok_dur": true,
+  "oido": " Pruebalo el sábado, dile a cada uno qué tiene que hacer para jugar. También al hijo  del presidente."
+ },
+ {
+  "p": "¿Y tú? ¿Harías lo mismo, aunque te cueste el puesto: sí o no? Sígueme: el lunes, el extremo del equipo de Toni.",
+  "score": 0.955,
+  "ok_dur": true,
+  "oido": " Y tú harías lo mismo aunque te cueste el puesto, sí o no, sígueme, el lunes el extremo  del equipo de Tony."
+ }
+]
