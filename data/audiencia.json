@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:11:52+00:00",
+  "updated": "2027-01-01T07:37:44+00:00",
   "desde": "2026-11-01",
   "edad_sexo": [
     {
@@ -239,8 +239,8 @@
   "dispositivos": [
     {
       "deviceType": "MOBILE",
-      "views": 22093,
-      "estimatedMinutesWatched": 6886
+      "views": 22094,
+      "estimatedMinutesWatched": 6887
     },
     {
       "deviceType": "TV",
@@ -261,8 +261,8 @@
   "suscritos": [
     {
       "subscribedStatus": "UNSUBSCRIBED",
-      "views": 33400,
-      "estimatedMinutesWatched": 13040,
+      "views": 33401,
+      "estimatedMinutesWatched": 13041,
       "averageViewPercentage": 53.2
     },
     {
@@ -275,14 +275,14 @@
   "fuentes": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 30217,
-      "estimatedMinutesWatched": 11525,
+      "views": 30203,
+      "estimatedMinutesWatched": 11514,
       "averageViewDuration": 36
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1951,
-      "estimatedMinutesWatched": 770,
+      "views": 1964,
+      "estimatedMinutesWatched": 780,
       "averageViewDuration": 44
     },
     {
@@ -293,9 +293,9 @@
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 484,
-      "estimatedMinutesWatched": 233,
-      "averageViewDuration": 49
+      "views": 486,
+      "estimatedMinutesWatched": 236,
+      "averageViewDuration": 50
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -357,6 +357,11 @@
       "estimatedMinutesWatched": 1
     },
     {
+      "insightTrafficSourceDetail": "fede vigevani",
+      "views": 9,
+      "estimatedMinutesWatched": 3
+    },
+    {
       "insightTrafficSourceDetail": "4 4 2",
       "views": 8,
       "estimatedMinutesWatched": 2
@@ -370,11 +375,6 @@
       "insightTrafficSourceDetail": "antequera cf",
       "views": 7,
       "estimatedMinutesWatched": 2
-    },
-    {
-      "insightTrafficSourceDetail": "fede vigevani",
-      "views": 7,
-      "estimatedMinutesWatched": 3
     },
     {
       "insightTrafficSourceDetail": "celta de vigo vs bournemouth",
@@ -986,13 +986,13 @@
     },
     {
       "creatorContentType": "shorts",
-      "views": 33508,
-      "estimatedMinutesWatched": 12926,
+      "views": 33492,
+      "estimatedMinutesWatched": 12924,
       "subscribersGained": 81
     },
     {
       "creatorContentType": "videoOnDemand",
-      "views": 248,
+      "views": 247,
       "estimatedMinutesWatched": 299,
       "subscribersGained": 3
     }
