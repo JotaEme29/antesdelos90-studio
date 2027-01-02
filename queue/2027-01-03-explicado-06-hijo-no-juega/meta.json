@@ -1,0 +1,34 @@
+{
+  "status": "awaiting_voice",
+  "format": "cine",
+  "voice": true,
+  "voice_mode": "clone",
+  "series": "explicado",
+  "series_n": 6,
+  "publish_at": "2027-01-03T14:00:00+01:00",
+  "title": "¿Por qué tu hijo no juega? Lo que el entrenador no te dice · Explicado n.º 6 #shorts",
+  "hook": "¿Por qué tu hijo no juega?",
+  "description": "Por qué tu hijo no juega en su equipo de fútbol: tres razones que el entrenador casi nunca dice, explicadas por un entrenador de fútbol base.\n\nUno: pierde el balón y se queda parado. El que juega vuelve corriendo y cierra su zona. Dos: el entrenador decide por lo que ve el martes, no el sábado. Si entrena al trote, el sábado empieza de suplente. Tres: juega para lucirse, no para su puesto. El extremo se va al centro cuando le tocaba abrir el campo, y nadie ocupa la banda: su lateral levanta la cabeza y no tiene a quién pasar. Las tres dependen de él, no del talento. Y las tres se entrenan.\n\nCómo se entrena la primera: seis contra seis, con dos porterías pequeñas. Al perder el balón, cinco segundos para recuperarlo. Si el equipo lo recupera a tiempo, su siguiente gol vale doble.\n\nY si eres su padre: pregúntale al entrenador en frío, con tu hijo delante. Solo esto: «¿Qué tiene que mejorar para jugar más?». Nada de preguntar por qué juega otro ni hablar a la salida del partido.\n\n¿Qué pesa más para jugar: cómo entrena el martes o lo bueno que es con el balón? Elige en comentarios. Mándaselo a un padre del equipo.\n\nSígueme: cada día, un porqué del fútbol.\n\n(Recreación en 3D de jugadas tipo, sin imágenes de partidos. Voz sintética clonada de la de Miguel, con su permiso.)\n\n#futbolbase #futbol #padres #entrenador #entrenamiento",
+  "tags": [
+    "por qué mi hijo no juega",
+    "mi hijo no juega fútbol",
+    "mi hijo es suplente",
+    "hablar con el entrenador",
+    "padres en el fútbol",
+    "fútbol base",
+    "minutos en fútbol base",
+    "presión tras pérdida",
+    "ejercicio 6 contra 6",
+    "Explicado por un entrenador",
+    "antesdelos90"
+  ],
+  "sources": [
+    "Experiencia y criterio de Miguel (entrenador de fútbol base en Málaga). Concepto de entrenador sin datos ni jugadores reales."
+  ],
+  "sources_none": "Sin datos: concepto de entrenador del especialista del canal (encargo A, 02-01) y revisado (encargo B, 02-01). Sin jugadores reales.",
+  "music": "music/mixkit/607-mixkit.mp3",
+  "error": null,
+  "motor3d": "v3",
+  "playlist": "Sistemas de juego explicados",
+  "notes": "Explicado por un entrenador · N.º 6 (dom 03-01, 14:00 Madrid; segundo Short diario). Anunciado en el «Sígueme» del n.º 5. Encargo A del especialista (02-01): tres razones de comportamiento, no de talento (no vuelve al perderla; el martes cuenta; juega para él y no para su puesto), qué hace el padre (en frío, con el hijo delante, «¿qué tiene que mejorar para jugar más?») y la tarea de los 5 segundos. 183 palabras. 3D motor v3 (base: el n.º 5): gancho con el suplente (peto amarillo, el 14) de espaldas en la banda; zona amarilla en la banda vacía; tarea 6 contra 6 con dos porterías pequeñas; el padre, el hijo y el entrenador en la banda, de perfil y abiertos. Lista de la tarea por debajo de la marca (Gemini, n.º 5). Música 607 de Mixkit. Especialista B (02-01), obligatorios aplicados: «dependen de él, no del talento», el extremo «cuando le tocaba abrir el campo, y nadie ocupa la banda», «si el equipo lo recupera a tiempo», «pregúntale al entrenador en frío»; recomendados: «casi nunca se explican», «empieza de suplente». Espectador nuevo 8/10 («juega para lucirse»). Sígueme genérico («cada día, un porqué del fútbol»): el n.º 7 aún no tiene ejemplos con dos fuentes."
+}
