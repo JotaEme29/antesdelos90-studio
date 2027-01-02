@@ -1,4 +1,4 @@
-# Comentarios · 2027-01-01
+# Comentarios · 2027-01-02
 
 15 comentarios de espectadores en los últimos 30 días (15 en total). Sin contestar = 0 respuestas. Úsalos para temas, dudas que repetir en pantalla y la tarjeta de comentario del siguiente episodio.
 

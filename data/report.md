@@ -1,61 +1,62 @@
-# Informe @antesdelos90 · 2027-01-01
+# Informe @antesdelos90 · 2027-01-02
 
-Suscriptores: 96 · Vistas totales: 37007 · Vídeos: 50
+Suscriptores: 99 · Vistas totales: 38216 · Vídeos: 51
 
 Vistas/likes/comentarios en directo; el resto viene de YouTube Analytics, que va 1-3 días por detrás.
 
 | Vídeo | Publicado hace | Vistas | Vistas a 24 h | Likes | Coment. | Min vistos | Dur. media (s) | % visto | Subs |
 |---|---|---|---|---|---|---|---|---|---|
-| [El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts](https://youtu.be/RdVRGmwrnso) | 263 h | 2316 | 1341 | 94 | 9 | 1537 | 67 | 65.1 | 26 |
-| [¿Quién manda en el partido de tu hijo: el entrenador o la grada? · Míster Toni #shorts](https://youtu.be/IYjN9MITCs8) | 551 h | 1729 | 1559 | 31 | 0 | 524 | 24 | 56.3 | 0 |
-| [El central, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 1 #shorts](https://youtu.be/Sj4WHp7DW9o) | 359 h | 1568 | 1421 | 46 | 1 | 688 | 42 | 43.4 | 8 |
-| [¿Cómo le dices a un jugador que no va convocado? · Míster Toni #shorts](https://youtu.be/vKi3XTAzn08) | 383 h | 1451 | 1344 | 19 | 0 | 557 | 32 | 58.2 | 2 |
-| [¿En qué nivel está tu entrenador? Del 1 al 5 #shorts](https://youtu.be/j92uq28VmE8) | 679 h | 1331 | 1079 | 13 | 1 | 506 | 36 | 92.0 | 1 |
-| [El pivote, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 3 #shorts](https://youtu.be/hX66000nkrg) | 191 h | 1267 | 1165 | 41 | 0 | 514 | 37 | 36.5 | 5 |
-| [El primer día del nuevo: nadie le pasa el balón. ¿Qué haces? · Míster Toni #shorts](https://youtu.be/NeZ_y1kksd0) | 287 h | 1250 | 928 | 24 | 1 | 712 | 47 | 53.1 | 1 |
-| [¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico · Explicado n.º 3 #shorts](https://youtu.be/BZ8hN2iveHs) | 55 h | 1233 | 1152 | 17 | 0 | 424 | 29 | 36.9 | 0 |
-| [¿Por qué nadie le quitaba el balón a España? Te lo explico · Explicado n.º 1 #shorts](https://youtu.be/bsMIK7mWktE) | 97 h | 1226 | 1159 | 16 | 2 | 444 | 33 | 48.0 | 5 |
-| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 1153 h | 1167 | 359 | 23 | 0 | 449 | 44 | 58.3 | 5 |
-| [El árbitro tiene 16 años y la grada le grita: ¿quién lo defiende? · Míster Toni #shorts](https://youtu.be/EDz4virEC-E) | 143 h | 1123 | 932 | 27 | 0 | 555 | 38 | 51.1 | 3 |
-| [Se lesiona y deja de venir: ¿es cosa suya o de su entrenador? · Míster Toni #shorts](https://youtu.be/V7gL5wQJG8c) | 167 h | 1118 | 1069 | 28 | 0 | 492 | 41 | 50.9 | 4 |
-| [¿Cuántas horas trabaja un entrenador de fútbol base? · Míster Toni #shorts](https://youtu.be/_64Xiw5I_rs) | 431 h | 1108 | 1036 | 14 | 1 | 399 | 29 | 56.6 | 0 |
-| [El crack que no pasa el balón: ¿lo dejas jugar o le pides que pase? · Míster Toni #shorts](https://youtu.be/5i0dy8sjKk4) | 311 h | 1105 | 1031 | 15 | 0 | 376 | 29 | 39.5 | 0 |
-| [Perdiendo 0-2 al descanso: ¿gritar o una sola idea? · Míster Toni #shorts](https://youtu.be/VqKB3Zai150) | 335 h | 1098 | 988 | 16 | 0 | 549 | 39 | 50.2 | 1 |
-| [El capitán: ¿el mejor jugador o el que une al grupo? · Míster Toni #shorts](https://youtu.be/ziqgYDNY3aM) | 215 h | 1086 | 1021 | 22 | 2 | 825 | 63 | 63.7 | 0 |
-| [¿Por qué Lamine y Saka juegan con la pierna cambiada? Te lo explico · Explicado n.º 4 #shorts](https://youtu.be/3RMZfrApTi0) | 31 h | 1084 | 1084 | 12 | 2 | 1 | 60 | 88.4 | 0 |
-| [¿Por qué el Barça de Flick deja la línea tan alta? Te lo explico · Explicado n.º 2 #shorts](https://youtu.be/tcuvS8TXiKU) | 73 h | 1078 | 965 | 15 | 0 | 336 | 30 | 41.5 | 1 |
-| [¿El entrenador tiene algo contra ti? · Míster Toni #shorts](https://youtu.be/YyW6frezLuc) | 407 h | 1062 | 1027 | 13 | 0 | 332 | 30 | 60.5 | 0 |
-| [Llega tarde por tercera semana seguida: ¿castigo o conversación? · Míster Toni #shorts](https://youtu.be/MYFn-vRDycg) | 119 h | 1057 | 920 | 33 | 1 | 535 | 42 | 54.9 | 1 |
-| [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 799 h | 1023 | 948 | 14 | 0 | 184 | 19 | 50.7 | 4 |
-| [¿Por qué te quedas congelado en el uno contra uno? Te lo explico · Explicado n.º 5 #shorts](https://youtu.be/V-ta2yf_I3U) | 7 h | 1013 | – | 16 | 0 | 0 | 0 | 0 | 0 |
-| [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 721 h | 997 | – | 8 | 0 | 453 | 39 | 58.1 | 1 |
-| [Empate, quedan 20 minutos y no ha jugado: ¿lo metes o juegan los mejores? · Míster Toni #shorts](https://youtu.be/a45iy7Lzna4) | 71 h | 977 | 840 | 19 | 0 | 275 | 28 | 55.2 | 1 |
-| [2 goles al Atleti y no estará: ¿quién llega por Fermín? #shorts](https://youtu.be/B2OMgiwlOUo) | 743 h | 926 | 434 | 11 | 0 | 131 | 18 | 50.0 | 0 |
-| [Salida de tres: por qué el pivote baja entre centrales #shorts](https://youtu.be/dCSiaVOFfxU) | 1087 h | 897 | 816 | 9 | 0 | 159 | 28 | 89.7 | 3 |
-| [Su hijo jugó 10 minutos y el padre te espera a la salida: ¿qué le dices? · Míster Toni #shorts](https://youtu.be/qY_4qHrO_SA) | 239 h | 753 | 649 | 12 | 0 | 427 | 53 | 59.1 | 0 |
-| [Así ganó Mourinho el Clásico: le quitó el centro al Barça #shorts](https://youtu.be/63ZIgH9HvjY) | 985 h | 697 | 355 | 9 | 0 | 69 | 16 | 35.7 | 1 |
-| [Pierden 0-2 y su padre lo corrige al salir: ¿lo corriges o te callas? · Míster Toni #shorts](https://youtu.be/hkphUjL5ss0) | 47 h | 596 | 501 | 9 | 0 | 89 | 18 | 36.9 | 1 |
-| [Así ganó Inglaterra a la campeona del mundo: presión arriba y al hombre #shorts](https://youtu.be/9-lijHew1Pc) | 961 h | 535 | 468 | 7 | 0 | 73 | 17 | 33.2 | 0 |
-| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 1135 h | 510 | 431 | 5 | 0 | 62 | 19 | 58.0 | 2 |
-| [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 871 h | 493 | 221 | 1 | 0 | 49 | 13 | 31.6 | 0 |
-| [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 1159 h | 460 | 204 | 5 | 0 | 52 | 15 | 47.7 | 0 |
-| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 1105 h | 395 | 26 | 17 | 0 | 192 | 57 | 72.2 | 3 |
-| [El interior (volante), ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 4 #shorts](https://youtu.be/17Th2epVnLE) | 95 h | 319 | 145 | 15 | 2 | 134 | 38 | 34.7 | 1 |
-| [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 919 h | 269 | 95 | 2 | 0 | 22 | 19 | 44.5 | 1 |
-| [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 1129 h | 254 | 228 | 7 | 0 | 98 | 43 | 59.2 | 0 |
-| [De 1.ª Federación y tumbó al Levante: así se castiga un mal despeje #shorts](https://youtu.be/-WuyzmcZ7DU) | 719 h | 230 | 136 | 2 | 0 | 58 | 34 | 84.0 | 0 |
-| [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así llegó el 5-1 al PSV #shorts](https://youtu.be/7IStO4_j-qg) | 895 h | 170 | 91 | 0 | 0 | 13 | 16 | 38.6 | 0 |
-| [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #shorts](https://youtu.be/ZaPReVzu5mQ) | 960 h | 168 | 130 | 1 | 0 | 13 | 16 | 33.3 | 0 |
-| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bournemouth al Celta #shorts](https://youtu.be/dPXHfPS7LiA) | 847 h | 139 | 67 | 0 | 0 | 10 | 15 | 36.3 | 0 |
-| [Posiciones del fútbol: el mediapunta (el 10, el enganche) explicado | Las posiciones Ep. 5 #shorts](https://youtu.be/HO9M8k0AqWc) | 23 h | 139 | 139 | 3 | 0 | 0 | 41 | 39.8 | 0 |
-| [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 1033 h | 135 | 76 | 4 | 0 | 41 | 39 | 71.1 | 0 |
-| [Todas las posiciones del fútbol explicadas por un entrenador](https://youtu.be/JRTeiMNQkEo) | 481 h | 131 | 14 | 3 | 0 | 136 | 151 | 38.4 | 2 |
-| [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 943 h | 109 | 98 | 1 | 0 | 11 | 33 | 64.1 | 0 |
-| [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 1015 h | 107 | 32 | 3 | 0 | 25 | 26 | 83.1 | 1 |
-| [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 1057 h | 64 | 23 | 1 | 0 | 64 | 142 | 444.5 | 1 |
-| [4-4-2, 4-3-3, 4-2-3-1 y 3-5-2: los sistemas de juego explicados por un entrenador](https://youtu.be/Y-5GmGGCRvE) | 313 h | 58 | 3 | 0 | 0 | 114 | 159 | 39.0 | 1 |
-| [El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados](https://youtu.be/wXRuh25S5a8) | 1202 h | 47 | – | 4 | 1 | 41 | 92 | 43.0 | 0 |
-| [Las fases del juego en el fútbol: ataque, defensa, transiciones y ABP, explicadas por un entrenador](https://youtu.be/aNiOz5hDrZs) | 145 h | 42 | 14 | 1 | 1 | 53 | 145 | 35.2 | 0 |
+| [El lateral, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 2 #shorts](https://youtu.be/RdVRGmwrnso) | 274 h | 2317 | 1341 | 94 | 9 | 1537 | 67 | 65.1 | 26 |
+| [¿Quién manda en el partido de tu hijo: el entrenador o la grada? · Míster Toni #shorts](https://youtu.be/IYjN9MITCs8) | 562 h | 1729 | 1559 | 31 | 0 | 524 | 24 | 56.3 | 0 |
+| [El central, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 1 #shorts](https://youtu.be/Sj4WHp7DW9o) | 370 h | 1568 | 1421 | 46 | 1 | 688 | 42 | 43.4 | 8 |
+| [¿Cómo le dices a un jugador que no va convocado? · Míster Toni #shorts](https://youtu.be/vKi3XTAzn08) | 394 h | 1451 | 1344 | 19 | 0 | 557 | 32 | 58.2 | 2 |
+| [¿En qué nivel está tu entrenador? Del 1 al 5 #shorts](https://youtu.be/j92uq28VmE8) | 690 h | 1331 | 1079 | 13 | 1 | 506 | 36 | 92.0 | 1 |
+| [El pivote, ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 3 #shorts](https://youtu.be/hX66000nkrg) | 202 h | 1267 | 1165 | 41 | 0 | 514 | 37 | 36.5 | 5 |
+| [¿Por qué el Arsenal marcaba tantos goles de córner? Te lo explico · Explicado n.º 3 #shorts](https://youtu.be/BZ8hN2iveHs) | 66 h | 1253 | 1152 | 18 | 0 | 424 | 29 | 36.9 | 0 |
+| [El primer día del nuevo: nadie le pasa el balón. ¿Qué haces? · Míster Toni #shorts](https://youtu.be/NeZ_y1kksd0) | 298 h | 1250 | 928 | 24 | 1 | 712 | 47 | 53.1 | 1 |
+| [¿Por qué nadie le quitaba el balón a España? Te lo explico · Explicado n.º 1 #shorts](https://youtu.be/bsMIK7mWktE) | 108 h | 1226 | 1159 | 16 | 2 | 444 | 33 | 48.0 | 5 |
+| [El 4-4-2 explicado: seguridad o rigidez #shorts](https://youtu.be/XK35KKryEUI) | 1164 h | 1167 | 359 | 23 | 0 | 449 | 44 | 58.3 | 5 |
+| [¿Por qué te quedas congelado en el uno contra uno? Te lo explico · Explicado n.º 5 #shorts](https://youtu.be/V-ta2yf_I3U) | 18 h | 1134 | 1134 | 19 | 0 | 0 | 0 | 0 | 0 |
+| [El árbitro tiene 16 años y la grada le grita: ¿quién lo defiende? · Míster Toni #shorts](https://youtu.be/EDz4virEC-E) | 154 h | 1124 | 932 | 27 | 0 | 555 | 38 | 51.1 | 3 |
+| [Se lesiona y deja de venir: ¿es cosa suya o de su entrenador? · Míster Toni #shorts](https://youtu.be/V7gL5wQJG8c) | 178 h | 1118 | 1069 | 28 | 0 | 492 | 41 | 50.9 | 4 |
+| [¿Cuántas horas trabaja un entrenador de fútbol base? · Míster Toni #shorts](https://youtu.be/_64Xiw5I_rs) | 442 h | 1108 | 1036 | 14 | 1 | 399 | 29 | 56.6 | 0 |
+| [El crack que no pasa el balón: ¿lo dejas jugar o le pides que pase? · Míster Toni #shorts](https://youtu.be/5i0dy8sjKk4) | 322 h | 1105 | 1031 | 15 | 0 | 376 | 29 | 39.5 | 0 |
+| [Perdiendo 0-2 al descanso: ¿gritar o una sola idea? · Míster Toni #shorts](https://youtu.be/VqKB3Zai150) | 346 h | 1098 | 988 | 16 | 0 | 549 | 39 | 50.2 | 1 |
+| [¿Por qué el Barça de Flick deja la línea tan alta? Te lo explico · Explicado n.º 2 #shorts](https://youtu.be/tcuvS8TXiKU) | 84 h | 1092 | 965 | 15 | 0 | 336 | 30 | 41.5 | 1 |
+| [El capitán: ¿el mejor jugador o el que une al grupo? · Míster Toni #shorts](https://youtu.be/ziqgYDNY3aM) | 226 h | 1086 | 1021 | 22 | 2 | 825 | 63 | 63.7 | 0 |
+| [¿Por qué Lamine y Saka juegan con la pierna cambiada? Te lo explico · Explicado n.º 4 #shorts](https://youtu.be/3RMZfrApTi0) | 42 h | 1086 | 1084 | 12 | 2 | 1 | 60 | 88.4 | 0 |
+| [¿El entrenador tiene algo contra ti? · Míster Toni #shorts](https://youtu.be/YyW6frezLuc) | 418 h | 1062 | 1027 | 13 | 0 | 332 | 30 | 60.5 | 0 |
+| [Llega tarde por tercera semana seguida: ¿castigo o conversación? · Míster Toni #shorts](https://youtu.be/MYFn-vRDycg) | 130 h | 1057 | 920 | 33 | 1 | 536 | 42 | 54.9 | 1 |
+| [Más balón y perdió con el Alavés: el área sin ocupar del Madrid #shorts](https://youtu.be/xTOHOmaxPIQ) | 809 h | 1023 | 948 | 14 | 0 | 184 | 19 | 50.7 | 4 |
+| [Toda la semana ganó 25-0… y el sábado perdió 0-5 #shorts](https://youtu.be/SLGxPCJorxY) | 732 h | 997 | – | 8 | 0 | 453 | 39 | 58.1 | 1 |
+| [Empate, quedan 20 minutos y no ha jugado: ¿lo metes o juegan los mejores? · Míster Toni #shorts](https://youtu.be/a45iy7Lzna4) | 82 h | 986 | 840 | 19 | 0 | 275 | 28 | 55.2 | 1 |
+| [2 goles al Atleti y no estará: ¿quién llega por Fermín? #shorts](https://youtu.be/B2OMgiwlOUo) | 754 h | 926 | 434 | 11 | 0 | 131 | 18 | 50.0 | 0 |
+| [Pierden 0-6 y el lunes hay entrenamiento: ¿vueltas de castigo o balón? · Míster Toni #shorts](https://youtu.be/FAhMq6t1VqU) | 10 h | 908 | – | 8 | 0 | 0 | 0 | 0 | 0 |
+| [Salida de tres: por qué el pivote baja entre centrales #shorts](https://youtu.be/dCSiaVOFfxU) | 1098 h | 897 | 816 | 9 | 0 | 159 | 28 | 89.7 | 3 |
+| [Su hijo jugó 10 minutos y el padre te espera a la salida: ¿qué le dices? · Míster Toni #shorts](https://youtu.be/qY_4qHrO_SA) | 250 h | 753 | 649 | 12 | 0 | 427 | 53 | 59.1 | 0 |
+| [Así ganó Mourinho el Clásico: le quitó el centro al Barça #shorts](https://youtu.be/63ZIgH9HvjY) | 996 h | 697 | 355 | 9 | 0 | 69 | 16 | 35.7 | 1 |
+| [Pierden 0-2 y su padre lo corrige al salir: ¿lo corriges o te callas? · Míster Toni #shorts](https://youtu.be/hkphUjL5ss0) | 58 h | 605 | 501 | 9 | 0 | 89 | 18 | 36.9 | 1 |
+| [Así ganó Inglaterra a la campeona del mundo: presión arriba y al hombre #shorts](https://youtu.be/9-lijHew1Pc) | 972 h | 535 | 468 | 7 | 0 | 73 | 17 | 33.2 | 0 |
+| [4-2-3-1: el lateral, ¿por fuera o por dentro? #shorts](https://youtu.be/XXCkhduOdcU) | 1146 h | 510 | 431 | 5 | 0 | 62 | 19 | 58.0 | 2 |
+| [Ganaba el Bayern y cayó en 3 minutos: así lo tumbó el Lille #shorts](https://youtu.be/2ijI4px7I0c) | 882 h | 493 | 221 | 1 | 0 | 49 | 13 | 31.6 | 0 |
+| [La estructura 2-2-6 del 4-2-3-1 explicada #shorts](https://youtu.be/fHijWa6IBfs) | 1170 h | 461 | 204 | 5 | 0 | 52 | 15 | 47.7 | 0 |
+| [El 4-2-3-1 explicado por un entrenador #shorts](https://youtu.be/ZFRsHNqIHhU) | 1116 h | 399 | 26 | 17 | 0 | 192 | 57 | 72.2 | 3 |
+| [El interior (volante), ¿qué hace? Los 5 momentos del partido · Las posiciones Ep. 4 #shorts](https://youtu.be/17Th2epVnLE) | 106 h | 320 | 145 | 15 | 2 | 134 | 38 | 34.7 | 1 |
+| [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Everton de Moyes #shorts](https://youtu.be/PMSVjeUY2pw) | 930 h | 269 | 95 | 2 | 0 | 22 | 19 | 44.5 | 1 |
+| [El 4-3-3 no existe: mismo dibujo, otro fútbol #shorts](https://youtu.be/wvfFVvlTyF0) | 1140 h | 254 | 228 | 7 | 0 | 98 | 43 | 59.2 | 0 |
+| [De 1.ª Federación y tumbó al Levante: así se castiga un mal despeje #shorts](https://youtu.be/-WuyzmcZ7DU) | 730 h | 230 | 136 | 2 | 0 | 58 | 34 | 84.0 | 0 |
+| [Posiciones del fútbol: el mediapunta (el 10, el enganche) explicado | Las posiciones Ep. 5 #shorts](https://youtu.be/HO9M8k0AqWc) | 34 h | 207 | 139 | 5 | 0 | 0 | 41 | 39.8 | 0 |
+| [Perdía 0-1 y Mourinho hizo tres cambios al descanso: así llegó el 5-1 al PSV #shorts](https://youtu.be/7IStO4_j-qg) | 906 h | 170 | 91 | 0 | 0 | 13 | 16 | 38.6 | 0 |
+| [Tres claves del 1-4 del Leeds al Chelsea de Xabi Alonso #shorts](https://youtu.be/ZaPReVzu5mQ) | 971 h | 168 | 130 | 1 | 0 | 13 | 16 | 33.3 | 0 |
+| [Con 10 desde el 23' y ganó en Balaídos: así remontó el Bournemouth al Celta #shorts](https://youtu.be/dPXHfPS7LiA) | 858 h | 139 | 67 | 0 | 0 | 10 | 15 | 36.3 | 0 |
+| [El 3-5-2 explicado: tres centrales y dos carrileros #shorts](https://youtu.be/91Ruq6c4cSw) | 1044 h | 135 | 76 | 4 | 0 | 41 | 39 | 71.1 | 0 |
+| [Todas las posiciones del fútbol explicadas por un entrenador](https://youtu.be/JRTeiMNQkEo) | 492 h | 132 | 14 | 3 | 0 | 136 | 151 | 38.4 | 2 |
+| [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United #shorts](https://youtu.be/mK7ab2vekLo) | 954 h | 109 | 98 | 1 | 0 | 11 | 33 | 64.1 | 0 |
+| [3-5-2: el carrilero, extremo con balón y defensa sin él #shorts](https://youtu.be/SUXY9nJuRtM) | 1026 h | 107 | 32 | 3 | 0 | 25 | 26 | 83.1 | 1 |
+| [Basculación en el 4-4-2: todo el bloque hacia el balón #shorts](https://youtu.be/9kxm4cxKrcs) | 1068 h | 64 | 23 | 1 | 0 | 64 | 142 | 444.5 | 1 |
+| [4-4-2, 4-3-3, 4-2-3-1 y 3-5-2: los sistemas de juego explicados por un entrenador](https://youtu.be/Y-5GmGGCRvE) | 324 h | 64 | 3 | 1 | 0 | 114 | 159 | 39.0 | 1 |
+| [El mismo dibujo, otro fútbol: 4-4-2, 4-3-3 y 4-2-3-1 explicados](https://youtu.be/wXRuh25S5a8) | 1213 h | 47 | – | 4 | 1 | 41 | 92 | 43.0 | 0 |
+| [Las fases del juego en el fútbol: ataque, defensa, transiciones y ABP, explicadas por un entrenador](https://youtu.be/aNiOz5hDrZs) | 156 h | 45 | 14 | 2 | 1 | 53 | 145 | 35.2 | 0 |
 
 ## En el canal pero fuera de la cola
 
@@ -80,7 +81,7 @@ Vídeos subidos que la cola no mide como publicados (duplicados, frenados que si
 | [El árbitro tiene 16 años y la grada le grita: ¿quién lo defi](https://youtu.be/EDz4virEC-E) | 75 s | 1122 | 63.0 % | 111.0 % | 48.0 % | 16.0 % | 6.8 s | 0.5 | 97 % | 2.7 |
 | [¿Por qué el Arsenal marcaba tantos goles de córner? Te lo ex](https://youtu.be/BZ8hN2iveHs) | 79 s | 1179 | 62.8 % | 105.0 % | 35.0 % | 7.0 % | 6.3 s | 0.4 | 96 % | 0.0 |
 | [¿Quién manda en el partido de tu hijo: el entrenador o la gr](https://youtu.be/IYjN9MITCs8) | 44 s | 1729 | 62.2 % | 109.0 % | 54.0 % | 14.0 % | 6.2 s | 0.4 | 96 % | 0.0 |
-| [Llega tarde por tercera semana seguida: ¿castigo o conversac](https://youtu.be/MYFn-vRDycg) | 78 s | 1054 | 61.1 % | 105.0 % | 55.0 % | 11.0 % | 70.2 s | 0.36 | 98 % | 0.9 |
+| [Llega tarde por tercera semana seguida: ¿castigo o conversac](https://youtu.be/MYFn-vRDycg) | 78 s | 1055 | 61.1 % | 105.0 % | 55.0 % | 11.0 % | 70.2 s | 0.36 | 98 % | 0.9 |
 | [El primer día del nuevo: nadie le pasa el balón. ¿Qué haces?](https://youtu.be/NeZ_y1kksd0) | 90 s | 1249 | 60.0 % | 109.0 % | 55.0 % | 19.0 % | 9.0 s | 0.5 | 94 % | 0.8 |
 | [El capitán: ¿el mejor jugador o el que une al grupo? · Míste](https://youtu.be/ziqgYDNY3aM) | 99 s | 1084 | 59.5 % | 116.0 % | 62.0 % | 26.0 % | 99 s | 0.62 | 94 % | 0.0 |
 | [¿Cuántas horas trabaja un entrenador de fútbol base? · Míste](https://youtu.be/_64Xiw5I_rs) | 53 s | 1108 | 58.8 % | 111.0 % | 53.0 % | 14.0 % | 53 s | 0.47 | 95 % | 0.0 |
@@ -91,9 +92,9 @@ Vídeos subidos que la cola no mide como publicados (duplicados, frenados que si
 | [¿Por qué nadie le quitaba el balón a España? Te lo explico ·](https://youtu.be/bsMIK7mWktE) | 69 s | 1201 | 56.9 % | 107.0 % | 44.0 % | 11.0 % | 59.3 s | 0.42 | 95 % | 4.2 |
 | [Se lesiona y deja de venir: ¿es cosa suya o de su entrenador](https://youtu.be/V7gL5wQJG8c) | 81 s | 1118 | 56.8 % | 110.0 % | 48.0 % | 18.0 % | 7.3 s | 0.56 | 97 % | 3.6 |
 | [El lateral, ¿qué hace? Los 5 momentos del partido · Las posi](https://youtu.be/RdVRGmwrnso) | 103 s | 2314 | 55.9 % | 119.0 % | 65.0 % | 26.0 % | 6.2 s | 0.6 | 85 % | 11.2 |
-| [Empate, quedan 20 minutos y no ha jugado: ¿lo metes o juegan](https://youtu.be/a45iy7Lzna4) | 52 s | 854 | 55.6 % | 109.0 % | 55.0 % | 13.0 % | 5.2 s | 0.38 | 98 % | 1.2 |
+| [Empate, quedan 20 minutos y no ha jugado: ¿lo metes o juegan](https://youtu.be/a45iy7Lzna4) | 52 s | 854 | 55.6 % | 109.0 % | 55.0 % | 13.0 % | 5.2 s | 0.38 | 97 % | 1.2 |
 | [El crack que no pasa el balón: ¿lo dejas jugar o le pides qu](https://youtu.be/5i0dy8sjKk4) | 75 s | 1105 | 54.9 % | 104.0 % | 35.0 % | 7.0 % | 6.0 s | 0.31 | 94 % | 0.0 |
-| [¿Por qué el Barça de Flick deja la línea tan alta? Te lo exp](https://youtu.be/tcuvS8TXiKU) | 74 s | 1045 | 54.8 % | 105.0 % | 39.0 % | 6.0 % | 5.2 s | 0.37 | 95 % | 1.0 |
+| [¿Por qué el Barça de Flick deja la línea tan alta? Te lo exp](https://youtu.be/tcuvS8TXiKU) | 74 s | 1045 | 54.8 % | 105.0 % | 39.0 % | 6.0 % | 5.2 s | 0.37 | 94 % | 1.0 |
 | [Su hijo jugó 10 minutos y el padre te espera a la salida: ¿q](https://youtu.be/qY_4qHrO_SA) | 90 s | 753 | 54.7 % | 113.0 % | 57.0 % | 26.0 % | 7.2 s | 0.59 | 96 % | 0.0 |
 | [Las fases del juego en el fútbol: ataque, defensa, transicio](https://youtu.be/aNiOz5hDrZs) | 413 s | 35 | 54.3 % | 95.0 % | 32.0 % | 21.0 % | 28.9 s | 0.36 | 0 % | 0.0 |
 | [El central, ¿qué hace? Los 5 momentos del partido · Las posi](https://youtu.be/Sj4WHp7DW9o) | 97 s | 1568 | 53.8 % | 106.0 % | 40.0 % | 10.0 % | 5.8 s | 0.41 | 90 % | 5.1 |
@@ -124,5 +125,6 @@ Vídeos subidos que la cola no mide como publicados (duplicados, frenados que si
 | [Antes de la roja ya ganaba 2-0: así goleó el Brentford al Ev](https://youtu.be/PMSVjeUY2pw) | 43 s | 268 | 20.9 % | 123.0 % | 30.0 % | 23.0 % | 4.7 s | 0.57 | 94 % | 3.7 |
 | [El debut de Pochettino duró 8 minutos: Liverpool 4-0 United ](https://youtu.be/mK7ab2vekLo) | 52 s | 109 | 15.6 % | 135.0 % | 35.0 % | 35.0 % | 16.1 s | 0.59 | 94 % | 0.0 |
 | [¿Por qué te quedas congelado en el uno contra uno? Te lo exp](https://youtu.be/V-ta2yf_I3U) | 66 s | 0 | – % | – % | – % | – % | – s | – | 0 % | 0 |
+| [Pierden 0-6 y el lunes hay entrenamiento: ¿vueltas de castig](https://youtu.be/FAhMq6t1VqU) | 53 s | 0 | – % | – % | – % | – % | – s | – | 0 % | 0 |
 
 Media de «se quedan»: 50.0 % · media de retención a 3 s: 120.2 % · subs/1000 medio: 2.6
