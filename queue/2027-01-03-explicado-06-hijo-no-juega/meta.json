@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_voice",
+  "status": "scheduled",
   "format": "cine",
   "voice": true,
   "voice_mode": "clone",
@@ -30,5 +30,7 @@
   "error": null,
   "motor3d": "v3",
   "playlist": "Sistemas de juego explicados",
-  "notes": "Explicado por un entrenador · N.º 6 (dom 03-01, 14:00 Madrid; segundo Short diario). Anunciado en el «Sígueme» del n.º 5. Encargo A del especialista (02-01): tres razones de comportamiento, no de talento (no vuelve al perderla; el martes cuenta; juega para él y no para su puesto), qué hace el padre (en frío, con el hijo delante, «¿qué tiene que mejorar para jugar más?») y la tarea de los 5 segundos. 183 palabras. 3D motor v3 (base: el n.º 5): gancho con el suplente (peto amarillo, el 14) de espaldas en la banda; zona amarilla en la banda vacía; tarea 6 contra 6 con dos porterías pequeñas; el padre, el hijo y el entrenador en la banda, de perfil y abiertos. Lista de la tarea por debajo de la marca (Gemini, n.º 5). Música 607 de Mixkit. Especialista B (02-01), obligatorios aplicados: «dependen de él, no del talento», el extremo «cuando le tocaba abrir el campo, y nadie ocupa la banda», «si el equipo lo recupera a tiempo», «pregúntale al entrenador en frío»; recomendados: «casi nunca se explican», «empieza de suplente». Espectador nuevo 8/10 («juega para lucirse»). Sígueme genérico («cada día, un porqué del fútbol»): el n.º 7 aún no tiene ejemplos con dos fuentes."
+  "notes": "Explicado por un entrenador · N.º 6 (dom 03-01, 14:00 Madrid; segundo Short diario). Anunciado en el «Sígueme» del n.º 5. Encargo A del especialista (02-01): tres razones de comportamiento, no de talento (no vuelve al perderla; el martes cuenta; juega para él y no para su puesto), qué hace el padre (en frío, con el hijo delante, «¿qué tiene que mejorar para jugar más?») y la tarea de los 5 segundos. 183 palabras. 3D motor v3 (base: el n.º 5): gancho con el suplente (peto amarillo, el 14) de espaldas en la banda; zona amarilla en la banda vacía; tarea 6 contra 6 con dos porterías pequeñas; el padre, el hijo y el entrenador en la banda, de perfil y abiertos. Lista de la tarea por debajo de la marca (Gemini, n.º 5). Música 607 de Mixkit. Especialista B (02-01), obligatorios aplicados: «dependen de él, no del talento», el extremo «cuando le tocaba abrir el campo, y nadie ocupa la banda», «si el equipo lo recupera a tiempo», «pregúntale al entrenador en frío»; recomendados: «casi nunca se explican», «empieza de suplente». Espectador nuevo 8/10 («juega para lucirse»). Sígueme genérico («cada día, un porqué del fútbol»): el n.º 7 aún no tiene ejemplos con dos fuentes.",
+  "video_id": "D3L1GRtFnBU",
+  "uploaded_at": "2027-01-02T11:29:21+00:00"
 }

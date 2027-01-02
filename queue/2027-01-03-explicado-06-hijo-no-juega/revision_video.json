@@ -1,0 +1,12 @@
+{
+ "aprobado": true,
+ "nota": 10,
+ "problemas": [],
+ "gancho": "Plantea una pregunta directa y emocionalmente potente para padres y jugadores desde el primer segundo.",
+ "lo_mejor": "La claridad visual de las animaciones 3D para ilustrar conceptos tácticos y actitudinales concretos, junto con un ejercicio práctico.",
+ "mejora_principal": "Añadir un efecto de sonido sutil de silbato o transición al pasar de la teoría a la explicación del ejercicio de entrenamiento.",
+ "graves": [],
+ "modelo": "gemini-3.8-flash",
+ "fecha": "2027-01-02T11:29:16+00:00",
+ "video": "2027-01-03-explicado-06-hijo-no-juega.mp4"
+}
